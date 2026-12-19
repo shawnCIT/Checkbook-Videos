@@ -1,7 +1,16 @@
 # Where the videos are
 
 Raw recordings and finished videos live in Google Drive, not in this repository.
-Drive folder: (add the link to the top "Checkbook videos" folder)
+Drive folder: [Checkbook videos](https://drive.google.com/drive/folders/1oB4Su8EHNLPtVLsRrLdebFk_KygObqHq) (private)
+
+| Drive folder | tree | veg | forage | alfalfa |
+|---|---|---|---|---|
+| [1 Raw recordings](https://drive.google.com/drive/folders/1Lex_K7qr_tLkKwwcLFJrxtibwwrk-Prd) | [tree](https://drive.google.com/drive/folders/1n_vIRqSgZcrvceO-YWwpdppJ9JaltysK) | [veg](https://drive.google.com/drive/folders/1zjqQkOODi4_matebKmDdkvmnaF0SvxRw) | [forage](https://drive.google.com/drive/folders/1ydU5vyjOCDx2ioWeRHV7-j-sfDillt5I) | [alfalfa](https://drive.google.com/drive/folders/1-fVGwLNWOu0iL0D0MI2GAmhGB5U8hsyS) |
+| [2 Editing projects](https://drive.google.com/drive/folders/1UT9VMHLks3jPbs6M7YcstANTUhVxU9Vv) | [tree](https://drive.google.com/drive/folders/1Hb17ReFahD7VqiekV5t37-zDO0a2tKUq) | [veg](https://drive.google.com/drive/folders/1667DMpfQY7F8-CuHgMyMvhMSNnPpjF49) | [forage](https://drive.google.com/drive/folders/18PJXCIM6YMRaXa_NSZWujXi0VLJ9OK2l) | [alfalfa](https://drive.google.com/drive/folders/1uP_QjkeB5mbvGbRx-0kbeqSPGgjqnOcz) |
+| [3 Final videos](https://drive.google.com/drive/folders/1cqYNDc1e8qD3mTCm3JocrAusRal2176_) | [tree](https://drive.google.com/drive/folders/16Z1LfM1MFTlb0tzSoFa3CuwSIufI-UwH) | [veg](https://drive.google.com/drive/folders/1z0OEWjN1OlQW2ROy4ft3NJi-P1QgGrX2) | [forage](https://drive.google.com/drive/folders/1GaR0Bas7zIDwESxdnZoH2RqGuxt4b3Wk) | [alfalfa](https://drive.google.com/drive/folders/1fjCGYxS4AURzTRWIJICxXw3PFD-0xhdn) |
+
+File names: `<group>_<episode number>_<episode>_v<version>.mp4`, for example `alfalfa_03_daily_routine_v1.mp4`.
+Do not keep the GitHub folder inside a Drive-synced folder.
 
 | Group | Episode | Raw recording (Drive) | Final video (Drive) | Published link | Date |
 |---|---|---|---|---|---|
