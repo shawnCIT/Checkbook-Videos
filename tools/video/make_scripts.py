@@ -23,6 +23,18 @@ for m in masters:
             return v[key]
         out = re.sub(r'\{(\w+)\}', fill, '## ' + body)
         out = re.sub(r'[ \t]+\n', '\n', re.sub(r'  +', ' ', out))      # tidy gaps left by empty slots
+        # drop cues whose narration is empty, then renumber the cues in order
+        parts = re.split(r'(?m)^(?=#+ )', out); kept = []
+        for sec in parts:
+            h1, _, narr = sec.partition('\n')
+            if re.match(r'#+ Cue \d+', h1) and not narr.strip():
+                continue
+            kept.append(sec)
+        out = ''.join(kept)
+        def renum(mo):
+            global_n[0] += 1; return f'{mo.group(1)} Cue {global_n[0]}'
+        global_n = [0]
+        out = re.sub(r'(?m)^(#+) Cue \d+', renum, out)
         head = f"# {m.stem.replace('_', ' ', 1).replace('_', ' ').title()} – {v.get('title', group)}\n\n" \
                f"Generated from masters/{m.name}. Edit the master or the values file, not this file.\n\n"
         dest = ROOT / 'scripts' / group / m.name

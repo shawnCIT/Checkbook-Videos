@@ -10,7 +10,7 @@ Analysis copies get no videos.
 | # | Episode | Status |
 |---|---|---|
 | 1 | Introduction – what the checkbook does, every tab including the hidden ones | script drafted |
-| 2 | Setting up (Day 1) – Questions and Help | planned |
+| 2 | Setting up (Day 1) – Questions and Help | script drafted |
 | 3 | The daily routine – Weather Log, Irrigation Log, Summary | script drafted |
 | 4 | During the season – Observations or Cuttings | planned |
 | 5 | End of season and results – Water Balance, Charts | planned |
@@ -21,7 +21,7 @@ Analysis copies get no videos.
    `masters/<episode>.values.json`. Shared text is written once.
 2. `python3 tools/video/make_scripts.py` writes `scripts/<group>/<episode>.md`.
    Edit the master or the values, never the generated scripts.
-3. `workbooks/<group>/<episode>/` holds the workbooks to record from. For episode 3:
+3. `workbooks/<group>/<episode>/` holds the workbooks to record from. Episode 2: record from `_2_setup_start` (no answers, no weather); `_2_setup_done` is the finished result. For episode 3:
    `_1_before` is the one to record from; `_2`, `_3`, `_4` are the same story saved at later
    steps, as spares. Each video shows one field with one crop.
 4. Record in Excel, edit, and upload. Raw recordings and finished videos are NOT stored here
