@@ -1,0 +1,20 @@
+# video and audio stay in Google Drive
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.camproj
+*.tscproj
+*.trec
+# Excel temp and lock files, Python caches
+~$*
+.~lock.*
+__pycache__/
+*.pyc

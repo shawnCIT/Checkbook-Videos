@@ -1,0 +1,50 @@
+{
+  "tree": {
+    "title": "Tree and vine crops",
+    "date01": "06/07/2021", "date03": "06/08/2021", "date05": "06/09/2021",
+    "eto": "0.25", "field": "Almond", "net": "0.69", "gross": "0.77", "hours": "13",
+    "pct_today": "74", "pct_next": "97",
+    "line3": "Line 3 is for leafout and end-of-season dates",
+    "extra_status": "",
+    "cue6_screen": "",
+    "line6": "With drip, the checkbook advises small, frequent sets, so Almond reaches IRRIGATE NOW every two to three days in June.",
+    "line9": "",
+    "line3_closing": "Leafout and end-of-season dates go in line 3."
+  },
+  "veg": {
+    "title": "Vegetable and field crops",
+    "date01": "06/10/2021", "date03": "06/11/2021", "date05": "06/12/2021",
+    "eto": "0.27", "field": "Processing tomato", "net": "1.73", "gross": "1.92", "hours": "27",
+    "pct_today": "66", "pct_next": "100",
+    "line3": "Line 3 is for planting and harvest dates",
+    "extra_status": "",
+    "cue6_screen": "",
+    "line6": "",
+    "line9": "",
+    "line3_closing": "Planting and harvest dates go in line 3."
+  },
+  "forage": {
+    "title": "Annual forage crops",
+    "date01": "06/25/2021", "date03": "06/26/2021", "date05": "06/27/2021",
+    "eto": "0.29", "field": "Field 3 corn silage", "net": "2.88", "gross": "3.84", "hours": "35",
+    "pct_today": "55", "pct_next": "98",
+    "line3": "Line 3 is for planting and harvest dates",
+    "extra_status": "",
+    "cue6_screen": "",
+    "line6": "",
+    "line9": "",
+    "line3_closing": "Planting and harvest dates go in line 3."
+  },
+  "alfalfa": {
+    "title": "Alfalfa",
+    "date01": "06/12/2021", "date03": "06/13/2021", "date05": "06/14/2021",
+    "eto": "0.29", "field": "Alfalfa", "net": "4.83", "gross": "6.44", "hours": "26",
+    "pct_today": "35", "pct_next": "100",
+    "line3": "Line 3 is for cutting dates",
+    "extra_status": "HOLD – HAY ON FIELD means a cutting is drying in the field, so you wait. You saw it this morning, before the weather was entered.",
+    "cue6_screen": ", then Next cutting, Last day to irrigate before it and the Data note",
+    "line6": "Next cutting shows the expected cutting date, and Last day to irrigate before it is the latest day you can irrigate and still dry the field in time. The Data note says this soil needs 4.8 inches, more than your 3.6-inch standard set, so apply more if you can.",
+    "line9": "On an OK day, Net to apply may still show a small number. You can ignore it until the Status changes.",
+    "line3_closing": "Cutting dates go in line 3."
+  }
+}

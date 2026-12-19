@@ -1,0 +1,45 @@
+# Checkbook videos
+
+Production files for the grower video series of the FAO-56 irrigation Checkbooks
+(repository `shawnCIT/Checkbooks`). One series per crop group, each complete on its own:
+Tree/Vine (`tree`), Vegetable/Field (`veg`), Annual forage (`forage`) and Alfalfa (`alfalfa`).
+Analysis copies get no videos.
+
+## Episodes (same in every series)
+
+| # | Episode | Status |
+|---|---|---|
+| 1 | Introduction – what the checkbook does, every tab including the hidden ones | planned |
+| 2 | Setting up (Day 1) – Questions and Help | planned |
+| 3 | The daily routine – Weather Log, Irrigation Log, Summary | script drafted |
+| 4 | During the season – Observations or Cuttings | planned |
+| 5 | End of season and results – Water Balance, Charts | planned |
+
+## How a video is made
+
+1. `masters/<episode>.md` holds one script for all groups; `{slots}` are filled from
+   `masters/<episode>.values.json`. Shared text is written once.
+2. `python3 tools/video/make_scripts.py` writes `scripts/<group>/<episode>.md`.
+   Edit the master or the values, never the generated scripts.
+3. `workbooks/<group>/<episode>/` holds the workbooks to record from. For episode 3:
+   `_1_before` is the one to record from; `_2`, `_3`, `_4` are the same story saved at later
+   steps, as spares. Each video shows one field with one crop.
+4. Record in Excel, edit, and upload. Raw recordings and finished videos are NOT stored here
+   (see VIDEOS.md for where they live).
+
+## Folders
+
+- `masters/` – master scripts and their group values
+- `scripts/` – generated scripts, one folder per group
+- `workbooks/` – video copies and snapshot workbooks (`base/` = one-field demo copies)
+- `diagrams/` – diagrams and title cards
+- `captions/` – subtitle files (.srt), later also Spanish and Punjabi
+- `tools/video/` – scripts that build snapshots, one-field copies, screenshots and group scripts
+- `tools/checkbook_build/` – the scripts used to build and check the Checkbook workbooks
+  (raw OOXML editing, recalculation with LibreOffice, comparisons). Several have paths such as
+  `/home/claude/m5` written in; adjust them before reuse.
+
+## Rules
+
+- Never commit video or audio files (`.gitignore` blocks the usual formats; GitHub refuses files over 100 MB).
+- Record which Checkbooks version each episode used in `RELEASES.md`.
