@@ -18,16 +18,16 @@ Type yesterday's ETo, 0.25 inches, in the ETo column. If it rained, type the rai
 Back on the Summary, Latest weather date now shows 06/08/2021. Look at Today – what to do. Each field has one row and one Status. OK means the soil still holds enough water. Irrigate soon means the field will reach its irrigation point within the next few days. IRRIGATE NOW means it has reached it.
 
 ## Cue 6 – Shot 04: move the pointer across the row of Almond: Net, Gross, Acre-inches, Run time, Available water left.
-Almond shows IRRIGATE NOW. Net to apply, 0.69 inches, is the water the root zone needs. Gross to apply, 0.77 inches, adds your system's losses – that is what you put on. Acre-inches and Run time, about 13 hours, use the acres and flow rate from your Questions tab. Available water left shows how full the soil is: 74 percent. With drip, the checkbook advises small, frequent sets, so Almond reaches IRRIGATE NOW every two to three days in June.
+Almond shows IRRIGATE NOW. Net to apply, 0.92 inches, is the water the root zone needs. Gross to apply, 1.02 inches, adds your system's losses – that is what you put on. Acre-inches and Run time, about 17 hours, use the acres and flow rate from your Questions tab. Available water left shows how full the soil is: 71 percent. With drip, the checkbook advises small, frequent sets, so Almond reaches IRRIGATE NOW about every three days in June.
 
-## Cue 7 – Shot 05: click line 2. In the Irrigation Log type 06/09/2021, pick Almond, type 0.77, leave Unit blank. Point at Check = OK.
-You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type the date, 06/09/2021. Pick the field from the list. Type the amount, 0.77. Leave Unit blank for gross inches, or pick another unit – hours run, gallons, acre-inches – and the log converts it for you. When the Check column says OK, the irrigation is recorded.
+## Cue 7 – Shot 05: click line 2. In the Irrigation Log type 06/09/2021, pick Almond, type 1.02, leave Unit blank. Point at Check = OK.
+You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type the date, 06/09/2021. Pick the field from the list. Type the amount, 1.02. Leave Unit blank for gross inches, or pick another unit – hours run, gallons, acre-inches – and the log converts it for you. When the Check column says OK, the irrigation is recorded.
 
 ## Cue 8 – Shot 04 again: click the Summary tab. Point at the Status, still IRRIGATE NOW.
 Back on the Summary, the Status still says IRRIGATE NOW. That is normal. Today's advice is based on the soil this morning. Your irrigation is counted when you enter today's weather tomorrow.
 
 ## Cue 9 – Shot 06: next morning (open `_4_next_morning`). Point at the Status and Available water left.
-The next morning, enter the weather for 06/09/2021, just as before. Now Almond shows OK, and Available water left is back up to 97 percent.
+The next morning, enter the weather for 06/09/2021, just as before. Now Almond shows OK, and Available water left is back up to 98 percent.
 
 ## Cue 10 – Shot 06: pointer back on the Daily routine links.
 That is the whole routine: weather every morning, one log line after each irrigation, then read the Status. Leafout and end-of-season dates go in line 3. We show that in another video.

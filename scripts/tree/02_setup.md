@@ -32,14 +32,14 @@ At leafout, is the soil full of water? Blank means yes – for example after a w
 ## Cue 10 – Pick "Drip (surface)". Type 40 in the wetted-area row. Type the flow rate 1,100 and pick gpm.
 Pick how you irrigate this block. The system sets the typical application efficiency. For drip and microsprinklers, also type the share of the ground the irrigation wets – here 40 percent. The checkbook uses only the wetted soil to hold water. Then type the flow rate while this block runs, and its unit. The flow rate is optional; you need it for run times.
 
-## Cue 11 – Section 3. Point at each grey "recommended" row. Type 36 in the root depth row.
-Section 3 is your irrigation target. Blank uses the recommended value in grey. The root depth to manage is 48 inches for this crop. In this drip block most roots are in the top 36 inches, so we type 36. Use less than the recommended depth for a shallow soil or a hard layer. MAD, the Management Allowed Depletion, is 40 percent: the share of the soil's available water the crop uses before you irrigate. Lower means a wetter soil and more frequent irrigations. The application efficiency for this system is 90 percent.
+## Cue 11 – Section 3. Point at each grey "recommended" row. Leave the rows blank.
+Section 3 is your irrigation target. Blank uses the recommended value in grey. The root depth to manage is 48 inches for this crop. Use less for a shallow soil or a hard layer, or if you know most roots in your block are shallower. MAD, the Management Allowed Depletion, is 40 percent: the share of the soil's available water the crop uses before you irrigate. Lower means a wetter soil and more frequent irrigations. The application efficiency for this system is 90 percent.
 
 ## Cue 12 – "How much water to put on each time?" – open the list, then leave it blank.
 How much water to put on each time? Blank means a fixed amount: the same net amount every irrigation, which suits a set run time. The other choice, refill to field capacity, changes the amount each time to bring the soil back to full – useful for drip, after a delayed irrigation, or when you check the soil with moisture sensors.
 
 ## Cue 13 – Section "Result". Point at Check = OK, then the three result rows.
-The result section checks your answers. Check must say OK; otherwise it tells you what to fix. Then it shows what to expect: irrigate when about 0.69 inches of water has been used, put on about 0.77 inches each time, gross – that includes the losses – and that takes about 13 hours with your flow rate. That is a small amount, so with drip the irrigations come every few days in summer.
+The result section checks your answers. Check must say OK; otherwise it tells you what to fix. Then it shows what to expect: irrigate when about 0.92 inches of water has been used, put on about 1.02 inches each time, gross – that includes the losses – and that takes about 17 hours with your flow rate. That is a small amount, so with drip the irrigations come every few days in summer.
 
 ## Cue 14 – Scroll to section 5 "For growers & advisors". Do not type.
 Section 5 is for growers and advisors. Here you can enter measured field capacity and wilting point, or your own crop values for this block only. Leave it blank unless you have measured values or your farm advisor recommends a change. To change a crop's values for all your blocks, use the Crops tab, as shown in the first video.
