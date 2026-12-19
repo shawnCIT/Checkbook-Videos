@@ -1,0 +1,58 @@
+{
+  "tree": {
+    "title": "Tree and vine crops",
+    "series_title": "Tree and vine crops",
+    "crop_group": "orchards and vineyards",
+    "unit": "block", "units": "blocks",
+    "obs_tabs_click": "the Observations tab",
+    "obs_tabs_text": "Observations is where you record what you see: the real date of leafout, full canopy, the start of late season or leaf drop, a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.",
+    "hidden_count": "seven",
+    "calc_tabs_click": "",
+    "calc_tabs_text": "",
+    "crops_extra": "For young blocks it also holds, by leaf year, the share of mature water use and the root depth limit.",
+    "crops_user_rows": "20 to 28",
+    "own_values_section": "5"
+  },
+  "veg": {
+    "title": "Vegetable and field crops",
+    "series_title": "Vegetable and field crops",
+    "crop_group": "vegetable and field crops",
+    "unit": "field", "units": "fields",
+    "obs_tabs_click": "the Observations tab",
+    "obs_tabs_text": "Observations is where you record what you see: the real planting date, 10 percent ground cover, full cover, the start of late season or the harvest date, a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.",
+    "hidden_count": "seven",
+    "calc_tabs_click": "",
+    "calc_tabs_text": "",
+    "crops_extra": "It also holds the number of days with no irrigation before harvest.",
+    "crops_user_rows": "17 to 28",
+    "own_values_section": "5"
+  },
+  "forage": {
+    "title": "Annual forage crops",
+    "series_title": "Annual forage crops",
+    "crop_group": "corn and sorghum silage and winter forage",
+    "unit": "field", "units": "fields",
+    "obs_tabs_click": "the Observations tab",
+    "obs_tabs_text": "Observations is where you record what you see: the real planting or green-up date, full cover, the start of late season or the harvest date, a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.",
+    "hidden_count": "seven",
+    "calc_tabs_click": "",
+    "calc_tabs_text": "",
+    "crops_extra": "It also holds the number of days with no irrigation before harvest.",
+    "crops_user_rows": "9 to 28",
+    "own_values_section": "5"
+  },
+  "alfalfa": {
+    "title": "Alfalfa",
+    "series_title": "Alfalfa",
+    "crop_group": "alfalfa",
+    "unit": "field", "units": "fields",
+    "obs_tabs_click": "the Cuttings tab, then the Observations tab",
+    "obs_tabs_text": "Cuttings is where you type the date of each cutting. The checkbook uses it to restart the crop water use after each cut and to hold irrigation while the hay dries. Observations is where you record anything else you see: a stage date, a change of your irrigation target, or a soil moisture reading.",
+    "hidden_count": "eight",
+    "calc_tabs_click": ", Cutting Calc",
+    "calc_tabs_text": "Cutting Calc turns your cutting dates into the regrowth cycles, the next expected cutting and the last day to irrigate before it. ",
+    "crops_extra": "For alfalfa it also holds the cutting cycle: how long Kc stays low after a cut, how fast it recovers, and how many days the hay needs to dry – that sets when the Summary says HOLD – HAY ON FIELD.",
+    "crops_user_rows": "9 to 18",
+    "own_values_section": "6"
+  }
+}

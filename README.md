@@ -9,7 +9,7 @@ Analysis copies get no videos.
 
 | # | Episode | Status |
 |---|---|---|
-| 1 | Introduction – what the checkbook does, every tab including the hidden ones | planned |
+| 1 | Introduction – what the checkbook does, every tab including the hidden ones | script drafted |
 | 2 | Setting up (Day 1) – Questions and Help | planned |
 | 3 | The daily routine – Weather Log, Irrigation Log, Summary | script drafted |
 | 4 | During the season – Observations or Cuttings | planned |
