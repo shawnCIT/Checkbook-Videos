@@ -12,7 +12,7 @@ Analysis copies get no videos.
 | 1 | Introduction – what the checkbook does, every tab including the hidden ones | script drafted |
 | 2 | Setting up (Day 1) – Questions and Help | script drafted |
 | 3 | The daily routine – Weather Log, Irrigation Log, Summary | script drafted |
-| 4 | During the season – Observations or Cuttings | planned |
+| 4 | During the season – Observations or Cuttings | script drafted |
 | 5 | End of season and results – Water Balance, Charts | planned |
 
 ## How a video is made
