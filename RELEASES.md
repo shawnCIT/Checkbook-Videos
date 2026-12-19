@@ -8,5 +8,6 @@ When a Checkbook workbook changes, check this list to see which episodes need re
 | 2 Setting up | all four | 25eebdd | `workbooks/<group>/02_setup/` | Start copy: all answers, weather and log cleared (blankq.py, snapshot.py); answers typed = the demo field |
 | 1 Introduction | all four | 25eebdd | released grower copies (Tree/Vine, Annual forage: `base/` one-field copies) | |
 | 4 During the season | all four | 25eebdd (Tree/Vine base aa2e91d) | `workbooks/<group>/04_season/` | Stage date (alfalfa: cutting) and sensor reading demos, before/after pairs; built with setcell.py |
+| 5 End of season | all four | 25eebdd (Tree/Vine base aa2e91d) | `workbooks/<group>/05_season_end/` | Whole demo season with 40 example acres and flow rates |
 
 Tree/Vine one-field demo (`workbooks/tree/base/`): root depth left blank (recommended 48 in), matching the released demo from Checkbooks aa2e91d; its irrigation log was recomputed with the analysis copy (54 irrigations of 1.02 in gross).
