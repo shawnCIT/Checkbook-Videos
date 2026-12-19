@@ -1,5 +1,7 @@
 # Checkbook videos
 
+**New to the project? Read [STUDENT_GUIDE.md](STUDENT_GUIDE.md) first.**
+
 Production files for the grower video series of the FAO-56 irrigation Checkbooks
 (repository `shawnCIT/Checkbooks`). One series per crop group, each complete on its own:
 Tree/Vine (`tree`), Vegetable/Field (`veg`), Annual forage (`forage`) and Alfalfa (`alfalfa`).
@@ -31,7 +33,7 @@ Analysis copies get no videos.
 
 - `masters/` – master scripts and their group values
 - `scripts/` – generated scripts, one folder per group
-- `workbooks/` – video copies and snapshot workbooks (`base/` = one-field demo copies)
+- `workbooks/` – snapshot workbooks per episode; `base/` = the one-field demo of each group (episode 1)
 - `diagrams/` – diagrams and title cards
 - `captions/` – subtitle files (.srt), later also Spanish and Punjabi
 - `tools/video/` – scripts that build snapshots, one-field copies, screenshots and group scripts
