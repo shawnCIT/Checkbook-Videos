@@ -32,7 +32,7 @@ Questions is where you set up the season and your fields – one column for each
 ### Cue 8 – Click the Help tab, then one "← Back to Questions" link.
 Help explains each question in more detail. The short notes next to each question link straight to the right part of Help, and each part has a link back to Questions.
 
-### Cue 9 – Click the Summary tab.
+### Cue 9 – Open the spare copy `workbooks/forage/03_daily_routine/forage_2_weather_entered.xlsx` (a morning in mid-season) and click its Summary tab. Close it afterwards and go back to the demo workbook.
 Summary is your daily page. Today – what to do shows each field's status – OK, Irrigate soon or IRRIGATE NOW – with the water to apply and the run time. The links on the right take you through the daily routine.
 
 ### Cue 10 – Click the Weather Log tab, then the Irrigation Log tab.

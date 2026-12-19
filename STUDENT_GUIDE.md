@@ -68,7 +68,7 @@ files in the repository stay clean.
 
 | Episode | Record from | Spare / check files |
 |---|---|---|
-| 1 Introduction | `workbooks/<group>/base/<group>_one_field_demo.xlsx` (the full demo season, one field) | – |
+| 1 Introduction | `workbooks/<group>/base/<group>_one_field_demo.xlsx` (the full demo season, one field) | Cue 9 only (Summary): `workbooks/<group>/03_daily_routine/<group>_2_weather_entered.xlsx` (alfalfa: `alf_…`), because the full-season demo shows "Not in season" there |
 | 2 Setting up | `<group>_2_setup_start.xlsx` (no answers, no weather) | `<group>_2_setup_done.xlsx` = the finished result |
 | 3 Daily routine | `<group>_1_before.xlsx` | `_2_weather_entered`, `_3_irrigation_logged`, `_4_next_morning` = the same story saved at later steps |
 | 4 During the season | stage demo: `<group>_4a_stage_before.xlsx` (alfalfa: `alf_4a_cut_planned.xlsx`); sensor demo: `<group>_4c_sensor_before.xlsx` | `_4b_…` and `_4d_…` = after the entry |

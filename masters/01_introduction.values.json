@@ -11,7 +11,8 @@
     "calc_tabs_text": "",
     "crops_extra": "For young blocks it also holds, by leaf year, the share of mature water use and the root depth limit.",
     "crops_user_rows": "20 to 28",
-    "own_values_section": "5"
+    "own_values_section": "5",
+    "summary_file": "workbooks/tree/03_daily_routine/tree_2_weather_entered.xlsx"
   },
   "veg": {
     "title": "Vegetable and field crops",
@@ -25,7 +26,8 @@
     "calc_tabs_text": "",
     "crops_extra": "It also holds the number of days with no irrigation before harvest.",
     "crops_user_rows": "17 to 28",
-    "own_values_section": "5"
+    "own_values_section": "5",
+    "summary_file": "workbooks/veg/03_daily_routine/veg_2_weather_entered.xlsx"
   },
   "forage": {
     "title": "Annual forage crops",
@@ -39,7 +41,8 @@
     "calc_tabs_text": "",
     "crops_extra": "It also holds the number of days with no irrigation before harvest.",
     "crops_user_rows": "9 to 28",
-    "own_values_section": "5"
+    "own_values_section": "5",
+    "summary_file": "workbooks/forage/03_daily_routine/forage_2_weather_entered.xlsx"
   },
   "alfalfa": {
     "title": "Alfalfa",
@@ -53,6 +56,7 @@
     "calc_tabs_text": "Cutting Calc turns your cutting dates into the regrowth cycles, the next expected cutting and the last day to irrigate before it. ",
     "crops_extra": "For alfalfa it also holds the cutting cycle: how long Kc stays low after a cut, how fast it recovers, and how many days the hay needs to dry – that sets when the Summary says HOLD – HAY ON FIELD.",
     "crops_user_rows": "9 to 18",
-    "own_values_section": "6"
+    "own_values_section": "6",
+    "summary_file": "workbooks/alfalfa/03_daily_routine/alf_2_weather_entered.xlsx"
   }
 }

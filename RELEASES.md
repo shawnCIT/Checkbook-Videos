@@ -6,7 +6,7 @@ When a Checkbook workbook changes, check this list to see which episodes need re
 |---|---|---|---|---|
 | 3 Daily routine | all four | 25eebdd | `workbooks/<group>/03_daily_routine/` | Tree/Vine and Annual forage use one-field demo copies (`workbooks/<group>/base/`) |
 | 2 Setting up | all four | 25eebdd | `workbooks/<group>/02_setup/` | Start copy: all answers, weather and log cleared (blankq.py, snapshot.py); answers typed = the demo field |
-| 1 Introduction | all four | 25eebdd (Tree/Vine aa2e91d) | `workbooks/<group>/base/` | veg and alfalfa base = the released grower copies |
+| 1 Introduction | all four | 25eebdd (Tree/Vine aa2e91d) | `workbooks/<group>/base/` | veg and alfalfa base = the released grower copies; cue 9 (Summary) is shown from the episode 3 `_2_weather_entered` copy (mid-season status, water to apply and run time) |
 | 4 During the season | all four | 25eebdd (Tree/Vine base aa2e91d) | `workbooks/<group>/04_season/` | Stage date (alfalfa: cutting) and sensor reading demos, before/after pairs; built with setcell.py |
 | 5 End of season | all four | 25eebdd (Tree/Vine base aa2e91d) | `workbooks/<group>/05_season_end/` | Whole demo season with 40 example acres and flow rates |
 
