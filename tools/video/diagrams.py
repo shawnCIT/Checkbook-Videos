@@ -79,43 +79,50 @@ def diagram1(T):
     return svg(''.join(b))
 
 def diagram2(T):
-    X0, X1, Y0, Y1 = 230, 1560, 250, 860          # chart box: Y0 = full, Y1 = empty
-    days = 21; dx = (X1 - X0) / days; use = 8.5; mad_lvl, stress_lvl = 50, 40
+    X0, X1, Y0, Y1 = 230, 1290, 250, 860          # chart box: Y0 = full, Y1 = empty
+    days = 21; dx = (X1 - X0) / days; use = 8.5
+    mad_lvl, p_hi_lvl, p_lo_lvl = 55, 73, 37        # water left (%): same lines as the cue 2 diagram
     y = lambda lvl: Y1 - (Y1 - Y0) * lvl / 100
     pts, irr_days, rain_day, lvl = [(X0, y(100))], [], 15, 100.0
     for d in range(days):
         xs = X0 + d * dx
         if d == rain_day: lvl = min(100, lvl + 18); pts.append((xs, y(lvl)))
-        if lvl - use < mad_lvl + 4 and d not in irr_days and lvl < 70:       # morning check: irrigate
+        if lvl - use < mad_lvl:                      # morning check: today would cross the irrigation point
             irr_days.append(d); lvl = 100; pts.append((xs, y(lvl)))
         lvl -= use * (0.75 if d == rain_day else 1); pts.append((xs + dx, y(lvl)))
     b = [t(960, 100, T['t2'], 60, INK, 'middle', 'bold')]
     b.append(t(X0, Y0 - 88, T['yaxis'], 38, GREY))
-    area = ' '.join(f'{px:.1f},{py:.1f}' for px, py in pts)
-    b.append(f'<polygon points="{X0},{Y1} {area} {X1},{Y1}" fill="{WATER}" opacity="0.55"/>')
-    b.append(f'<polyline points="{area}" fill="none" stroke="{BLUE}" stroke-width="8" stroke-linejoin="round"/>')
+    line = ' '.join(f'{px:.1f},{py:.1f}' for px, py in pts)
+    b.append(f'<rect x="{X0}" y="{y(mad_lvl)}" width="{X1-X0}" height="{Y1-y(mad_lvl)}" fill="{SOIL}"/>')       # reserve
+    b.append(f'<clipPath id="above"><rect x="{X0}" y="{Y0-5}" width="{X1-X0}" height="{y(mad_lvl)-Y0+5}"/></clipPath>')
+    b.append(f'<polygon points="{X0},{Y1} {line} {X1},{Y1}" fill="{WATER}" clip-path="url(#above)"/>')
+    b.append(t(X0 + 0.62 * (X1 - X0), y(15), T['reserve'] + ' ' + T['reserve2'], 40, '#6d4c2f', 'middle', 'bold'))
+    b.append(f'<polyline points="{line}" fill="none" stroke="{BLUE}" stroke-width="8" stroke-linejoin="round"/>')
     b.append(f'<line x1="{X0}" y1="{Y0}" x2="{X0}" y2="{Y1}" stroke="{INK}" stroke-width="4"/><line x1="{X0}" y1="{Y1}" x2="{X1}" y2="{Y1}" stroke="{INK}" stroke-width="4"/>')
     b.append(f'<line x1="{X0}" y1="{Y0}" x2="{X1}" y2="{Y0}" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 8"/>')
     b.append(t(X0 - 20, Y0 + 14, T['full'], 40, INK, 'end', 'bold') + t(X0 - 20, Y1 + 14, T['empty'], 40, INK, 'end', 'bold'))
-    b.append(f'<line x1="{X0}" y1="{y(mad_lvl)}" x2="{X1}" y2="{y(mad_lvl)}" stroke="{RED}" stroke-width="6" stroke-dasharray="22 14"/>')
-    b.append(t(X1 + 20, y(mad_lvl) - 6, T['mad'].split(' (')[0], 38, RED, 'start', 'bold') + t(X1 + 20, y(mad_lvl) + 40, T['mad2'], 34, RED, 'start', 'bold'))
-    b.append(f'<line x1="{X0}" y1="{y(stress_lvl)}" x2="{X1}" y2="{y(stress_lvl)}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
-    b.append(t(X1 + 20, y(stress_lvl) + 44, T['stress'], 34, ORANGE, 'start', 'bold'))
+    for lvl_ in (p_hi_lvl, p_lo_lvl):
+        b.append(f'<line x1="{X0}" y1="{y(lvl_)}" x2="{X1+20}" y2="{y(lvl_)}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
+    b.append(f'<line x1="{X0}" y1="{y(mad_lvl)}" x2="{X1+20}" y2="{y(mad_lvl)}" stroke="{RED}" stroke-width="7"/>')
+    lx = X1 + 40                                     # labels: last line level with its own line, as in cue 2
+    b.append(t(lx, y(p_hi_lvl) - 34, T['p_upper'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_hi_lvl) + 6, T['p_upper2'], 30, ORANGE))
+    b.append(t(lx, y(mad_lvl) - 38, T['mad'], 40, RED, 'start', 'bold') + t(lx, y(mad_lvl) + 10, T['mad2'], 36, RED, 'start', 'bold'))
+    b.append(t(lx, y(p_lo_lvl) - 34, T['p_lower'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_lo_lvl) + 6, T['p_lower2'], 30, ORANGE))
     for d in range(days + 1):
         xs = X0 + d * dx; b.append(f'<line x1="{xs:.1f}" y1="{Y1}" x2="{xs:.1f}" y2="{Y1+12}" stroke="{INK}" stroke-width="3"/>')
         if d in (1, 7, 14, 21): b.append(t(xs - dx / 2, Y1 + 56, f"{T['day']} {d}", 32, GREY, 'middle'))
     b.append(t(X1, Y1 + 100, T['days'], 34, GREY, 'end'))
-    for d in irr_days:                                   # green circles, as on the Charts tab
+    for d in irr_days:                               # green circles, as on the Charts tab
         xs = X0 + d * dx; b.append(f'<circle cx="{xs:.1f}" cy="{Y1-26}" r="16" fill="{GREEN}"/>')
+    b.append(t(X1 - 10, Y1 - 60, T['irrmark'], 30, GREEN, 'end'))
     xr = X0 + rain_day * dx; ytop = min(py for px, py in pts if abs(px - xr) < 1)
     b.append(t(xr, ytop - 110, T['rainev'], 36, BLUE, 'middle', 'bold'))
     b.append(arrow(xr, ytop - 95, xr, ytop - 22, BLUE, 6))
-    d1 = irr_days[0] if irr_days else 5
-    b.append(t(X0 + 1.2 * dx, y(30), T['uses'], 38, INK) + t(X0 + 1.2 * dx, y(30) + 46, T['uses2'], 38, INK))
-    b.append(arrow(X0 + 2.6 * dx, y(30) - 50, X0 + 2.5 * dx, y(100 - 2.5 * use) + 20, INK, 6))
-    xi = X0 + d1 * dx
-    b.append(t(xi + 14, Y0 - 22, T['refill'] + ' ' + T['refill2'], 38, GREEN, 'start', 'bold'))
-    b.append(t(X1 - 10, Y1 - 20, T['irrmark'], 30, GREEN, 'end'))
+    xi = X0 + irr_days[0] * dx
+    b.append(t(xi + 14, Y0 - 22, T['refill'] + ' ' + T['refill2'], 36, GREEN, 'start', 'bold'))
+    seg = X0 + 2.5 * dx
+    b.append(t(X0 + 20, y(30), T['uses'], 34, INK) + t(X0 + 20, y(30) + 42, T['uses2'], 34, INK))
+    b.append(arrow(seg, y(30) - 40, seg, y(100 - 2.5 * use) + 18, INK, 5))
     return svg(''.join(b))
 
 if __name__ == '__main__':
