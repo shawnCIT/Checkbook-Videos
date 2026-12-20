@@ -92,7 +92,6 @@ def diagram2(T, show_p=False):
             irr_days.append(d); lvl = 100; pts.append((xs, y(lvl)))
         lvl -= use * (0.75 if d == rain_day else 1); pts.append((xs + dx, y(lvl)))
     b = [t(960, 100, T['t2'], 60, INK, 'middle', 'bold')]
-    b.append(t(X0, Y0 - 88, T['yaxis'], 38, GREY))
     line = ' '.join(f'{px:.1f},{py:.1f}' for px, py in pts)
     b.append(f'<rect x="{X0}" y="{y(mad_lvl)}" width="{X1-X0}" height="{Y1-y(mad_lvl)}" fill="{SOIL}"/>')       # reserve
     b.append(f'<clipPath id="above"><rect x="{X0}" y="{Y0-5}" width="{X1-X0}" height="{y(mad_lvl)-Y0+5}"/></clipPath>')
