@@ -2,7 +2,8 @@
 
 Usage: python3 tools/video/diagrams.py [en]
 All words are in TEXT below, so a Spanish or Punjabi version only needs a new dictionary.
-Output: diagrams/ep1_soil_bank_account_<lang>.svg/.png and diagrams/ep1_daily_balance_<lang>.svg/.png
+Output: diagrams/ep1_soil_bank_account, ep1_daily_balance (no p lines) and ep2_mad_and_p (with the
+two possible stress lines), each as <name>_<lang>.svg/.png
 """
 import sys, pathlib, subprocess, html
 
@@ -50,7 +51,7 @@ def plant(cx, ground):
         s.append(f'<path d="M{cx},{ground} Q{cx+dx*0.4},{ground+dy*0.5} {cx+dx},{ground+dy}" stroke="#8d6e4a" stroke-width="5" fill="none" stroke-linecap="round"/>')
     return ''.join(s)
 
-def diagram1(T):
+def diagram1(T, show_p=False):
     x0, x1, top, bot = 700, 1220, 330, 910
     H = bot - top; mad = top + 0.45 * H; p_hi = top + 0.27 * H; p_lo = top + 0.63 * H
     b = [t(960, 100, T['t1'], 64, INK, 'middle', 'bold')]
@@ -64,13 +65,13 @@ def diagram1(T):
     for y, a, c in ((top, T['full'], T['full2']), (bot, T['empty'], T['empty2'])):     # left scale
         b.append(f'<line x1="{x0-40}" y1="{y}" x2="{x0}" y2="{y}" stroke="{INK}" stroke-width="4"/>')
         b.append(t(x0 - 55, y - 4, a, 44, INK, 'end', 'bold') + t(x0 - 55, y + 42, c, 36, GREY, 'end'))
-    for y in (p_hi, p_lo):                                                              # two possible stress points
+    for y in ((p_hi, p_lo) if show_p else ()):                                          # two possible stress points
         b.append(f'<line x1="{x0-20}" y1="{y}" x2="{x1+40}" y2="{y}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
     b.append(f'<line x1="{x0-20}" y1="{mad}" x2="{x1+40}" y2="{mad}" stroke="{RED}" stroke-width="7"/>')
-    b.append(t(x1 + 60, p_hi - 34, T['p_upper'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_upper2'], 32, ORANGE))
+    if show_p: b.append(t(x1 + 60, p_hi - 34, T['p_upper'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_upper2'], 32, ORANGE))
     b.append(t(x1 + 60, mad - 38, T['mad'], 44, RED, 'start', 'bold') + t(x1 + 60, mad + 10, T['mad2'], 40, RED, 'start', 'bold'))
-    b.append(t(x1 + 60, p_lo - 34, T['p_lower'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 6, T['p_lower2'], 32, ORANGE))
-    b.append(t(x1 + 60, 815, T['p_note'], 32, INK, 'start', 'bold') + t(x1 + 60, 855, T['p_note2'], 32, INK, 'start', 'bold'))
+    if show_p: b.append(t(x1 + 60, p_lo - 34, T['p_lower'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 6, T['p_lower2'], 32, ORANGE))
+    if show_p: b.append(t(x1 + 60, 815, T['p_note'], 32, INK, 'start', 'bold') + t(x1 + 60, 855, T['p_note2'], 32, INK, 'start', 'bold'))
     b.append(t(260, 175, T['deposits'], 52, GREEN, 'start', 'bold') + t(260, 232, T['rain'], 42, INK) + t(260, 282, T['irr'], 42, INK))
     b.append(arrow(520, 230, 745, 302, GREEN, 12, curve=(680, 205)))
     b.append(t(1440, 175, T['withdrawal'], 52, ORANGE, 'start', 'bold') + t(1440, 232, T['use'], 42, INK) + t(1440, 282, T['use2'], 42, GREY))
@@ -78,7 +79,7 @@ def diagram1(T):
     b.append(t(960, 1045, T['cap1'], 36, GREY, 'middle'))
     return svg(''.join(b))
 
-def diagram2(T):
+def diagram2(T, show_p=False):
     X0, X1, Y0, Y1 = 230, 1290, 250, 860          # chart box: Y0 = full, Y1 = empty
     days = 21; dx = (X1 - X0) / days; use = 8.5
     mad_lvl, p_hi_lvl, p_lo_lvl = 55, 73, 37        # water left (%): same lines as the cue 2 diagram
@@ -101,13 +102,13 @@ def diagram2(T):
     b.append(f'<line x1="{X0}" y1="{Y0}" x2="{X0}" y2="{Y1}" stroke="{INK}" stroke-width="4"/><line x1="{X0}" y1="{Y1}" x2="{X1}" y2="{Y1}" stroke="{INK}" stroke-width="4"/>')
     b.append(f'<line x1="{X0}" y1="{Y0}" x2="{X1}" y2="{Y0}" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 8"/>')
     b.append(t(X0 - 20, Y0 + 14, T['full'], 40, INK, 'end', 'bold') + t(X0 - 20, Y1 + 14, T['empty'], 40, INK, 'end', 'bold'))
-    for lvl_ in (p_hi_lvl, p_lo_lvl):
+    for lvl_ in ((p_hi_lvl, p_lo_lvl) if show_p else ()):
         b.append(f'<line x1="{X0}" y1="{y(lvl_)}" x2="{X1+20}" y2="{y(lvl_)}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
     b.append(f'<line x1="{X0}" y1="{y(mad_lvl)}" x2="{X1+20}" y2="{y(mad_lvl)}" stroke="{RED}" stroke-width="7"/>')
     lx = X1 + 40                                     # labels: last line level with its own line, as in cue 2
-    b.append(t(lx, y(p_hi_lvl) - 34, T['p_upper'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_hi_lvl) + 6, T['p_upper2'], 30, ORANGE))
+    if show_p: b.append(t(lx, y(p_hi_lvl) - 34, T['p_upper'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_hi_lvl) + 6, T['p_upper2'], 30, ORANGE))
     b.append(t(lx, y(mad_lvl) - 38, T['mad'], 40, RED, 'start', 'bold') + t(lx, y(mad_lvl) + 10, T['mad2'], 36, RED, 'start', 'bold'))
-    b.append(t(lx, y(p_lo_lvl) - 34, T['p_lower'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_lo_lvl) + 6, T['p_lower2'], 30, ORANGE))
+    if show_p: b.append(t(lx, y(p_lo_lvl) - 34, T['p_lower'], 34, ORANGE, 'start', 'bold') + t(lx, y(p_lo_lvl) + 6, T['p_lower2'], 30, ORANGE))
     for d in range(days + 1):
         xs = X0 + d * dx; b.append(f'<line x1="{xs:.1f}" y1="{Y1}" x2="{xs:.1f}" y2="{Y1+12}" stroke="{INK}" stroke-width="3"/>')
         if d in (1, 7, 14, 21): b.append(t(xs - dx / 2, Y1 + 56, f"{T['day']} {d}", 32, GREY, 'middle'))
@@ -128,7 +129,9 @@ def diagram2(T):
 if __name__ == '__main__':
     lang = sys.argv[1] if len(sys.argv) > 1 else 'en'
     out = pathlib.Path(__file__).resolve().parents[2] / 'diagrams'; out.mkdir(exist_ok=True)
-    for name, fn in (('ep1_soil_bank_account', diagram1), ('ep1_daily_balance', diagram2)):
-        p = out / f'{name}_{lang}.svg'; p.write_text(fn(TEXT[lang]), encoding='utf8')
+    jobs = (('ep1_soil_bank_account', diagram1, False), ('ep1_daily_balance', diagram2, False),
+            ('ep2_mad_and_p', diagram1, True))           # p and MAD are explained later, in episode 2
+    for name, fn, show_p in jobs:
+        p = out / f'{name}_{lang}.svg'; p.write_text(fn(TEXT[lang], show_p), encoding='utf8')
         subprocess.run(['rsvg-convert', '-w', '1920', '-h', '1080', '-o', str(p.with_suffix('.png')), str(p)], check=True)
         print('wrote', p.relative_to(out.parent), 'and .png')

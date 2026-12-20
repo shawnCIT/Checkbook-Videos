@@ -60,7 +60,8 @@ so the series look and sound like one family.
 - `RELEASES.md` – which Checkbook version each episode was built from.
 - `VIDEOS.md` – links to the Google Drive folders, and a table to fill in for each video.
 - `diagrams/` – the diagrams used in the videos (PNG for the video, SVG to edit). Episode 1 uses
-  `ep1_soil_bank_account_en.png` (cue 2) and `ep1_daily_balance_en.png` (cue 3). They are drawn by
+  `ep1_soil_bank_account_en.png` (cue 2) and `ep1_daily_balance_en.png` (cue 3);
+  `ep2_mad_and_p_en.png` (MAD and crop stress, p) is kept for episode 2 and not used in a script yet. They are drawn by
   `tools/video/diagrams.py`; to change a word, edit its `TEXT` list and run the script again.
 - `captions/` – empty for now (subtitles go here).
 
