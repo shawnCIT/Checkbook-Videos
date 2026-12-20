@@ -52,7 +52,7 @@ def plant(cx, ground):
 
 def diagram1(T):
     x0, x1, top, bot = 700, 1220, 330, 910
-    H = bot - top; mad = top + 0.45 * H; p_hi = top + 0.31 * H; p_lo = top + 0.59 * H
+    H = bot - top; mad = top + 0.45 * H; p_hi = top + 0.27 * H; p_lo = top + 0.63 * H
     b = [t(960, 100, T['t1'], 64, INK, 'middle', 'bold')]
     b.append(f'<rect x="{x0}" y="{top}" width="{x1-x0}" height="{H}" rx="18" fill="{SOIL}" stroke="#8d6e4a" stroke-width="6"/>')
     # the water left reaches exactly the irrigation point: the brown part above it is the water used (MAD)
@@ -68,8 +68,8 @@ def diagram1(T):
         b.append(f'<line x1="{x0-20}" y1="{y}" x2="{x1+40}" y2="{y}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
     b.append(f'<line x1="{x0-20}" y1="{mad}" x2="{x1+40}" y2="{mad}" stroke="{RED}" stroke-width="7"/>')
     b.append(t(x1 + 60, p_hi - 34, T['p_upper'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_upper2'], 32, ORANGE))
-    b.append(t(x1 + 60, mad + 2, T['mad'], 44, RED, 'start', 'bold') + t(x1 + 60, mad + 50, T['mad2'], 40, RED, 'start', 'bold'))
-    b.append(t(x1 + 60, p_lo + 40, T['p_lower'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 80, T['p_lower2'], 32, ORANGE))
+    b.append(t(x1 + 60, mad - 38, T['mad'], 44, RED, 'start', 'bold') + t(x1 + 60, mad + 10, T['mad2'], 40, RED, 'start', 'bold'))
+    b.append(t(x1 + 60, p_lo - 34, T['p_lower'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 6, T['p_lower2'], 32, ORANGE))
     b.append(t(x1 + 60, 815, T['p_note'], 32, INK, 'start', 'bold') + t(x1 + 60, 855, T['p_note2'], 32, INK, 'start', 'bold'))
     b.append(t(260, 175, T['deposits'], 52, GREEN, 'start', 'bold') + t(260, 232, T['rain'], 42, INK) + t(260, 282, T['irr'], 42, INK))
     b.append(arrow(520, 230, 745, 302, GREEN, 12, curve=(680, 205)))
