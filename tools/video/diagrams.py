@@ -13,10 +13,10 @@ TEXT = {
         'withdrawal': 'Withdrawal', 'use': '− Crop water use', 'use2': '(ETo × Kc)',
         'full': 'Full', 'full2': 'field capacity', 'empty': 'Empty', 'empty2': 'wilting point',
         'mad': 'Irrigation point (MAD)', 'mad2': '→ IRRIGATE NOW', 'stress': 'Crop stress begins',
-        'p_above': 'Stress begins here (p above MAD):', 'p_above2': 'the crop is stressed before you irrigate',
-        'p_below': 'Stress begins here (p below MAD):', 'p_below2': 'you irrigate before stress begins',
+        'p_upper': 'Stress begins here (p below MAD):', 'p_upper2': 'the crop is stressed before you irrigate',
+        'p_lower': 'Stress begins here (p above MAD):', 'p_lower2': 'you irrigate before stress begins',
+        'avail': 'Water the crop uses', 'avail2': 'before you irrigate', 'reserve': 'Water kept', 'reserve2': 'in reserve',
         'p_note': 'p can be above or below MAD,', 'p_note2': 'depending on your irrigation decisions.',
-        'used': 'Water used',
         'water': 'Water left in', 'water2': 'the root zone',
         'cap1': 'The checkbook keeps this balance every day and tells you when to irrigate and how much.',
         't2': 'Day by day: the balance falls, irrigation refills it',
@@ -56,20 +56,20 @@ def diagram1(T):
     b = [t(960, 100, T['t1'], 64, INK, 'middle', 'bold')]
     b.append(f'<rect x="{x0}" y="{top}" width="{x1-x0}" height="{H}" rx="18" fill="{SOIL}" stroke="#8d6e4a" stroke-width="6"/>')
     # the water left reaches exactly the irrigation point: the brown part above it is the water used (MAD)
-    b.append(f'<path d="M{x0+3},{mad} L{x1-3},{mad} L{x1-3},{bot-18} Q{x1-3},{bot-3} {x1-18},{bot-3} L{x0+18},{bot-3} Q{x0+3},{bot-3} {x0+3},{bot-18} Z" fill="{WATER}"/>')
+    b.append(f'<path d="M{x0+3},{mad} L{x1-3},{mad} L{x1-3},{top+18} Q{x1-3},{top+3} {x1-18},{top+3} L{x0+18},{top+3} Q{x0+3},{top+3} {x0+3},{top+18} Z" fill="{WATER}"/>')
     b.append(f'<rect x="{x0-20}" y="{top-14}" width="{x1-x0+40}" height="16" rx="6" fill="#7cb342"/>')
     b.append(plant(960, top - 6))
-    b.append(t(x1 - 24, top + 52, T['used'], 36, '#6d4c2f', 'end', 'bold'))
-    b.append(t(960, 790, T['water'], 42, '#ffffff', 'middle', 'bold') + t(960, 842, T['water2'], 42, '#ffffff', 'middle', 'bold'))
+    b.append(t(x0 - 55, (top + mad) / 2 + 2, T['avail'], 36, BLUE, 'end', 'bold') + t(x0 - 55, (top + mad) / 2 + 46, T['avail2'], 36, BLUE, 'end', 'bold'))
+    b.append(t(960, 790, T['reserve'], 42, '#6d4c2f', 'middle', 'bold') + t(960, 842, T['reserve2'], 42, '#6d4c2f', 'middle', 'bold'))
     for y, a, c in ((top, T['full'], T['full2']), (bot, T['empty'], T['empty2'])):     # left scale
         b.append(f'<line x1="{x0-40}" y1="{y}" x2="{x0}" y2="{y}" stroke="{INK}" stroke-width="4"/>')
         b.append(t(x0 - 55, y - 4, a, 44, INK, 'end', 'bold') + t(x0 - 55, y + 42, c, 36, GREY, 'end'))
     for y in (p_hi, p_lo):                                                              # two possible stress points
         b.append(f'<line x1="{x0-20}" y1="{y}" x2="{x1+40}" y2="{y}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
     b.append(f'<line x1="{x0-20}" y1="{mad}" x2="{x1+40}" y2="{mad}" stroke="{RED}" stroke-width="7"/>')
-    b.append(t(x1 + 60, p_hi - 34, T['p_above'], 34, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_above2'], 32, ORANGE))
+    b.append(t(x1 + 60, p_hi - 34, T['p_upper'], 34, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_upper2'], 32, ORANGE))
     b.append(t(x1 + 60, mad + 2, T['mad'], 44, RED, 'start', 'bold') + t(x1 + 60, mad + 50, T['mad2'], 40, RED, 'start', 'bold'))
-    b.append(t(x1 + 60, p_lo + 40, T['p_below'], 34, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 80, T['p_below2'], 32, ORANGE))
+    b.append(t(x1 + 60, p_lo + 40, T['p_lower'], 34, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 80, T['p_lower2'], 32, ORANGE))
     b.append(t(x1 + 60, 815, T['p_note'], 32, INK, 'start', 'bold') + t(x1 + 60, 855, T['p_note2'], 32, INK, 'start', 'bold'))
     b.append(t(260, 175, T['deposits'], 52, GREEN, 'start', 'bold') + t(260, 232, T['rain'], 42, INK) + t(260, 282, T['irr'], 42, INK))
     b.append(arrow(520, 230, 745, 302, GREEN, 12, curve=(680, 205)))
