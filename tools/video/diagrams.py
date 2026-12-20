@@ -15,7 +15,6 @@ TEXT = {
         'mad': 'Irrigation point (MAD)', 'mad2': '→ IRRIGATE NOW', 'stress': 'Crop stress begins',
         'p_upper': 'p less than MAD:', 'p_upper2': 'the crop is stressed before you irrigate',
         'p_lower': 'p greater than MAD:', 'p_lower2': 'you irrigate before stress begins',
-        'p_lines': 'Crop stress begins (p)', 'p_lines2': 'two possible places',
         'avail': 'Water the crop uses', 'avail2': 'before you irrigate', 'reserve': 'Water kept', 'reserve2': 'in reserve',
         'p_note': 'p can be less than or greater than MAD,', 'p_note2': 'depending on your irrigation decisions.',
         'water': 'Water left in', 'water2': 'the root zone',
@@ -68,7 +67,6 @@ def diagram1(T):
     for y in (p_hi, p_lo):                                                              # two possible stress points
         b.append(f'<line x1="{x0-20}" y1="{y}" x2="{x1+40}" y2="{y}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="10 10"/>')
     b.append(f'<line x1="{x0-20}" y1="{mad}" x2="{x1+40}" y2="{mad}" stroke="{RED}" stroke-width="7"/>')
-    b.append(t(x0 - 55, p_lo - 4, T['p_lines'], 36, ORANGE, 'end', 'bold') + t(x0 - 55, p_lo + 38, T['p_lines2'], 32, ORANGE, 'end'))
     b.append(t(x1 + 60, p_hi - 34, T['p_upper'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_hi + 6, T['p_upper2'], 32, ORANGE))
     b.append(t(x1 + 60, mad + 2, T['mad'], 44, RED, 'start', 'bold') + t(x1 + 60, mad + 50, T['mad2'], 40, RED, 'start', 'bold'))
     b.append(t(x1 + 60, p_lo + 40, T['p_lower'], 36, ORANGE, 'start', 'bold') + t(x1 + 60, p_lo + 80, T['p_lower2'], 32, ORANGE))
