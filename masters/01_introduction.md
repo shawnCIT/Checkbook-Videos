@@ -13,10 +13,10 @@ using the same steps the Instructions tab gives.
 ### Cue 1 – Title card: "{series_title} – Irrigation Checkbook. 1: Introduction".
 This is the Irrigation Checkbook for {crop_group}. It tells you when to irrigate each {unit} and how much water to put on. In this first video we look at what the checkbook does, what you need to use it, and every tab in the workbook.
 
-### Cue 2 – Diagram: soil as a bank account (deposits: rain, irrigation; withdrawals: crop water use).
+### Cue 2 – Diagram `diagrams/ep1_soil_bank_account_en.png`: point at Deposits, Withdrawal, Full and Empty, then the red and orange lines.
 Think of the soil in the root zone as a bank account for water. Rain and irrigation are deposits. Every day the crop makes a withdrawal: the crop water use, which the checkbook works out from the weather (the reference ET, or ETo) and the crop's stage. When the balance drops to your irrigation point, the checkbook says IRRIGATE NOW, and it tells you how much to put back.
 
-### Cue 3 – Diagram: the same account, with the balance line falling to the irrigation point.
+### Cue 3 – Diagram `diagrams/ep1_daily_balance_en.png`: follow the blue line down, then up at each green irrigation mark; point at the rain.
 The checkbook keeps this balance day by day for up to five {units}, from the start of the season to the end. It uses the FAO-56 method and crop values from FAO and University of California research.
 
 ### Cue 4 – Excel open on the Summary tab.
