@@ -1,0 +1,152 @@
+{
+  "_about": "See masters/01_introduction.screens.json for the format. Extra keys: ref = the workbook the reference picture is drawn from (the result of the step), when it differs from the one you record in; a shot may give cols + find (regex on column col's text), date (a date row in column A) or last (last filled row), with before/after rows.",
+  "files": {
+    "end": "workbooks/{g}/05_season_end/{p}_5_season_end.xlsx"
+  },
+  "scenes": {
+    "Summary at season end": {
+      "open": "end",
+      "start": "Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Status pointed at"
+    },
+    "Weather Log totals": {
+      "open": "end",
+      "start": "Weather Log tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Weather Log",
+          "range": "A1:K14"
+        }
+      ],
+      "end": "The \"This season so far\" box"
+    },
+    "Irrigation Log totals": {
+      "open": "end",
+      "start": "Irrigation Log tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Irrigation Log",
+          "cols": "A:I",
+          "last": true,
+          "before": 10,
+          "after": 2
+        }
+      ],
+      "end": "Last rows; Irrigations recorded pointed at"
+    },
+    "Cuttings: the season's record": {
+      "open": "end",
+      "start": "Cuttings tab",
+      "shots": [
+        {
+          "sheet": "Cuttings",
+          "range": "A1:L25"
+        }
+      ],
+      "end": "Cutting 9 = skip pointed at"
+    },
+    "Water Balance: season totals": {
+      "open": "end",
+      "start": "Water Balance tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Water Balance",
+          "range": "A1:Q12"
+        }
+      ],
+      "end": "The season box"
+    },
+    "Was the crop short of water?": {
+      "open": "end",
+      "start": "Water Balance, the season box",
+      "shots": [
+        {
+          "sheet": "Water Balance",
+          "range": "A1:Q12"
+        }
+      ],
+      "end": "ETc act and ETc pointed at"
+    },
+    "The day-by-day table": {
+      "open": "end",
+      "start": "Water Balance, top of the table",
+      "shots": [
+        {
+          "sheet": "Water Balance",
+          "range": "A1:Q35"
+        }
+      ],
+      "end": "Part way down the table"
+    },
+    "Charts: soil water": {
+      "open": "end",
+      "start": "Charts tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Charts",
+          "range": "A1:L40"
+        }
+      ],
+      "end": "Chart 1 markings pointed at"
+    },
+    "Charts: water use": {
+      "open": "end",
+      "start": "Charts tab, chart 1",
+      "shots": [
+        {
+          "sheet": "Charts",
+          "range": "A40:L75"
+        }
+      ],
+      "end": "Chart 3 on screen"
+    },
+    "Charts: weekly balance": {
+      "open": "end",
+      "start": "Charts tab, chart 3",
+      "shots": [
+        {
+          "sheet": "Charts",
+          "range": "A76:L103"
+        },
+        {
+          "sheet": "Charts",
+          "range": "A1:L12",
+          "label": "Charts (Show from / Show to)"
+        }
+      ],
+      "end": "Show from and Show to cleared again"
+    },
+    "Starting next season": {
+      "open": "end",
+      "start": "Instructions tab",
+      "shots": [
+        {
+          "sheet": "Instructions",
+          "cols": "B:C",
+          "col": "B",
+          "find": "For the next season",
+          "before": 0,
+          "after": 6
+        }
+      ],
+      "end": "The last step pointed at"
+    },
+    "The whole season": {
+      "open": "end",
+      "start": "Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary, still (the end card follows)"
+    }
+  }
+}

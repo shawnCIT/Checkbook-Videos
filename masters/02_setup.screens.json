@@ -1,0 +1,250 @@
+{
+  "_about": "See masters/01_introduction.screens.json for the format. Extra keys: ref = the workbook the reference picture is drawn from (the result of the step), when it differs from the one you record in; a shot may give cols + find (regex on column col's text), date (a date row in column A) or last (last filled row), with before/after rows.",
+  "files": {
+    "start": "workbooks/{g}/02_setup/{p}_2_setup_start.xlsx",
+    "done": "workbooks/{g}/02_setup/{p}_2_setup_done.xlsx"
+  },
+  "scenes": {
+    "Save a copy for the season": {
+      "open": "start",
+      "start": "the workbook just opened, Questions tab",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^1\\. The season",
+          "after": 5,
+          "before": 1
+        }
+      ],
+      "end": "Excel title bar shows the new name"
+    },
+    "How the Questions tab works": {
+      "open": "start",
+      "start": "Questions tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "range": "A1:G26"
+        }
+      ],
+      "end": "Questions tab, a → link pointed at"
+    },
+    "Season start": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 1",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^1\\. The season",
+          "after": 5,
+          "before": 1
+        }
+      ],
+      "end": "Section 1 filled in: season start and weather source"
+    },
+    "Rain settings": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 1",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^1\\. The season",
+          "after": 6,
+          "before": 1
+        }
+      ],
+      "end": "Rain rows still blank"
+    },
+    "Name, acres and crop": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 2",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^2\\. Your ",
+          "after": 5,
+          "before": 1
+        }
+      ],
+      "end": "Name, acres and crop filled in for the first field"
+    },
+    "Typical dates": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 2",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^2\\. Your ",
+          "after": 10,
+          "before": 1
+        }
+      ],
+      "end": "The grey typical dates pointed at"
+    },
+    "Soil": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, the soil question",
+      "shots": [
+        {
+          "sheet": "Help",
+          "cols": "B:C",
+          "col": "B",
+          "find": "Soil feel test",
+          "before": 0,
+          "after": 14,
+          "label": "Help (soil feel test)"
+        },
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^What is your soil like",
+          "after": 4,
+          "before": 1
+        }
+      ],
+      "end": "Back on the Questions tab, Sandy loam picked"
+    },
+    "Soil water at the start": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, the soil water question",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "is the soil full of water",
+          "after": 4,
+          "before": 2
+        }
+      ],
+      "end": "The question still blank"
+    },
+    "Irrigation system and flow rate": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, the irrigation system question",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^How do you irrigate",
+          "after": 5,
+          "before": 1
+        }
+      ],
+      "end": "System, flow rate and unit filled in"
+    },
+    "Irrigation target": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 3",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^3\\. Your irrigation target",
+          "after": 7,
+          "before": 1
+        }
+      ],
+      "end": "Section 3 rows still blank"
+    },
+    "How much water each time": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, end of section 3",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^How much water to put on each time",
+          "after": 1,
+          "before": 6
+        }
+      ],
+      "end": "The question still blank"
+    },
+    "Irrigating around cuttings": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 4",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "Irrigating around cuttings",
+          "after": 6,
+          "before": 1
+        }
+      ],
+      "end": "Section 4 rows still blank"
+    },
+    "The result": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section Result",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^\\d\\. Result",
+          "after": 5,
+          "before": 1
+        }
+      ],
+      "end": "Check = OK and the result rows"
+    },
+    "Section for growers and advisors": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, Result",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "For growers",
+          "after": 10,
+          "before": 1
+        }
+      ],
+      "end": "The section on screen, nothing typed"
+    },
+    "More fields": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab, section 2",
+      "shots": [
+        {
+          "sheet": "Questions",
+          "cols": "A:G",
+          "find": "^2\\. Your ",
+          "after": 8,
+          "before": 1
+        }
+      ],
+      "end": "Column of the next field pointed at"
+    },
+    "Summary: waiting for weather": {
+      "open": "start",
+      "ref": "done",
+      "start": "Questions tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary shows NO WEATHER DATA; file saved"
+    }
+  }
+}

@@ -1,1 +1,0 @@
-The Help tab explains each question in more detail. On the Questions tab, each question has a short note with a link. The link jumps to the right part of Help, and a link there brings you back.

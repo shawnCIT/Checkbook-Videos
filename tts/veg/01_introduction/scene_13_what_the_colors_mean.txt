@@ -1,1 +1,0 @@
-The colors mean the same thing on every tab. Yellow is for you to type in. Grey is calculated. Red means something needs checking, and the Check column next to it tells you what.

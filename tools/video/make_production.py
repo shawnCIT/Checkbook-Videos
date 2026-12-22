@@ -3,7 +3,7 @@
 Each folder holds everything for one video, in scene order:
   00_START_HERE.md                      checklist: one block per scene (what to show, what to record, voice file)
   workbooks/                            only the workbooks this episode records from
-  scene_NN_<title>.txt                  voice text to paste into Google Vids (same as tts/)
+  scene_NN_<title>.txt                  voice text to paste into Google Vids (pronunciation fixes applied)
   scene_NN_<title>.png                  picture to use in the video (title card, diagram, end card)
   scene_NN_<title>_SCREEN.png           reference only: what the Excel screen should look like (not in the video)
 
@@ -28,13 +28,46 @@ def sheets_of(xlsx):
     wb = zipfile.ZipFile(xlsx).read('xl/workbook.xml').decode('utf8')
     return [html.unescape(n) for n in re.findall(r'<sheet [^>]*name="([^"]+)"', wb)]
 
-def render(xlsx, sheet, rng):
+_books = {}
+def values_of(xlsx):
+    if xlsx not in _books:
+        import openpyxl, warnings; warnings.filterwarnings('ignore')
+        _books[xlsx] = openpyxl.load_workbook(xlsx, data_only=True)
+    return _books[xlsx]
+
+def area(xlsx, shot, v):
+    """Turn a shot into (cell range, rows to hide). A shot gives either range, or cols plus one of:
+    find (regex on the text in column col, default A), date (month/day/year in column A) or last (last
+    filled row). before/after: rows to show around the row found. For date and last, the header rows
+    1-4 stay on top and the rows in between are hidden."""
+    if 'range' in shot: return shot['range'], ''
+    import datetime as dt
+    ws = values_of(xlsx)[shot['sheet']]; c1, c2 = shot['cols'].split(':')
+    col = openpyxl_col(shot.get('col', 'A')); b, a = shot.get('before', 1), shot.get('after', 12)
+    if 'find' in shot:
+        pat = re.compile(shot['find'].format(**v))
+        r = next(r for r in range(1, ws.max_row + 1) if pat.search(str(ws.cell(r, col).value or '')))
+        return f'{c1}{max(1, r - b)}:{c2}{r + a}', ''
+    if 'date' in shot:
+        d = dt.datetime.strptime(shot['date'].format(**v), '%m/%d/%Y').date()
+        r = next(r for r in range(5, ws.max_row + 1)
+                 if isinstance(ws.cell(r, 1).value, dt.datetime) and ws.cell(r, 1).value.date() == d)
+    else:
+        r = max(r for r in range(5, ws.max_row + 1) if ws.cell(r, 1).value not in (None, ''))
+    return f'{c1}1:{c2}{r + a}', (f'5-{r - b - 1}' if r - b - 1 >= 5 else '')
+
+def openpyxl_col(letters):
+    n = 0
+    for ch in letters: n = n * 26 + ord(ch) - 64
+    return n
+
+def render(xlsx, sheet, rng, hide=''):
     CACHE.mkdir(exist_ok=True)
-    key = hashlib.md5(f'{xlsx.stat().st_mtime}{xlsx}{sheet}{rng}'.encode()).hexdigest()[:16]
+    key = hashlib.md5(f'{xlsx.stat().st_mtime}{xlsx}{sheet}{rng}{hide}'.encode()).hexdigest()[:16]
     out = CACHE / f'{key}.png'
     if not out.exists():
-        subprocess.run(['python3', str(RENDER), str(xlsx), sheet, rng, str(out)], check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.run(['python3', str(RENDER), str(xlsx), sheet, rng, str(out)] + ([hide] if hide else []),
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return Image.open(out)
 
 def reference(num, title, shots, dest):
@@ -74,8 +107,8 @@ def main(args):
             for name, data in keep.items(): (out / name).write_bytes(data)
             files = {k: f.format(g=group, p=p, **{kk: vv for kk, vv in v.items() if isinstance(vv, str)})
                      for k, f in spec['files'].items()}
-            for f in set(files.values()):
-                if (ROOT / f).exists(): shutil.copy2(ROOT / f, out / 'workbooks')
+            files = {k: f for k, f in files.items() if (ROOT / f).exists()}
+            for f in set(files.values()): shutil.copy2(ROOT / f, out / 'workbooks')
             total = sum(seconds(s[3]) for s in scenes) + 5
             md = [f'# {series} – Episode {ep_no}: {ep_title}', '',
                   f'Everything for this video is in this folder, in scene order. Generated from `masters/{m.name}`;',
@@ -101,14 +134,15 @@ def main(args):
                     md += ['- **Record in Excel** (one clip, name it `' + f'{group}_{ep_no:02d}_scene_{i:02d}.mp4`)']
                     if sc:
                         wbf = pathlib.Path(files[sc['open']]).name
-                        have = sheets_of(ROOT / files[sc['open']])
+                        ref = ROOT / files[sc.get('ref', sc['open'])]
+                        have = sheets_of(ref)
                         shots = [s for s in sc['shots'] if s['sheet'] in have]
                         md += [f'  - **Open:** `{wbf}`', f'  - **Start on:** {sc["start"]}',
                                f'  - **Do:** {screen}', f'  - **End on:** {sc["end"]}',
                                f'  - **Tabs you will show:** ' + ', '.join(s['sheet'] for s in shots),
-                               f'  - **Looks like:** `{base}_SCREEN.png`']
+                               f'  - **Looks like:** `{base}_SCREEN.png`' + (f' (drawn from `{ref.name}`, the result of this step)' if ref.name != wbf else '')]
                         if do_screens:
-                            reference(i, title, [(s['sheet'], render(ROOT / files[sc['open']], s['sheet'], s['range']))
+                            reference(i, title, [(s.get('label', s['sheet']), render(ref, s['sheet'], *area(ref, s, v)))
                                                  for s in shots], out / f'{base}_SCREEN.png')
                     else:
                         md += [f'  - **Do:** {screen}']

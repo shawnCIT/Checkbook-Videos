@@ -1,1 +1,0 @@
-The Water Balance tab shows the numbers for one field, day by day: water use, rain, irrigation, and the water left in the soil. The Charts tab shows the same season as pictures. On both tabs, you pick the field at the top.

@@ -1,0 +1,156 @@
+{
+  "_about": "See masters/01_introduction.screens.json for the format. Extra keys: ref = the workbook the reference picture is drawn from (the result of the step), when it differs from the one you record in; a shot may give cols + find (regex on column col's text), date (a date row in column A) or last (last filled row), with before/after rows.",
+  "files": {
+    "stage_before": "workbooks/{g}/04_season/{p}_4a_stage_before.xlsx",
+    "stage_after": "workbooks/{g}/04_season/{p}_4b_stage_recorded.xlsx",
+    "cut_planned": "workbooks/{g}/04_season/{p}_4a_cut_planned.xlsx",
+    "cut_confirmed": "workbooks/{g}/04_season/{p}_4b_cut_confirmed.xlsx",
+    "sensor_before": "workbooks/{g}/04_season/{p}_4c_sensor_before.xlsx",
+    "sensor_after": "workbooks/{g}/04_season/{p}_4d_sensor_recorded.xlsx"
+  },
+  "scenes": {
+    "Observations tab": {
+      "open": "sensor_before",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Observations",
+          "range": "A1:R20"
+        }
+      ],
+      "end": "Observations, the notes on the right"
+    },
+    "Crop stage: the plan": {
+      "open": "stage_before",
+      "start": "Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Growth stage and Kc pointed at"
+    },
+    "Crop stage: record the date": {
+      "open": "stage_before",
+      "ref": "stage_after",
+      "start": "Observations tab, first empty row",
+      "shots": [
+        {
+          "sheet": "Observations",
+          "range": "A1:R20"
+        }
+      ],
+      "end": "The new row with Check = OK"
+    },
+    "Crop stage: the result": {
+      "open": "stage_after",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Growth stage = Mid-season pointed at"
+    },
+    "Cuttings tab": {
+      "open": "cut_planned",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Cuttings",
+          "range": "A1:L25"
+        }
+      ],
+      "end": "Cuttings table pointed at"
+    },
+    "A cutting is due": {
+      "open": "cut_planned",
+      "start": "Cuttings tab",
+      "shots": [
+        {
+          "sheet": "Cuttings",
+          "range": "A1:L25"
+        },
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary, HOLD – CONFIRM CUTTING and its Data note"
+    },
+    "Cut-on date entered": {
+      "open": "cut_planned",
+      "ref": "cut_confirmed",
+      "start": "Cuttings tab, cutting 3",
+      "shots": [
+        {
+          "sheet": "Cuttings",
+          "range": "A1:L25"
+        },
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary, HOLD – HAY ON FIELD and its Data note"
+    },
+    "Soil moisture reading: before": {
+      "open": "sensor_before",
+      "start": "Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Status and available water pointed at"
+    },
+    "Enter the sensor reading": {
+      "open": "sensor_before",
+      "ref": "sensor_after",
+      "start": "Observations tab, first empty row",
+      "shots": [
+        {
+          "sheet": "Observations",
+          "range": "A1:R20"
+        }
+      ],
+      "end": "The new row with Check = OK"
+    },
+    "Sensor reading: the result": {
+      "open": "sensor_after",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "The new status pointed at"
+    },
+    "Changing the irrigation target": {
+      "open": "sensor_after",
+      "start": "Observations tab, a new row",
+      "shots": [
+        {
+          "sheet": "Observations",
+          "range": "A1:R20"
+        }
+      ],
+      "end": "The list open on the Target MAD change line; nothing entered"
+    },
+    "Make it a habit": {
+      "open": "sensor_after",
+      "start": "Observations tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Daily routine links, line 3 pointed at"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_about": "See masters/01_introduction.screens.json for the format. Extra keys: ref = the workbook the reference picture is drawn from (the result of the step), when it differs from the one you record in; a shot may give cols + find (regex on column col's text), date (a date row in column A) or last (last filled row), with before/after rows.",
+  "files": {
+    "before": "workbooks/{g}/03_daily_routine/{p}_1_before.xlsx",
+    "weather": "workbooks/{g}/03_daily_routine/{p}_2_weather_entered.xlsx",
+    "logged": "workbooks/{g}/03_daily_routine/{p}_3_irrigation_logged.xlsx",
+    "next": "workbooks/{g}/03_daily_routine/{p}_4_next_morning.xlsx"
+  },
+  "scenes": {
+    "Open the Summary": {
+      "open": "before",
+      "start": "Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Latest weather date pointed at"
+    },
+    "The daily routine links": {
+      "open": "before",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Weather Log open after clicking line 1"
+    },
+    "Weather Log": {
+      "open": "before",
+      "start": "Weather Log tab (from the link)",
+      "shots": [
+        {
+          "sheet": "Weather Log",
+          "cols": "A:E",
+          "date": "{date03}",
+          "before": 8,
+          "after": 3
+        }
+      ],
+      "end": "Yesterday's empty row pointed at"
+    },
+    "Enter yesterday's weather": {
+      "open": "before",
+      "ref": "weather",
+      "start": "Weather Log, yesterday's row",
+      "shots": [
+        {
+          "sheet": "Weather Log",
+          "cols": "A:E",
+          "date": "{date03}",
+          "before": 8,
+          "after": 3
+        }
+      ],
+      "end": "ETo typed in yesterday's row"
+    },
+    "Summary: today's status": {
+      "open": "before",
+      "ref": "weather",
+      "start": "Weather Log",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary, the Status column pointed at"
+    },
+    "Summary: how much to apply": {
+      "open": "before",
+      "ref": "weather",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Pointer at the end of the field's row"
+    },
+    "Log the irrigation": {
+      "open": "before",
+      "ref": "logged",
+      "start": "Summary tab, click line 2",
+      "shots": [
+        {
+          "sheet": "Irrigation Log",
+          "cols": "A:I",
+          "last": true,
+          "before": 8,
+          "after": 2
+        }
+      ],
+      "end": "The new line with Check = OK"
+    },
+    "Status after logging": {
+      "open": "before",
+      "ref": "logged",
+      "start": "Irrigation Log",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Summary, still IRRIGATE NOW"
+    },
+    "The next morning": {
+      "open": "next",
+      "start": "the next-morning copy, Summary tab, cell A1",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Status and Available water left pointed at"
+    },
+    "That is the routine": {
+      "open": "next",
+      "start": "Summary tab",
+      "shots": [
+        {
+          "sheet": "Summary",
+          "range": "A1:N22"
+        }
+      ],
+      "end": "Pointer on the Daily routine links"
+    }
+  }
+}

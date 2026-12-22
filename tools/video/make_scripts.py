@@ -1,12 +1,9 @@
-"""Make everything the student works from, out of the masters.
+"""Make the readable scripts out of the masters, and read the masters for make_production.py.
 
 For each master (masters/<episode>.md + .values.json) and each crop group it writes:
   scripts/<group>/<episode>.md          the readable script: scenes with title, screen action and narration
-  tts/<group>/<episode>/scene_NN_<title>.txt
-                                        the voice text of each scene, ready to paste into Google Vids
-                                        (masters/pronunciation.json applied; the scene title is in the
-                                        file name only, so the voice does not read it)
-  storyboards/<group>/<episode>.md      the scene list to build the video from in Vids
+The production folders (voice text, pictures, checklist) are made by make_production.py,
+which uses load_scenes() and for_voice() from this file.
 
 Master cue headings look like:  ## Cue 6 – [Scene title] what to do on screen
 A cue whose narration is empty for a group is dropped, and the scenes are renumbered.
@@ -100,34 +97,7 @@ def main(args):
         dest = ROOT / 'scripts' / group / m.name
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text('\n'.join(lines), encoding='utf8')
-        # 2. voice text, one file per scene
-        tdir = ROOT / 'tts' / group / m.stem
-        tdir.mkdir(parents=True, exist_ok=True)
-        for old in list(tdir.glob('cue_*.txt')) + list(tdir.glob('scene_*.txt')): old.unlink()
-        names = []
-        for i, (pt, title, screen, narr) in enumerate(scenes, 1):
-            name = f'scene_{i:02d}_{slug(title)}.txt'; names.append(name)
-            (tdir / name).write_text(for_voice(narr) + '\n', encoding='utf8')
-        # 3. storyboard
-        total = sum(seconds(s[3]) for s in scenes) + 5
-        sb = [f'# Storyboard – Episode {ep_no}: {ep_title} – {series}', '',
-              f'Generated from masters/{m.name}. Build the video in Google Vids with one scene per row, in this order.',
-              'In each scene: put in what the Show column says, paste the text of the voice file into the scene\'s',
-              f'voiceover, choose the voice Lomi, and generate. Name the vid `{group}_{m.stem}_v1`.', '',
-              '**Workbooks for the Excel scenes:** ' + '; '.join(w.format(g=group, p=prefix) for w in WORKBOOKS.get(m.stem, [])),
-              '', f'**Scenes:** {len(scenes) + 1} · **Length:** about {total // 60} min {total % 60:02d} s', '',
-              '| Scene | Title | Show | Voice text file | About |', '|---|---|---|---|---|']
-        for i, ((pt, title, screen, narr), name) in enumerate(zip(scenes, names), 1):
-            sb.append(f'| {i:02d} | {title} | {what_to_show(group, m.stem, title, screen)} | `{name}` | {seconds(narr)} s |')
-        sb.append(f'| {len(scenes) + 1:02d} | End card | Picture `cards/{group}_end.png` | none (no voice) | 5 s |')
-        sb += ['', f'Voice text files are in `tts/{group}/{m.stem}/`.', '',
-               '## Voice text of each scene', '',
-               'The same text as the voice files: read it while you record, but paste it from the file.', '']
-        for i, (pt, title, screen, narr) in enumerate(scenes, 1):
-            sb += [f'**Scene {i:02d} – {title}**', '', '> ' + for_voice(narr), '']
-        sdest = ROOT / 'storyboards' / group / m.name
-        sdest.parent.mkdir(parents=True, exist_ok=True)
-        sdest.write_text('\n'.join(sb), encoding='utf8')
+        total = sum(seconds(sc[3]) for sc in scenes) + 5
         print(f'{group:8s} {m.stem}: {len(scenes)} scenes + end card, about {total // 60}:{total % 60:02d}')
 
 if __name__ == '__main__':

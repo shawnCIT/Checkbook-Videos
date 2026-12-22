@@ -1,1 +1,0 @@
-Daily Calc is the engine. It has one row for each day of the season, and a block of columns for each field. Chart Data feeds the charts. Q Lists holds the dropdown lists and the help text. These tabs fill in by themselves, so they are protected. Never type in them.

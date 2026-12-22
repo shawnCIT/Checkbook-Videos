@@ -1,1 +1,0 @@
-Crops is the crop library, with one row for each crop. It holds the crop coefficients for each growth stage, the typical stage dates for our region, the root depth, and the typical irrigation point. It also holds the number of days without irrigation before harvest. When you pick a crop on the Questions tab, the checkbook takes its values from this row.

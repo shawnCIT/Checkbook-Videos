@@ -1,7 +1,7 @@
 """NOT USED NOW: the videos are voiced in Google Vids (see STUDENT_GUIDE section 5a). Kept for later,
 for example if a Google Cloud billing account becomes available.
 
-Turn the voice-ready cue files in tts/ into audio clips with Google Cloud Text-to-Speech.
+Turn the voice-ready scene files in production/ into audio clips with Google Cloud Text-to-Speech.
 
 One MP3 per cue, so each clip can be lined up with its screen action in the video editor.
 Audio is written OUTSIDE the repository (default: ~/Checkbook-audio/), because audio files
@@ -15,7 +15,7 @@ Setup (once):
 Usage:
   python3 tools/video/tts_render.py veg 03_daily_routine          render one episode for a group
   python3 tools/video/tts_render.py veg all                       all five episodes for a group
-  python3 tools/video/tts_render.py veg 03_daily_routine --cue 6  one cue only
+  python3 tools/video/tts_render.py veg 03_daily_routine --cue 6  one scene only
   python3 tools/video/tts_render.py --test veg 03_daily_routine 6 Algenib Iapetus Charon Achird
         voice test: the same cue in several voices (files named after the voice)
 Options: --out FOLDER   --rate 0.9   --voice en-US-Chirp3-HD-Name
@@ -23,7 +23,7 @@ Options: --out FOLDER   --rate 0.9   --voice en-US-Chirp3-HD-Name
 import argparse, json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-VOICE = json.loads((ROOT / 'tts' / 'voice.json').read_text(encoding='utf8'))
+VOICE = json.loads((ROOT / 'masters' / 'voice.json').read_text(encoding='utf8'))
 VOICE = VOICE.get('cloud_tts_settings_for_later', VOICE)          # the videos use Google Vids; these are the Cloud settings
 
 def synth(client, tts, text, voice_name, rate, out):
@@ -52,15 +52,15 @@ def main():
     out = pathlib.Path(a.out)
     if a.test:                                    # group episode cue voice1 voice2 ...
         group, ep, cue, *names = a.args
-        text = (ROOT / 'tts' / group / ep / f'cue_{int(cue):02d}.txt').read_text(encoding='utf8')
+        text = next((ROOT / 'production' / group / ep).glob(f'scene_{int(cue):02d}_*.txt')).read_text(encoding='utf8')
         for n in names:
             name = n if n.startswith(VOICE['language_code']) else f"{VOICE['language_code']}-Chirp3-HD-{n}"
             synth(client, tts, text, name, a.rate, out / 'voice_test' / f'{group}_{ep}_cue{int(cue):02d}_{n}.mp3')
         return
     group, ep = a.args[:2]
-    eps = sorted(p.name for p in (ROOT / 'tts' / group).iterdir() if p.is_dir()) if ep == 'all' else [ep]
+    eps = sorted(p.name for p in (ROOT / 'production' / group).iterdir() if p.is_dir()) if ep == 'all' else [ep]
     for e in eps:
-        for f in sorted((ROOT / 'tts' / group / e).glob('scene_*.txt')):
+        for f in sorted((ROOT / 'production' / group / e).glob('scene_*.txt')):
             if a.cue and f.stem != f'scene_{a.cue:02d}': continue
             synth(client, tts, f.read_text(encoding='utf8'), a.voice, a.rate, out / group / e / f'{group}_{e}_{f.stem}.mp3')
 
