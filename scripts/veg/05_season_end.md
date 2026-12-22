@@ -1,9 +1,9 @@
-# Episode 5 – End of season and results – Vegetable and field crops
+# Episode 5 – End of season and results – Field and vegetable crops
 
 Generated from masters/05_season_end.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 5: End of season and results".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. 5: End of season and results".
 
 The season is over. In this last video, we look back at the whole season: what the crop used, what you applied, and whether the crop was ever short of water. Then we start next season's file.
 

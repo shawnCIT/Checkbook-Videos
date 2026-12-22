@@ -24,7 +24,7 @@
     "series_title": "Tree and vine crops"
   },
   "veg": {
-    "title": "Vegetable and field crops",
+    "title": "Field and vegetable crops",
     "date01": "06/10/2021",
     "date03": "06/11/2021",
     "date05": "06/12/2021",
@@ -45,7 +45,7 @@
     "date03_say": "June 11",
     "date05_say": "June 12",
     "unit": "field",
-    "series_title": "Vegetable and field crops"
+    "series_title": "Field and vegetable crops"
   },
   "forage": {
     "title": "Annual forage crops",

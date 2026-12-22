@@ -1,13 +1,13 @@
-# Episode 1 – Introduction – Vegetable and field crops
+# Episode 1 – Introduction – Field and vegetable crops
 
 Generated from masters/01_introduction.md. Edit the master or the values file, not this file.
 
 ## Part 1 – What the checkbook does
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 1: Introduction".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. 1: Introduction".
 
-This is the Irrigation Checkbook for vegetable and field crops. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.
+This is the Irrigation Checkbook for field and vegetable crops. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.
 
 ### Scene 02 – The soil is a water bank account
 *On screen:* Diagram `diagrams/ep1_soil_bank_account_en.png`: point at Deposits, Withdrawal, Full and Empty, then the red irrigation-point line.

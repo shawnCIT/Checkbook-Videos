@@ -1,4 +1,4 @@
-# Vegetable and field crops – Episode 4: During the season
+# Field and vegetable crops – Episode 4: During the season
 
 Everything for this video is in this folder, in scene order. Generated from `masters/04_season.md`;
 do not edit files here: ask for changes in the master.

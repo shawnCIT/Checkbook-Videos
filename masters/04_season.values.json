@@ -30,8 +30,8 @@
     "sensor_date_say": "June 8"
   },
   "veg": {
-    "title": "Vegetable and field crops",
-    "series_title": "Vegetable and field crops",
+    "title": "Field and vegetable crops",
+    "series_title": "Field and vegetable crops",
     "unit": "field",
     "units": "fields",
     "intro_list": "the real dates of planting, crop stages and harvest, and soil moisture readings",

@@ -1,9 +1,9 @@
-# Episode 2 – Setting up – Vegetable and field crops
+# Episode 2 – Setting up – Field and vegetable crops
 
 Generated from masters/02_setup.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 2: Setting up".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. 2: Setting up".
 
 In this video, we set up the checkbook for a new season: the season itself, your field, and your irrigation target. You do this once a season. It takes about fifteen minutes.
 

@@ -1,4 +1,4 @@
-# Vegetable and field crops – Episode 2: Setting up
+# Field and vegetable crops – Episode 2: Setting up
 
 Everything for this video is in this folder, in scene order. Generated from `masters/02_setup.md`;
 do not edit files here: ask for changes in the master.

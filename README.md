@@ -4,7 +4,7 @@
 
 Production files for the grower video series of the FAO-56 irrigation Checkbooks
 (repository `shawnCIT/Checkbooks`). One series per crop group, each complete on its own:
-Tree/Vine (`tree`), Vegetable/Field (`veg`), Annual forage (`forage`) and Alfalfa (`alfalfa`).
+Tree/Vine (`tree`), Field/Vegetable (`veg`), Annual forage (`forage`) and Alfalfa (`alfalfa`).
 Analysis copies get no videos.
 
 ## Episodes (same in every series)

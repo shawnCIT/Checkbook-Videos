@@ -11,7 +11,7 @@ them are not used to spreadsheets, so the videos are slow, plain and step by ste
 - **Four series, one per crop group**, each complete on its own, so a farmer watches only his
   own group:
   - `tree` – Tree and vine crops (orchards and vineyards; the word is "block")
-  - `veg` – Vegetable and field crops
+  - `veg` – Field and vegetable crops
   - `forage` – Annual forage (corn and sorghum silage, winter forage)
   - `alfalfa` – Alfalfa
 - **Five episodes in every series** (20 videos in all):
@@ -32,7 +32,7 @@ so the series look and sound like one family.
 1. **Grower copies only.** The analysis copies (`Checkbook_Analysis_Auto-Irrigation_*`) are for
    the project team; never show them.
 2. **One field and one crop per checkbook** in every video. The demo workbooks here are set up
-   that way (Tree/Vine: Almond; Vegetable/Field: Processing tomato; Annual forage: Field 3 corn
+   that way (Tree/Vine: Almond; Field/Vegetable: Processing tomato; Annual forage: Field 3 corn
    silage; Alfalfa: Alfalfa), all on 40 example acres.
 3. **The hidden tabs are shown and explained** in episode 1, opened with the steps the
    workbook's own Instructions tab gives (Review → Unprotect Workbook, right-click a tab →

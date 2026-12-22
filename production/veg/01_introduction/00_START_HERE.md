@@ -1,4 +1,4 @@
-# Vegetable and field crops – Episode 1: Introduction
+# Field and vegetable crops – Episode 1: Introduction
 
 Everything for this video is in this folder, in scene order. Generated from `masters/01_introduction.md`;
 do not edit files here: ask for changes in the master.
@@ -18,7 +18,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 - **Show:** the picture `scene_01_title_card.png`
 - **Voice:** `scene_01_title_card.txt`
 
-  > This is the Irrigation Checkbook for vegetable and field crops. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.
+  > This is the Irrigation Checkbook for field and vegetable crops. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.
 
 ### [ ] Scene 02 – The soil is a water bank account  (about 40 s)
 

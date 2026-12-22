@@ -1,4 +1,4 @@
-# Vegetable and field crops – Episode 3: The daily routine
+# Field and vegetable crops – Episode 3: The daily routine
 
 Everything for this video is in this folder, in scene order. Generated from `masters/03_daily_routine.md`;
 do not edit files here: ask for changes in the master.

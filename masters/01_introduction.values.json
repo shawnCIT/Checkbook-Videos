@@ -16,9 +16,9 @@
     "summary_file": "workbooks/tree/03_daily_routine/tree_2_weather_entered.xlsx"
   },
   "veg": {
-    "title": "Vegetable and field crops",
-    "series_title": "Vegetable and field crops",
-    "crop_group": "vegetable and field crops",
+    "title": "Field and vegetable crops",
+    "series_title": "Field and vegetable crops",
+    "crop_group": "field and vegetable crops",
     "unit": "field",
     "units": "fields",
     "obs_tabs_click": "the Observations tab",

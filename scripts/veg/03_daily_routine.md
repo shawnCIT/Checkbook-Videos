@@ -1,9 +1,9 @@
-# Episode 3 – The daily routine – Vegetable and field crops
+# Episode 3 – The daily routine – Field and vegetable crops
 
 Generated from masters/03_daily_routine.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 3: The daily routine".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. 3: The daily routine".
 
 This video shows the daily routine. You enter yesterday's weather, log an irrigation, and read the advice on the Summary tab.
 

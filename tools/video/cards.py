@@ -9,7 +9,7 @@ import pathlib, subprocess, html, base64
 
 GROUPS = {   # group: (name on the card, main color, darker color)
     'tree':    ('Tree and Vine Crops',       '#8d5a2b', '#5d3a1a'),
-    'veg':     ('Vegetable and Field Crops', '#2e7d32', '#1b4d1f'),
+    'veg':     ('Field and Vegetable Crops', '#2e7d32', '#1b4d1f'),
     'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
@@ -31,10 +31,9 @@ def t(x, y, s, size, weight='normal', fill='#ffffff', anchor='middle', opacity=1
             f'text-anchor="{anchor}" opacity="{opacity}">{html.escape(s)}</text>')
 
 def frame(c1, c2, inner):
-    rows = ''.join(f'<path d="M0,{900 + i * 36} Q960,{860 + i * 36} 1920,{900 + i * 36}" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.08"/>' for i in range(6))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">'
             f'<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>'
-            f'<rect width="1920" height="1080" fill="url(#g)"/>{rows}{inner}</svg>')
+            f'<rect width="1920" height="1080" fill="url(#g)"/>{inner}</svg>')
 
 def save(name, svg):
     p = OUT / f'{name}.svg'; p.write_text(svg, encoding='utf8')

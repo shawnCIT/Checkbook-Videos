@@ -1,9 +1,9 @@
-# Episode 4 – During the season – Vegetable and field crops
+# Episode 4 – During the season – Field and vegetable crops
 
 Generated from masters/04_season.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 4: During the season".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. 4: During the season".
 
 The checkbook starts the season with typical dates, and a calculated soil water balance. Your field will not follow the plan exactly. In this video, we tell the checkbook what really happens: the real dates of planting, crop stages and harvest, and soil moisture readings.
 
