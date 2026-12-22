@@ -59,7 +59,10 @@ so the series look and sound like one family.
 - `tools/video/` – scripts that built the workbooks and generate the group scripts.
 - `RELEASES.md` – which Checkbook version each episode was built from.
 - `VIDEOS.md` – links to the Google Drive folders, and a table to fill in for each video.
-- `tts/` – the voice-ready narration, one text file per cue (`tts/<group>/<episode>/cue_NN.txt`),
+- `storyboards/` – one storyboard per group and episode: the scene list to build each video from.
+- `cards/` – title cards (`<group>_<NN>_title.png`) and end cards (`<group>_end.png`), drawn by
+  `tools/video/cards.py`.
+- `tts/` – the voice-ready narration, one text file per scene (`tts/<group>/<episode>/scene_NN_<title>.txt`),
   to paste into Google Vids, and `tts/voice.json`, the voice used for all videos (Lomi).
 - `diagrams/` – the diagrams used in the videos (PNG for the video, SVG to edit). Episode 1 uses
   `ep1_soil_bank_account_en.png` (cue 2) and `ep1_daily_balance_en.png` (cue 3);
@@ -87,39 +90,47 @@ report it.
 
 ## 5. How to make one episode
 
-The narration is an AI voice made in **Google Vids** (voice **Lomi**: English (California), low pitch), not a
-person. Each episode is built in Vids as a row of scenes, **one scene per cue**. Vids makes each
-scene's voiceover from the text you paste, and stretches the scene to the length of its
-voiceover, so the screen follows the voice.
+Each episode is built in **Google Vids** from its **storyboard**,
+`storyboards/<group>/<episode>.md`: one row per scene, in order. Every scene has a number and a
+title, and the same number and title are in the name of its voice text file
+(`tts/<group>/<episode>/scene_06_instructions_tab.txt`), so scene and text always match. The
+narration is the AI voice **Lomi**: English (California), low pitch.
 
-1. **Record the screen actions in Excel**, cue by cue. The heading of each cue in
-   `scripts/<group>/<episode>.md` says what to do on screen. Record each cue as its own short
-   clip (or one long recording you cut up later), named like `veg_03_cue_06.mp4`.
+1. **Open the storyboard** of the episode. It lists, for each scene: the title, what to show,
+   the voice text file, and about how long the scene runs. Below the table is the voice text of
+   every scene, to read while you record. The workbooks to open are named at the top.
+2. **Record the Excel scenes.** For each row that says "Record in Excel", do what it says, one
+   clip per scene, named after the scene (`veg_01_scene_06.mp4`). Record inside Vids (Record)
+   or with the Windows Snipping Tool, whichever gives a sharper picture.
    - Windows, Excel (desktop), screen 1920 × 1080; close other windows and notifications.
-   - Open the workbook copy, maximize Excel, zoom about 120% so the Summary fits from column A
-     to the Data note; collapse the ribbon (Ctrl+F1) except when a step uses it (episode 1 uses
-     the Review tab).
-   - Start each take with the cursor in cell A1 of the tab named in the first cue. Move the
-     mouse slowly and pause after each click.
-2. **Build the vid in Google Vids.** Make a new vid named like `veg_03_daily_routine_v1`, in the
-   shared Drive folder `2 Editing projects/<group>/`. Add one scene per cue, in order:
-   - put that cue's screen clip in the scene (episode 1, cues 2 and 3: the diagram PNG from
-     `diagrams/`, as a still picture);
-   - paste the text of `tts/<group>/<episode>/cue_NN.txt` into the scene's voiceover script;
-   - choose the voice **Lomi** (search "Lomi" in the voice list) and generate the voiceover. Vids lengthens the scene to fit.
-3. **Title scene** at the start: "<Group title> – Irrigation Checkbook. <n>: <episode title>"
-   (the first cue of each script gives the exact text). Keep title scenes identical in style
-   across all 20 videos.
-4. **End scene:** the list of the five episodes, and the line "Narration: AI voice (Google)".
-5. **Check** the whole vid against the script: every cue present, the numbers on screen match
-   what the voice says, nothing private on screen (no e-mail, no other files, no desktop
-   clutter). If a clip is shorter than its voiceover, hold its last frame or record it again.
-6. **Export** the finished video as MP4 to `3 Final videos/<group>/` and fill in `VIDEOS.md`.
+   - Open a copy of the workbook, maximize Excel, zoom about 120% so the Summary fits from
+     column A to the Data note; collapse the ribbon (Ctrl+F1) except when a step uses it
+     (episode 1 uses the Review tab).
+   - Start each take with the cursor in cell A1 of the tab named. Move the mouse slowly and
+     pause after each click. Record a little longer than the "About" time.
+3. **Build the vid in Google Vids**, named as the storyboard says (`veg_01_introduction_v1`), in
+   the shared Drive folder `2 Editing projects/<group>/`. Add one scene per storyboard row, in
+   order, so Vids' scene numbers match the storyboard:
+   - put in what the Show column says: the Excel clip, or the picture from `cards/` (title and
+     end cards) or `diagrams/`;
+   - paste the text of the scene's voice file into the scene's voiceover, choose **Lomi**, and
+     generate. Vids lengthens the scene to fit the voice;
+   - the last scene is the end card, with no voice (5 seconds).
+4. **Check** the whole vid against the storyboard: every scene present and in order, the numbers
+   on screen match what the voice says, nothing private on screen (no e-mail, no other files, no
+   desktop clutter). If a clip is shorter than its voiceover, hold its last frame or record it
+   again. Captions (Vids, Captions) can be turned on; check that numbers show correctly.
+5. **Share for review**: share the vid with the project lead, who comments on scenes by number.
+6. **Export**: File → Download → MP4, save to `3 Final videos/<group>/` (named
+   `veg_01_introduction_v1.mp4`), and fill in `VIDEOS.md`.
+
+Do not use Vids' AI video, avatar, or stock clips, and no background music: the videos show
+the real workbook and one calm voice.
 
 ## 5a. The AI voice (Google Vids)
 
-**What to paste.** Always paste the text from `tts/<group>/<episode>/cue_NN.txt`, never from the
-scripts in `scripts/`. The `tts` files are the same narration made ready for the voice:
+**What to paste.** Always paste the text from the scene's file in `tts/<group>/<episode>/`
+(`scene_NN_<title>.txt`), never from the scripts in `scripts/`. The `tts` files are the same narration made ready for the voice:
 abbreviations spelled out ("E T O", "K C", "M A D"), status words in normal case ("irrigate
 now"), and no screen directions. They are made by `make_scripts.py`; never edit them by hand.
 
@@ -135,7 +146,7 @@ the project lead, so the fix is committed and every video gets it. The first wor
 for: CIMIS, MAGSA, ETo, Kc, MAD, F01.
 
 **Changing words.** If you change the narration (in the masters), regenerate the scripts, then
-paste the new `cue_NN.txt` text into the matching scene and generate its voiceover again.
+paste the new text of the scene file into the matching scene and generate its voiceover again.
 
 **Cost.** Vids comes with the Fresno State Google account; there is no Google Cloud project or
 billing for the videos. (`tools/video/tts_render.py`, for Google Cloud Text-to-Speech, is kept

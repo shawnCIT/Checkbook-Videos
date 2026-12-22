@@ -1,0 +1,48 @@
+"""Draw the title cards (one per group and episode) and end cards (one per group) as SVG + 1920x1080 PNG.
+
+Usage: python3 tools/video/cards.py
+Output: cards/<group>_<NN>_title.png and cards/<group>_end.png (plus .svg to edit).
+Words are in the lists below; logos can be added later in the empty strip at the bottom.
+"""
+import pathlib, subprocess, html
+
+GROUPS = {   # group: (name on the card, main color, darker color)
+    'tree':    ('Tree and Vine Crops',       '#8d5a2b', '#5d3a1a'),
+    'veg':     ('Vegetable and Field Crops', '#2e7d32', '#1b4d1f'),
+    'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
+    'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
+}
+EPISODES = ['Introduction', 'Setting up', 'The daily routine', 'During the season', 'End of season and results']
+FONT = "Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif"
+OUT = pathlib.Path(__file__).resolve().parents[2] / 'cards'
+
+def t(x, y, s, size, weight='normal', fill='#ffffff', anchor='middle', opacity=1):
+    return (f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
+            f'text-anchor="{anchor}" opacity="{opacity}">{html.escape(s)}</text>')
+
+def frame(c1, c2, inner):
+    rows = ''.join(f'<path d="M0,{900 + i * 36} Q960,{860 + i * 36} 1920,{900 + i * 36}" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.08"/>' for i in range(6))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">'
+            f'<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>'
+            f'<rect width="1920" height="1080" fill="url(#g)"/>{rows}{inner}</svg>')
+
+def save(name, svg):
+    p = OUT / f'{name}.svg'; p.write_text(svg, encoding='utf8')
+    subprocess.run(['rsvg-convert', '-w', '1920', '-h', '1080', '-o', str(p.with_suffix('.png')), str(p)], check=True)
+
+OUT.mkdir(exist_ok=True)
+for g, (name, c1, c2) in GROUPS.items():
+    for i, ep in enumerate(EPISODES, 1):
+        inner = (t(960, 330, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+                 f'<line x1="760" y1="380" x2="1160" y2="380" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
+                 t(960, 520, name, 104, 'bold') +
+                 t(960, 650, f'Video {i} of 5', 52, opacity=0.85) +
+                 t(960, 735, ep, 72, 'bold'))
+        save(f'{g}_{i:02d}_title', frame(c1, c2, inner))
+    items = ''.join(t(700, 540 + k * 74, f'{k + 1}.  {e}', 50, anchor='start') for k, e in enumerate(EPISODES))
+    inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+             t(960, 330, name, 84, 'bold') +
+             t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
+             t(960, 930, 'Narration: AI voice (Google)', 38, opacity=0.8))
+    save(f'{g}_end', frame(c1, c2, inner))
+print('wrote', len(list(OUT.glob('*.png'))), 'cards in', OUT)

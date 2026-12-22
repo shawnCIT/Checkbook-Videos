@@ -60,8 +60,8 @@ def main():
     group, ep = a.args[:2]
     eps = sorted(p.name for p in (ROOT / 'tts' / group).iterdir() if p.is_dir()) if ep == 'all' else [ep]
     for e in eps:
-        for f in sorted((ROOT / 'tts' / group / e).glob('cue_*.txt')):
-            if a.cue and f.stem != f'cue_{a.cue:02d}': continue
+        for f in sorted((ROOT / 'tts' / group / e).glob('scene_*.txt')):
+            if a.cue and f.stem != f'scene_{a.cue:02d}': continue
             synth(client, tts, f.read_text(encoding='utf8'), a.voice, a.rate, out / group / e / f'{group}_{e}_{f.stem}.mp3')
 
 if __name__ == '__main__':

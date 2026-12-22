@@ -20,7 +20,8 @@
     "date01_say": "June 7",
     "date03_say": "June 8",
     "date05_say": "June 9",
-    "unit": "block"
+    "unit": "block",
+    "series_title": "Tree and vine crops"
   },
   "veg": {
     "title": "Vegetable and field crops",
@@ -43,7 +44,8 @@
     "date01_say": "June 10",
     "date03_say": "June 11",
     "date05_say": "June 12",
-    "unit": "field"
+    "unit": "field",
+    "series_title": "Vegetable and field crops"
   },
   "forage": {
     "title": "Annual forage crops",
@@ -66,7 +68,8 @@
     "date01_say": "June 25",
     "date03_say": "June 26",
     "date05_say": "June 27",
-    "unit": "field"
+    "unit": "field",
+    "series_title": "Annual forage crops"
   },
   "alfalfa": {
     "title": "Alfalfa",
@@ -89,6 +92,7 @@
     "date01_say": "June 12",
     "date03_say": "June 13",
     "date05_say": "June 14",
-    "unit": "field"
+    "unit": "field",
+    "series_title": "Alfalfa"
   }
 }

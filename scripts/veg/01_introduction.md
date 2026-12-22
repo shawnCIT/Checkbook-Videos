@@ -1,76 +1,118 @@
-# 01 Introduction – Vegetable and field crops
+# Episode 1 – Introduction – Vegetable and field crops
 
 Generated from masters/01_introduction.md. Edit the master or the values file, not this file.
 
 ## Part 1 – What the checkbook does
 
-### Cue 1 – Title card: "Vegetable and field crops – Irrigation Checkbook. 1: Introduction".
+### Scene 01 – Title card
+*On screen:* Title card: "Vegetable and field crops – Irrigation Checkbook. 1: Introduction".
+
 This is the Irrigation Checkbook for vegetable and field crops. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.
 
-### Cue 2 – Diagram `diagrams/ep1_soil_bank_account_en.png`: point at Deposits, Withdrawal, Full and Empty, then the red irrigation-point line.
+### Scene 02 – The soil is a water bank account
+*On screen:* Diagram `diagrams/ep1_soil_bank_account_en.png`: point at Deposits, Withdrawal, Full and Empty, then the red irrigation-point line.
+
 Think of the soil in the root zone as a bank account for water. Rain and irrigation are deposits. Every day, the crop makes a withdrawal: the water it uses. The checkbook works out the crop water use from two things. The first is the weather's demand for water, called reference ET, or ETo. The second is the crop's growth stage, described by the crop coefficient, or Kc. When the water in the account drops to your irrigation point, the checkbook says IRRIGATE NOW. It also tells you how much water to put back.
 
-### Cue 3 – Diagram `diagrams/ep1_daily_balance_en.png`: follow the blue line down, then up at each green irrigation mark; point at the rain.
+### Scene 03 – Day by day
+*On screen:* Diagram `diagrams/ep1_daily_balance_en.png`: follow the blue line down, then up at each green irrigation mark; point at the rain.
+
 The checkbook keeps this balance day by day, from the start of the season to the end, for up to five fields. Each day, the crop uses some water. Each irrigation fills the account again. The method comes from the FAO-56 guidelines, with crop values from FAO and University of California research.
 
-### Cue 4 – Excel open on the Summary tab.
+### Scene 04 – A plain Excel file
+*On screen:* Excel open on the Summary tab.
+
 The checkbook is a plain Excel file. It has no macros and no add-ins, and it needs no internet connection. Your data stays on your computer. Nothing is sent anywhere. So save the file often, and keep a backup copy, for example on a USB drive or in your own cloud folder.
 
 ## Part 2 – What you need
 
-### Cue 5 – Questions tab, scrolling slowly from section 1 to section 3.
+### Scene 05 – What you need
+*On screen:* Questions tab, scrolling slowly from section 1 to section 3.
+
 To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily ETo, and the rain, if there was any. You get them from your CIMIS station or your own weather source. That takes about two minutes each morning.
 
 ## Part 3 – The tabs you work with
 
-### Cue 6 – Click the Instructions tab.
+### Scene 06 – Instructions tab
+*On screen:* Click the Instructions tab.
+
 The tabs at the bottom are in the order you use them. The first tab, Instructions, explains the whole workbook: every tab, every term, and where the numbers come from. Come back to it whenever something is unclear.
 
-### Cue 7 – Click the Questions tab. Point at a yellow cell, then a grey cell.
+### Scene 07 – Questions tab
+*On screen:* Click the Questions tab. Point at a yellow cell, then a grey cell.
+
 The Questions tab is where you set up the season and your fields. Each field has its own column. You type your answers in the yellow cells. The grey cells fill in by themselves. If you leave a yellow cell blank, the checkbook uses the typical value. At the bottom, the Check row must say OK. We fill in this tab together in the next video.
 
-### Cue 8 – Click the Help tab, then one "← Back to Questions" link.
+### Scene 08 – Help tab
+*On screen:* Click the Help tab, then one "← Back to Questions" link.
+
 The Help tab explains each question in more detail. On the Questions tab, each question has a short note with a link. The link jumps to the right part of Help, and a link there brings you back.
 
-### Cue 9 – Open the spare copy `workbooks/veg/03_daily_routine/veg_2_weather_entered.xlsx` (a morning in mid-season) and click its Summary tab. Close it afterwards and go back to the demo workbook.
+### Scene 09 – Summary tab
+*On screen:* Open the spare copy `workbooks/veg/03_daily_routine/veg_2_weather_entered.xlsx` (a morning in mid-season) and click its Summary tab. Close it afterwards and go back to the demo workbook.
+
 The Summary tab is your daily page. Under Today, what to do, each field has a status: OK, Irrigate soon, or IRRIGATE NOW. Next to it, you see how much water to apply, and how long to run. The links on the right walk you through the daily routine.
 
-### Cue 10 – Click the Weather Log tab, then the Irrigation Log tab.
+### Scene 10 – Weather Log and Irrigation Log
+*On screen:* Click the Weather Log tab, then the Irrigation Log tab.
+
 On the Weather Log, you type yesterday's ETo and rain each morning. On the Irrigation Log, you add one line after each irrigation: the date, the field, and the amount.
 
-### Cue 11 – Click the Observations tab.
+### Scene 11 – Recording what you see
+*On screen:* Click the Observations tab.
+
 The Observations tab is where you record what you see in the field. That can be the real planting date, ten percent ground cover, full cover, the start of the late season, or the harvest date. It can also be a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.
 
-### Cue 12 – Click the Water Balance tab, then the Charts tab. Change the field picker once.
+### Scene 12 – Water Balance and Charts
+*On screen:* Click the Water Balance tab, then the Charts tab. Change the field picker once.
+
 The Water Balance tab shows the numbers for one field, day by day: water use, rain, irrigation, and the water left in the soil. The Charts tab shows the same season as pictures. On both tabs, you pick the field at the top.
 
-### Cue 13 – Point at the colors: a yellow cell, a grey cell, then a red Check cell (or the legend).
+### Scene 13 – What the colors mean
+*On screen:* Point at the colors: a yellow cell, a grey cell, then a red Check cell (or the legend).
+
 The colors mean the same thing on every tab. Yellow is for you to type in. Grey is calculated. Red means something needs checking, and the Check column next to it tells you what.
 
 ## Part 4 – The hidden tabs
 
-### Cue 14 – Instructions tab, the paragraph about hidden tabs. Then Review → Unprotect Workbook, right-click a tab → Unhide.
+### Scene 14 – Opening the hidden tabs
+*On screen:* Instructions tab, the paragraph about hidden tabs. Then Review → Unprotect Workbook, right-click a tab → Unhide.
+
 Behind these tabs are seven more tabs, which are hidden. They do the calculations, and they hold the crop, soil, and irrigation data. Here is how to see them. On the Review menu, choose Unprotect Workbook. There is no password. Then right-click any tab, choose Unhide, and pick the tab you want. These steps are also on the Instructions tab.
 
-### Cue 15 – Unhide and click Setup, then Field Data.
+### Scene 15 – Setup and Field Data
+*On screen:* Unhide and click Setup, then Field Data.
+
 Setup and Field Data take your answers from the Questions tab. They turn them into the numbers each field needs: how much water the root zone can hold, the root depth, the crop coefficients, and the stage dates. Each field also gets a permanent ID, from F01 to F05. The ID links the field to your irrigation records.
 
-### Cue 16 – Unhide and click Daily Calc, then Chart Data and QLists.
+### Scene 16 – Daily Calc and the other calculation tabs
+*On screen:* Unhide and click Daily Calc, then Chart Data and QLists.
+
 Daily Calc is the engine. It has one row for each day of the season, and a block of columns for each field. Chart Data feeds the charts. QLists holds the dropdown lists and the help text. These tabs fill in by themselves, so they are protected. Never type in them.
 
-### Cue 17 – Unhide and click Crops. Point at a crop row, the column headers, then the yellow rows below the library.
+### Scene 17 – Crops tab: the crop library
+*On screen:* Unhide and click Crops. Point at a crop row, the column headers, then the yellow rows below the library.
+
 Crops is the crop library, with one row for each crop. It holds the crop coefficients for each growth stage, the typical stage dates for our region, the root depth, and the typical irrigation point. It also holds the number of days without irrigation before harvest. When you pick a crop on the Questions tab, the checkbook takes its values from this row.
 
-### Cue 18 – Stay on Crops. Point at row 2 and the yellow rows 17 to 28.
+### Scene 18 – Crops tab: check with your advisor
+*On screen:* Stay on Crops. Point at row 2 and the yellow rows 17 to 28.
+
 These are typical values. They are not the values of your field. Look at them closely, and talk them over with your local farm advisor or consultant before you rely on the advice. If a value is different for all your fields with this crop, change it here. If it is different for one field only, enter it on the Questions tab instead, in section 5. You can also make your own version of a crop. Add it in the yellow rows below the library, with a new name. The library crop stays as it is.
 
-### Cue 19 – Unhide and click Lookups. Point at the soil table, then the irrigation system table.
+### Scene 19 – Lookups tab: soils and irrigation systems
+*On screen:* Unhide and click Lookups. Point at the soil table, then the irrigation system table.
+
 Lookups holds the soil and irrigation tables. For each soil texture, it lists the field capacity, the wilting point, and the available water in inches per foot of soil. For each irrigation system, it lists the application efficiency. That is the share of the water you apply that stays in the root zone. You may adjust the values in blue. Here too, check the numbers with your advisor. Your soil and your system decide how much water you put on, and how often.
 
-### Cue 20 – Right-click each extra tab → Hide. Then Review → Protect Workbook → OK (no password).
+### Scene 20 – Hiding the tabs again
+*On screen:* Right-click each extra tab → Hide. Then Review → Protect Workbook → OK (no password).
+
 When you are done, hide the extra tabs again. Right-click each one and choose Hide. Then, on the Review menu, choose Protect Workbook, and click OK. If you changed Crops or Lookups, save the file, and update your backup.
 
 ## Part 5 – Next
 
-### Cue 21 – Summary tab. End card with the series list.
+### Scene 21 – Next video
+*On screen:* Summary tab. End card with the series list.
+
 That is the whole workbook. Remember to save often, and keep a backup. In the next video, we answer the questions on the Questions tab, and set up your first field.
