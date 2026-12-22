@@ -16,7 +16,11 @@
     "cue6_screen": "",
     "line6": "With drip, the checkbook advises small, frequent sets, so Almond reaches IRRIGATE NOW about every three days in June.",
     "line9": "",
-    "line3_closing": "Leafout and end-of-season dates go in line 3."
+    "line3_closing": "Leafout and end-of-season dates go in line 3.",
+    "date01_say": "June 7",
+    "date03_say": "June 8",
+    "date05_say": "June 9",
+    "unit": "block"
   },
   "veg": {
     "title": "Vegetable and field crops",
@@ -35,7 +39,11 @@
     "cue6_screen": "",
     "line6": "",
     "line9": "",
-    "line3_closing": "Planting and harvest dates go in line 3."
+    "line3_closing": "Planting and harvest dates go in line 3.",
+    "date01_say": "June 10",
+    "date03_say": "June 11",
+    "date05_say": "June 12",
+    "unit": "field"
   },
   "forage": {
     "title": "Annual forage crops",
@@ -54,7 +62,11 @@
     "cue6_screen": "",
     "line6": "",
     "line9": "",
-    "line3_closing": "Planting and harvest dates go in line 3."
+    "line3_closing": "Planting and harvest dates go in line 3.",
+    "date01_say": "June 25",
+    "date03_say": "June 26",
+    "date05_say": "June 27",
+    "unit": "field"
   },
   "alfalfa": {
     "title": "Alfalfa",
@@ -69,10 +81,14 @@
     "pct_today": "35",
     "pct_next": "100",
     "line3": "Line 3 is for cutting dates",
-    "extra_status": "HOLD – HAY ON FIELD means a cutting is drying in the field, so you wait. You saw it this morning, before the weather was entered.",
+    "extra_status": "HOLD, HAY ON FIELD, means a cutting is drying in the field, so you wait. You saw it this morning, before the weather was entered.",
     "cue6_screen": ", then Next cutting, Last day to irrigate before it and the Data note",
-    "line6": "Next cutting shows the expected cutting date, and Last day to irrigate before it is the latest day you can irrigate and still dry the field in time. The Data note says this soil needs 4.8 inches, more than your 3.6-inch standard set, so apply more if you can.",
-    "line9": "On an OK day, Net to apply may still show a small number. You can ignore it until the Status changes.",
-    "line3_closing": "Cutting dates go in line 3."
+    "line6": "Next cutting shows the expected date of the next cutting. Last day to irrigate before it is the latest day you can irrigate, and still have the field dry in time. The Data note says this soil needs 4.8 inches, more than your standard set of 3.6 inches. So apply more if you can.",
+    "line9": "On an OK day, Net to apply may still show a small number. You can ignore it until the status changes.",
+    "line3_closing": "Cutting dates go in line 3.",
+    "date01_say": "June 12",
+    "date03_say": "June 13",
+    "date05_say": "June 14",
+    "unit": "field"
   }
 }

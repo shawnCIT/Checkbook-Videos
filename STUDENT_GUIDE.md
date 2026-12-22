@@ -103,6 +103,30 @@ report it.
 6. **Edit** lightly: cut mistakes and long pauses; add the title card and an end card listing the
    five episodes.
 
+## 5a. Reading the scripts aloud
+
+Viewers only hear the narration, so the scripts are written for the ear: short sentences, one
+idea each, dates spoken as words ("June 11"), and no symbols. Read them as written. Some words
+are said a particular way:
+
+| Written | Say |
+|---|---|
+| ETo | "E-T-O" (reference ET) |
+| ETc act | "E-T-C actual" |
+| Kc | "K-C" (crop coefficient) |
+| Ks | "K-S" (the stress value) |
+| MAD | "M-A-D" (management allowed depletion) |
+| FAO-56 | "F-A-O fifty-six" |
+| CIMIS | "SEE-miss" |
+| MAGSA | "MAG-sah" (check with the project lead) |
+| UC | "U-C" (University of California) |
+| F01 to F05 | "F zero one to F zero five" |
+| 0.92 inches | "point nine two inches"; 1.92 = "one point nine two" |
+| IRRIGATE NOW, HOLD, HAY ON FIELD | say them like any words, with a short pause before |
+
+Tips: speak a little slower than normal conversation; pause after each sentence; let the screen
+action finish before the next sentence; re-record a sentence rather than read past a mistake.
+
 ## 6. Changing a script
 
 1. Edit `masters/<episode>.md` (text shared by all groups) or `masters/<episode>.values.json`
