@@ -68,8 +68,10 @@ def main(args):
             p = 'alf' if group == 'alfalfa' else group
             series = v.get('series_title', group)
             out = ROOT / 'production' / group / m.stem
+            keep = {f.name: f.read_bytes() for f in out.glob('*_SCREEN.png')} if out.exists() and not do_screens else {}
             if out.exists(): shutil.rmtree(out)
             (out / 'workbooks').mkdir(parents=True)
+            for name, data in keep.items(): (out / name).write_bytes(data)
             files = {k: f.format(g=group, p=p, **{kk: vv for kk, vv in v.items() if isinstance(vv, str)})
                      for k, f in spec['files'].items()}
             for f in set(files.values()):

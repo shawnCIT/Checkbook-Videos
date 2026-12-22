@@ -2,8 +2,8 @@
 
 Usage: python3 tools/video/cards.py
 Output: cards/<group>_<NN>_title.png and cards/<group>_end.png (plus .svg to edit).
-Words are in the lists below. The logo (cards/logo_fresno_state_cit.png) sits on a white band at the
-bottom of each title card; replace that file with a larger version for a sharper logo.
+Words are in the lists below. The logo (cards/logo_fresno_state_cit.png) sits on a small white panel in the
+bottom-left corner of each title card; replace that file with a larger version for a sharper logo.
 """
 import pathlib, subprocess, html, base64
 
@@ -20,11 +20,11 @@ LOGO = OUT / 'logo_fresno_state_cit.png'
 LOGO_W, LOGO_H = 260, 56          # pixel size of the logo file
 
 def logo_band():
-    w = 560; h = round(w * LOGO_H / LOGO_W); y0 = 870
+    """Logo in the bottom-left corner, on a small white panel so the red and navy stay readable."""
+    w = 392; h = round(w * LOGO_H / LOGO_W); pad = 18; x0, y0 = 60, 1080 - 60 - h - 2 * pad
     data = base64.b64encode(LOGO.read_bytes()).decode()
-    return (f'<rect x="0" y="{y0}" width="1920" height="{1080 - y0}" fill="#ffffff"/>'
-            f'<image x="{960 - w / 2}" y="{y0 + (1080 - y0 - h) / 2}" width="{w}" height="{h}" '
-            f'href="data:image/png;base64,{data}"/>')
+    return (f'<rect x="{x0}" y="{y0}" width="{w + 2 * pad}" height="{h + 2 * pad}" rx="12" fill="#ffffff"/>'
+            f'<image x="{x0 + pad}" y="{y0 + pad}" width="{w}" height="{h}" href="data:image/png;base64,{data}"/>')
 
 def t(x, y, s, size, weight='normal', fill='#ffffff', anchor='middle', opacity=1):
     return (f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
@@ -43,11 +43,11 @@ def save(name, svg):
 OUT.mkdir(exist_ok=True)
 for g, (name, c1, c2) in GROUPS.items():
     for i, ep in enumerate(EPISODES, 1):
-        inner = (t(960, 250, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
-                 f'<line x1="760" y1="300" x2="1160" y2="300" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
-                 t(960, 440, name, 104, 'bold') +
-                 t(960, 570, f'Video {i} of 5', 52, opacity=0.85) +
-                 t(960, 660, ep, 72, 'bold') + logo_band())
+        inner = (t(960, 300, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+                 f'<line x1="760" y1="350" x2="1160" y2="350" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
+                 t(960, 490, name, 104, 'bold') +
+                 t(960, 620, f'Video {i} of 5', 52, opacity=0.85) +
+                 t(960, 705, ep, 72, 'bold') + logo_band())
         save(f'{g}_{i:02d}_title', frame(c1, c2, inner))
     items = ''.join(t(700, 540 + k * 74, f'{k + 1}.  {e}', 50, anchor='start') for k, e in enumerate(EPISODES))
     inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
