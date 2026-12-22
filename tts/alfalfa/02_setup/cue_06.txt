@@ -1,0 +1,1 @@
+Section 2 is your field. Give it a name. Each field needs its own name. Then type the irrigated acres. Acres are optional, but you need them for gallons, acre feet, and run times. Next, pick the crop from the list. Pick established alfalfa for a stand in production, or one of the first-year choices for a new stand.

@@ -1,0 +1,1 @@
+The Irrigation Log lists every irrigation of the season: 13 for Field 3 corn silage. The Check column should say okay on every row.

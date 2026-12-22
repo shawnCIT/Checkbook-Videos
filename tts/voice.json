@@ -1,0 +1,8 @@
+{
+  "_about": "The one voice used for every video. Change it only after a listening test, and then re-render all episodes so the series match. Settings for Google Cloud Text-to-Speech, Chirp 3: HD voices.",
+  "language_code": "en-US",
+  "voice_name": "en-US-Chirp3-HD-Algenib",
+  "speaking_rate": 0.9,
+  "audio_encoding": "MP3",
+  "status": "proposed - confirm after the listening test (compare with Iapetus, Charon, Achird)"
+}

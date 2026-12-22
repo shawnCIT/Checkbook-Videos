@@ -1,0 +1,1 @@
+When you are done, hide the extra tabs again. Right-click each one and choose Hide. Then, on the Review menu, choose Protect Workbook, and click okay. If you changed Crops or Lookups, save the file, and update your backup.

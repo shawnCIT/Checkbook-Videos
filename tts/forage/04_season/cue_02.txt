@@ -1,0 +1,1 @@
+Everything you see in the field goes on the Observations tab. Each observation gets one row: the date, the field, and what you observed, picked from the list. The list has the crop stages, a change of your irrigation target, and a soil moisture reading. The notes on the right explain each choice. The Check column must say okay.

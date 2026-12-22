@@ -1,0 +1,1 @@
+Section 2 is your field. Give it a name. Each field needs its own name. Then type the irrigated acres. Acres are optional, but you need them for gallons, acre feet, and run times. Next, pick the crop from the list. The list has the common field and vegetable crops of our region, from wheat, corn, and cotton to tomato, onion, lettuce, and melons.

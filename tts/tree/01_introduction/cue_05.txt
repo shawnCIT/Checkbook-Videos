@@ -1,0 +1,1 @@
+To set up the checkbook, you need a few facts about each block: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily E T O, and the rain, if there was any. You get them from your Seemiss station or your own weather source. That takes about two minutes each morning.

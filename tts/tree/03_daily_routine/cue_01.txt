@@ -1,0 +1,1 @@
+Every morning, your checkbook needs about two minutes. Open the workbook, and go to the Summary tab. At the top, Latest weather date shows the last day you entered weather. Here it says June 7, so yesterday's weather is still missing. Until you enter it, the Status column still shows yesterday's advice.

@@ -1,0 +1,1 @@
+Everything is set up on the Questions tab. You type only in the yellow cells. Each column is one block, and you can have up to five. If you leave a cell blank, the checkbook uses the typical value, shown in the grey row underneath. Next to each question is a short note on what to enter. Its arrow link opens more help.

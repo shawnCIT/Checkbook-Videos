@@ -1,0 +1,1 @@
+The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says irrigate now, with 55 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.

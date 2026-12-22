@@ -1,0 +1,1 @@
+The Summary tab is your daily page. Under Today, what to do, each field has a status: okay, Irrigate soon, or irrigate now. Next to it, you see how much water to apply, and how long to run. The links on the right walk you through the daily routine.

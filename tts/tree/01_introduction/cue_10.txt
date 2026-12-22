@@ -1,0 +1,1 @@
+On the Weather Log, you type yesterday's E T O and rain each morning. On the Irrigation Log, you add one line after each irrigation: the date, the block, and the amount.

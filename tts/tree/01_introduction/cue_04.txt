@@ -1,0 +1,1 @@
+The checkbook is a plain Excel file. It has no macros and no add-ins, and it needs no internet connection. Your data stays on your computer. Nothing is sent anywhere. So save the file often, and keep a backup copy, for example on a U S B drive or in your own cloud folder.

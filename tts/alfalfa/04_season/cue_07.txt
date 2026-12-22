@@ -1,0 +1,1 @@
+On the Observations tab, add a row. For the date, use yesterday: June 13. A reading taken early in the morning describes the soil at the end of the day before. Pick the field. Pick Soil water measurement, sensor. Then type the reading in volume percent: 18. Use the average of several depths and spots across the root zone.

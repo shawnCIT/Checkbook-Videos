@@ -1,0 +1,1 @@
+The next question asks whether the soil is full of water at green-up. Blank means yes, for example after a wet winter or a pre-irrigation. If the soil is partly dry, pick another answer. Then type how full it is, a sensor reading, or the shortage in inches per foot.

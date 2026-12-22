@@ -1,0 +1,1 @@
+Behind these tabs are eight more tabs, which are hidden. They do the calculations, and they hold the crop, soil, and irrigation data. Here is how to see them. On the Review menu, choose Unprotect Workbook. There is no password. Then right-click any tab, choose Unhide, and pick the tab you want. These steps are also on the Instructions tab.

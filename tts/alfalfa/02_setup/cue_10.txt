@@ -1,0 +1,1 @@
+Now pick how you irrigate this field. The system sets the typical application efficiency. For border and flood, you can also type how many hours it takes to irrigate the whole field. That helps time the last irrigation before a cutting. Then type the flow rate while this field runs, and pick its unit. The flow rate is optional. You need it for run times.

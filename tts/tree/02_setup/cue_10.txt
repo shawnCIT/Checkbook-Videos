@@ -1,0 +1,1 @@
+Now pick how you irrigate this block. The system sets the typical application efficiency. For drip and microsprinklers, also type the share of the ground the water wets. Here it is 40 percent. The checkbook counts only the wetted soil. Then type the flow rate while this block runs, and pick its unit. The flow rate is optional. You need it for run times.

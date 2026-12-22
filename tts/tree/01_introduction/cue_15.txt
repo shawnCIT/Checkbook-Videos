@@ -1,0 +1,1 @@
+Setup and Field Data take your answers from the Questions tab. They turn them into the numbers each block needs: how much water the root zone can hold, the root depth, the crop coefficients, and the stage dates. Each block also gets a permanent I D, from F zero one to F zero five. The I D links the block to your irrigation records.

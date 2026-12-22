@@ -1,0 +1,1 @@
+The Irrigation Log lists every irrigation of the season: 14 for Alfalfa. The Check column should say okay on every row.

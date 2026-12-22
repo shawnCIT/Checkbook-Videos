@@ -1,0 +1,1 @@
+As soon as you pick the crop, the grey rows show its typical dates for our region. Leave the green-up date and the end of season blank to use the typical dates, or type your own. The cutting dates are entered during the season on the Cuttings tab.

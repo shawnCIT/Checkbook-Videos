@@ -1,0 +1,1 @@
+The Weather Log keeps the season's weather totals: 62.2 inches of E T O, and 6.0 inches of rain. Every day is filled in. A missing day would show up here. Fill in any gaps, even late. The whole season is then recalculated.

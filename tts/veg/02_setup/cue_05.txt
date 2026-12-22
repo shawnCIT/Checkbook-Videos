@@ -1,0 +1,1 @@
+Leave the two rain rows blank. Then rain under a tenth of an inch is ignored, and all other rain counts as soaking in. Change them only if very light rain should count, or if rain runs off your fields.

@@ -1,0 +1,1 @@
+The Observations tab is where you record what you see in the field. That can be the real planting or green-up date, full cover, the start of the late season, or the harvest date. It can also be a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.

@@ -1,0 +1,1 @@
+You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type today's date, June 14. Pick the field from the list. Type the amount: 6.44. Leave Unit blank for gross inches. Or pick another unit, such as hours run, gallons, or acre inches, and the log converts it for you. When the Check column says okay, the irrigation is recorded.

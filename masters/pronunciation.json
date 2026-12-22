@@ -1,0 +1,29 @@
+{
+  "_about": "How the AI voice should say words. make_scripts.py applies 'say' (whole words, case-sensitive, longest first) to write the voice-ready files in tts/. Add a line when the voice gets a word wrong, then run make_scripts.py again. 'lowercase_all_caps' turns any other ALL-CAPS word into normal case, because voices may spell capitals letter by letter; 'keep_caps' lists words to leave alone.",
+  "say": {
+    "ETc act": "E T C actual",
+    "ETo": "E T O",
+    "ETc": "E T C",
+    "ET": "E T",
+    "Kc": "K C",
+    "Ks": "K S",
+    "MAD": "M A D",
+    "FAO-56": "F A O fifty-six",
+    "FAO": "F A O",
+    "CIMIS": "Seemiss",
+    "MAGSA": "Magsa",
+    "UC": "U C",
+    "ID": "I D",
+    "F01": "F zero one",
+    "F05": "F zero five",
+    "OK": "okay",
+    "USB": "U S B",
+    "acre-inches": "acre inches",
+    "acre-feet": "acre feet",
+    "QLists": "Q Lists",
+    "Acre-inches": "Acre inches",
+    "Acre-feet": "Acre feet"
+  },
+  "lowercase_all_caps": true,
+  "keep_caps": []
+}

@@ -1,0 +1,1 @@
+Now pick how you irrigate this field. The system sets the typical application efficiency. Then type the flow rate while this field runs, and pick its unit. The flow rate is optional. You need it for run times.

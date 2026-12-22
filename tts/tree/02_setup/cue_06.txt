@@ -1,0 +1,1 @@
+Section 2 is your block. Give it a name. Each block needs its own name. Then type the irrigated acres. Acres are optional, but you need them for gallons, acre feet, and run times. Next, pick the crop from the list. The list has the common orchard and vineyard crops, from almond and pistachio to grapes, stone fruit, olive and citrus.

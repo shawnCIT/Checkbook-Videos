@@ -1,0 +1,1 @@
+The Cuttings tab is where you type the date of each cutting. The checkbook uses it to restart the crop's water use after each cut, and to hold irrigation while the hay dries. The Observations tab is for anything else you see: a stage date, a change of your irrigation target, or a soil moisture reading.

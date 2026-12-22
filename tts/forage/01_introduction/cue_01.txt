@@ -1,0 +1,1 @@
+This is the Irrigation Checkbook for corn and sorghum silage and winter forage. It tells you when to irrigate each field, and how much water to put on. In this first video, we look at what the checkbook does, what you need to use it, and every tab, or page, in the workbook.

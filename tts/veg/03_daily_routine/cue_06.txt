@@ -1,0 +1,1 @@
+Processing tomato shows irrigate now. Net to apply is 1.73 inches. That is the water the root zone needs. Gross to apply is 1.92 inches. It adds your system's losses, so that is what you put on. Acre inches and run time use the acres and the flow rate from your Questions tab. Here, the run time is about 27 hours. Available water left shows how full the soil is: 66 percent.

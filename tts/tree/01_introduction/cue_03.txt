@@ -1,0 +1,1 @@
+The checkbook keeps this balance day by day, from the start of the season to the end, for up to five blocks. Each day, the crop uses some water. Each irrigation fills the account again. The method comes from the F A O fifty-six guidelines, with crop values from F A O and University of California research.

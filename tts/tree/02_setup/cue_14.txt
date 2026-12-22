@@ -1,0 +1,1 @@
+Section 5 is for growers and advisors. Here you can enter a measured field capacity and wilting point, or your own crop values for this block only. Leave it blank unless you have measured values, or your farm advisor recommends a change. To change a crop's values for all your blocks, use the Crops tab. We showed it in the first video.

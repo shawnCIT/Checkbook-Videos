@@ -1,0 +1,1 @@
+The next question is how much water to put on each time. For alfalfa, blank means refill to field capacity. Each irrigation brings the soil back to full, so the amount changes from one irrigation to the next. The Summary shows the amount each day. The other choice is a fixed amount, the same every time.

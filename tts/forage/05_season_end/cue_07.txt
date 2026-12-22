@@ -1,0 +1,1 @@
+Below is the day-by-day table, with the newest day at the top. It shows the growth stage, the crop coefficient, the water use, rain and irrigation, the water used from the soil, and the advice for that day. The stress value, K S, drops below 1 on a day of water stress. This table lets you check any day of the season.

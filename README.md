@@ -21,7 +21,8 @@ Analysis copies get no videos.
 
 1. `masters/<episode>.md` holds one script for all groups; `{slots}` are filled from
    `masters/<episode>.values.json`. Shared text is written once.
-2. `python3 tools/video/make_scripts.py` writes `scripts/<group>/<episode>.md`.
+2. `python3 tools/video/make_scripts.py` writes `scripts/<group>/<episode>.md` and the voice-ready
+   `tts/<group>/<episode>/cue_NN.txt` (with `masters/pronunciation.json` applied).
    Edit the master or the values, never the generated scripts.
 3. `workbooks/<group>/<episode>/` holds the workbooks to record from. Episode 2: record from `_2_setup_start` (no answers, no weather); `_2_setup_done` is the finished result. For episode 3:
    `_1_before` is the one to record from; `_2`, `_3`, `_4` are the same story saved at later
@@ -33,6 +34,7 @@ Analysis copies get no videos.
 
 - `masters/` – master scripts and their group values
 - `scripts/` – generated scripts, one folder per group
+- `tts/` – generated voice-ready narration (one file per cue) and `voice.json` (the AI voice)
 - `workbooks/` – snapshot workbooks per episode; `base/` = the one-field demo of each group (episode 1)
 - `diagrams/` – diagrams and title cards
 - `captions/` – subtitle files (.srt), later also Spanish and Punjabi

@@ -1,0 +1,1 @@
+Type yesterday's E T O in the E T O column: 0.25 inches. If it rained, type the rain in inches in the Rain column. If not, leave it blank. Source and notes is optional. If a cell turns red, the Check column tells you what to fix. Filled in through now shows June 8.

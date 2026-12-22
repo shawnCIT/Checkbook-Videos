@@ -1,0 +1,1 @@
+The next question is how much water to put on each time. Blank means a fixed amount: the same net amount at every irrigation. That suits a set run time. The other choice is refill to field capacity. Then the amount changes each time, to bring the soil back to full. That is useful for drip, after a late irrigation, or when you check the soil with moisture sensors.

@@ -1,0 +1,1 @@
+The last chart is the weekly water balance. Water in is above zero, and water out is below zero. The line shows whether the soil gained or lost water that week. To look at part of the season, type the dates in Show from and Show to. Leave them blank for the whole season.

@@ -1,0 +1,1 @@
+That is the whole routine. Enter the weather every morning. Add one log line after each irrigation. Then read the status. Leafout and end-of-season dates go in line 3. We show that in another video.

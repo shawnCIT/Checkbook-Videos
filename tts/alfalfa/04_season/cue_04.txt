@@ -1,0 +1,1 @@
+Cutting 3 was planned for June 8, and today is June 8. Until you type the day it was really cut, the status says due. The Summary holds the field: hold, confirm cutting. The checkbook does not guess whether the field was cut.
