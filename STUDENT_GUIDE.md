@@ -60,7 +60,7 @@ so the series look and sound like one family.
 - `RELEASES.md` – which Checkbook version each episode was built from.
 - `VIDEOS.md` – links to the Google Drive folders, and a table to fill in for each video.
 - `tts/` – the voice-ready narration, one text file per cue (`tts/<group>/<episode>/cue_NN.txt`),
-  and `tts/voice.json`, the voice and speed for all videos.
+  to paste into Google Vids, and `tts/voice.json`, the voice used for all videos (Lomi).
 - `diagrams/` – the diagrams used in the videos (PNG for the video, SVG to edit). Episode 1 uses
   `ep1_soil_bank_account_en.png` (cue 2) and `ep1_daily_balance_en.png` (cue 3);
   `ep2_mad_and_p_en.png` (MAD and crop stress, p) is kept for episode 2 and not used in a script yet. They are drawn by
@@ -87,67 +87,59 @@ report it.
 
 ## 5. How to make one episode
 
-The narration is read by an AI voice (Google Cloud Text-to-Speech, Chirp 3: HD), not a person.
-The audio comes first and the screen follows it: make one audio clip per cue, then record or
-trim the screen action to fit each clip.
+The narration is an AI voice made in **Google Vids** (voice **Lomi**: English (California), low pitch), not a
+person. Each episode is built in Vids as a row of scenes, **one scene per cue**. Vids makes each
+scene's voiceover from the text you paste, and stretches the scene to the length of its
+voiceover, so the screen follows the voice.
 
-1. **Make the audio clips** (section 5a). One MP3 per cue, for example
-   `veg_03_daily_routine_cue_06.mp3`. Listen to every clip before you use it.
-2. **Prepare Excel**
+1. **Record the screen actions in Excel**, cue by cue. The heading of each cue in
+   `scripts/<group>/<episode>.md` says what to do on screen. Record each cue as its own short
+   clip (or one long recording you cut up later), named like `veg_03_cue_06.mp4`.
    - Windows, Excel (desktop), screen 1920 × 1080; close other windows and notifications.
-   - Open the workbook copy, maximize Excel, zoom about 120% so the Summary fits from column A to
-     the Data note; collapse the ribbon (Ctrl+F1) except when a step uses it (episode 1 uses the
-     Review tab).
-   - Start each take with the cursor in cell A1 of the tab named in the first cue.
-3. **Record the screen, cue by cue.** The heading of each cue in `scripts/<group>/<episode>.md`
-   says what to do on screen. Play the cue's clip while you do it, or record the action and
-   trim it to the clip's length afterwards. Move the mouse slowly and pause after each click.
-   Diagrams (episode 1, cues 2 and 3) are shown as still pictures for the length of their clip.
-4. **Assemble** in the video editor: clips and screen recordings in cue order. Leave about half
-   a second of silence between cues.
-5. **Title card** at the start: "<Group title> – Irrigation Checkbook. <n>: <episode title>" (the
-   first cue of each script gives the exact text). Keep title cards identical in style across all
-   20 videos.
-6. **End card:** the list of the five episodes, and the line "Narration: AI voice (Google)".
-7. **Check** the finished video against the script: every cue shown, the numbers on screen match
-   the narration, nothing private on screen (no e-mail, no other files, no desktop clutter).
+   - Open the workbook copy, maximize Excel, zoom about 120% so the Summary fits from column A
+     to the Data note; collapse the ribbon (Ctrl+F1) except when a step uses it (episode 1 uses
+     the Review tab).
+   - Start each take with the cursor in cell A1 of the tab named in the first cue. Move the
+     mouse slowly and pause after each click.
+2. **Build the vid in Google Vids.** Make a new vid named like `veg_03_daily_routine_v1`, in the
+   shared Drive folder `2 Editing projects/<group>/`. Add one scene per cue, in order:
+   - put that cue's screen clip in the scene (episode 1, cues 2 and 3: the diagram PNG from
+     `diagrams/`, as a still picture);
+   - paste the text of `tts/<group>/<episode>/cue_NN.txt` into the scene's voiceover script;
+   - choose the voice **Lomi** (search "Lomi" in the voice list) and generate the voiceover. Vids lengthens the scene to fit.
+3. **Title scene** at the start: "<Group title> – Irrigation Checkbook. <n>: <episode title>"
+   (the first cue of each script gives the exact text). Keep title scenes identical in style
+   across all 20 videos.
+4. **End scene:** the list of the five episodes, and the line "Narration: AI voice (Google)".
+5. **Check** the whole vid against the script: every cue present, the numbers on screen match
+   what the voice says, nothing private on screen (no e-mail, no other files, no desktop
+   clutter). If a clip is shorter than its voiceover, hold its last frame or record it again.
+6. **Export** the finished video as MP4 to `3 Final videos/<group>/` and fill in `VIDEOS.md`.
 
-## 5a. The AI voice (Google Text-to-Speech)
+## 5a. The AI voice (Google Vids)
 
-**Where the text is.** `tts/<group>/<episode>/cue_01.txt`, `cue_02.txt`, … hold the narration of
-each cue, ready for the voice: abbreviations are spelled out ("E T O", "K C", "M A D"), status
-words are in normal case ("irrigate now"), and the screen directions are left out. These files
-are made by `make_scripts.py`; never edit them by hand.
+**What to paste.** Always paste the text from `tts/<group>/<episode>/cue_NN.txt`, never from the
+scripts in `scripts/`. The `tts` files are the same narration made ready for the voice:
+abbreviations spelled out ("E T O", "K C", "M A D"), status words in normal case ("irrigate
+now"), and no screen directions. They are made by `make_scripts.py`; never edit them by hand.
 
-**The voice.** Every video uses the same voice and speed, recorded in `tts/voice.json`
-(proposed: `en-US-Chirp3-HD-Algenib`, speed 0.9). Before the first episode, do a listening
-test: render one cue (episode 3, cue 6) in Algenib and in two or three clearer voices (Iapetus,
-Charon, Achird), listen on a phone speaker, and let the project lead and a few growers choose.
-Then write the chosen voice in `tts/voice.json` and do not change it for the rest of the series.
+**The voice.** Every video uses the voice **Lomi** (English, California, low pitch), chosen by the project lead
+and written in `tts/voice.json`. Do not change it, and keep Vids' other voice settings the same
+for every scene, so all 20 videos sound like one series. Use the normal pace: do not add
+[slowly] or other audio tags (tested; [slowly] is too slow), and do not use "Apply audio tags".
 
-**Making the clips, option A – in the browser.** In Google Cloud, open Text-to-Speech (or Vertex
-AI Studio, Speech), pick the voice and speed from `tts/voice.json`, paste the text of one cue
-file, and download the MP3. Name it `<group>_<episode>_cue_NN.mp3`.
+**When the voice says a word wrong,** do not fix it inside Vids. Add the word to
+`masters/pronunciation.json` (written form → how to say it), run
+`python3 tools/video/make_scripts.py`, paste the new text, and generate that scene again. Tell
+the project lead, so the fix is committed and every video gets it. The first words to listen
+for: CIMIS, MAGSA, ETo, Kc, MAD, F01.
 
-**Option B – all clips at once with the script.** Once set up (instructions at the top of
-`tools/video/tts_render.py`: a Google Cloud project with Text-to-Speech and billing enabled,
-`pip install google-cloud-texttospeech`, and `gcloud auth application-default login`):
+**Changing words.** If you change the narration (in the masters), regenerate the scripts, then
+paste the new `cue_NN.txt` text into the matching scene and generate its voiceover again.
 
-    python3 tools/video/tts_render.py veg 03_daily_routine        # one episode
-    python3 tools/video/tts_render.py veg all                     # all five episodes
-    python3 tools/video/tts_render.py veg 03_daily_routine --cue 6
-    python3 tools/video/tts_render.py --test veg 03_daily_routine 6 Algenib Iapetus Charon Achird
-
-The clips go to a `Checkbook-audio` folder in your home folder, never into the repository.
-Copy the clips you use to Google Drive (`1 Raw recordings/<group>/`).
-
-**When the voice says a word wrong,** add it to `masters/pronunciation.json` (written form →
-how to say it), run `python3 tools/video/make_scripts.py`, and render that cue again. Tell the
-project lead, so the fix is committed and every video gets it.
-
-**Cost.** Chirp 3: HD includes 1 million free characters a month; all 20 English videos are
-about 100,000 characters, so normal use costs nothing. Billing must still be enabled. Ask the
-project lead to set a budget alert on the Google Cloud project.
+**Cost.** Vids comes with the Fresno State Google account; there is no Google Cloud project or
+billing for the videos. (`tools/video/tts_render.py`, for Google Cloud Text-to-Speech, is kept
+for later and is not used now.)
 
 ## 6. Changing a script
 
@@ -174,7 +166,7 @@ section 2, or to the numbers need the project lead's OK.
 
 ## 8. Suggested order
 
-First do the voice listening test (section 5a) and get the voice approved. Then make one group completely (suggestion: `veg`), episodes 1–5, and show it to the project
+The voice is chosen (Lomi, in Google Vids). Make one group completely first (suggestion: `veg`), episodes 1–5, and show it to the project
 lead. After feedback, record the other three groups.
 
 ## 9. Working with Claude

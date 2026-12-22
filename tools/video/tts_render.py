@@ -1,4 +1,7 @@
-"""Turn the voice-ready cue files in tts/ into audio clips with Google Cloud Text-to-Speech.
+"""NOT USED NOW: the videos are voiced in Google Vids (see STUDENT_GUIDE section 5a). Kept for later,
+for example if a Google Cloud billing account becomes available.
+
+Turn the voice-ready cue files in tts/ into audio clips with Google Cloud Text-to-Speech.
 
 One MP3 per cue, so each clip can be lined up with its screen action in the video editor.
 Audio is written OUTSIDE the repository (default: ~/Checkbook-audio/), because audio files
@@ -21,6 +24,7 @@ import argparse, json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 VOICE = json.loads((ROOT / 'tts' / 'voice.json').read_text(encoding='utf8'))
+VOICE = VOICE.get('cloud_tts_settings_for_later', VOICE)          # the videos use Google Vids; these are the Cloud settings
 
 def synth(client, tts, text, voice_name, rate, out):
     resp = client.synthesize_speech(

@@ -27,14 +27,15 @@ Analysis copies get no videos.
 3. `workbooks/<group>/<episode>/` holds the workbooks to record from. Episode 2: record from `_2_setup_start` (no answers, no weather); `_2_setup_done` is the finished result. For episode 3:
    `_1_before` is the one to record from; `_2`, `_3`, `_4` are the same story saved at later
    steps, as spares. Each video shows one field with one crop.
-4. Record in Excel, edit, and upload. Raw recordings and finished videos are NOT stored here
+4. Record the screen in Excel, build each video in Google Vids (one scene per cue, voiceover by the
+   AI voice Lomi from the `tts/` text), and export. Raw recordings and finished videos are NOT stored here
    (see VIDEOS.md for where they live).
 
 ## Folders
 
 - `masters/` – master scripts and their group values
 - `scripts/` – generated scripts, one folder per group
-- `tts/` – generated voice-ready narration (one file per cue) and `voice.json` (the AI voice)
+- `tts/` – generated voice-ready narration (one file per cue, pasted into Google Vids) and `voice.json` (the AI voice: Lomi)
 - `workbooks/` – snapshot workbooks per episode; `base/` = the one-field demo of each group (episode 1)
 - `diagrams/` – diagrams and title cards
 - `captions/` – subtitle files (.srt), later also Spanish and Punjabi
