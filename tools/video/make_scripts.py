@@ -57,16 +57,11 @@ def what_to_show(group, ep, title, screen):
         return f'Picture `{m.group(1)}`'
     return 'Record in Excel: ' + screen.strip().replace('|', '/')
 
-masters = sorted((ROOT / 'masters').glob('*.md'))
-if len(sys.argv) > 1:
-    masters = [m for m in masters if m.stem in sys.argv[1:]]
-for m in masters:
+def load_scenes(m):
+    """Yield (group, values, scenes) for one master; scenes = [(part heading or None, title, screen, narration)]."""
     vf = m.with_suffix('.values.json')
-    if not vf.exists():
-        print('no values file for', m.name); continue
     text, values = m.read_text(encoding='utf8'), json.loads(vf.read_text(encoding='utf8'))
     body = text.split('\n## ', 1)[1] if '\n## ' in text else text
-    ep_no, ep_title = EPISODE.get(m.stem, (0, m.stem))
     for group, v in values.items():
         def fill(mo):
             key = mo.group(1)
@@ -75,7 +70,7 @@ for m in masters:
             return v[key]
         out = re.sub(r'\{(\w+)\}', fill, '## ' + body)
         out = re.sub(r'[ \t]+\n', '\n', re.sub(r'  +', ' ', out))
-        scenes, part = [], None                       # (part heading or None, title, screen action, narration)
+        scenes, part = [], None
         for sec in re.split(r'(?m)^(?=#+ )', out):
             h1, _, narr = sec.partition('\n')
             cm = re.match(r'#+ Cue \d+ – \[([^\]]*)\]\s*(.*)', h1)
@@ -85,6 +80,15 @@ for m in masters:
             narr = ' '.join(narr.split())
             if narr:
                 scenes.append((part, cm.group(1).strip(), cm.group(2).strip(), narr)); part = None
+        yield group, v, scenes
+
+def main(args):
+  masters = sorted(m for m in (ROOT / 'masters').glob('*.md') if m.with_suffix('.values.json').exists())
+  if args:
+    masters = [m for m in masters if m.stem in args]
+  for m in masters:
+    ep_no, ep_title = EPISODE.get(m.stem, (0, m.stem))
+    for group, v, scenes in load_scenes(m):
         series = v.get('series_title', v.get('title', group))
         prefix = 'alf' if group == 'alfalfa' else group
         # 1. readable script
@@ -125,3 +129,6 @@ for m in masters:
         sdest.parent.mkdir(parents=True, exist_ok=True)
         sdest.write_text('\n'.join(sb), encoding='utf8')
         print(f'{group:8s} {m.stem}: {len(scenes)} scenes + end card, about {total // 60}:{total % 60:02d}')
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
