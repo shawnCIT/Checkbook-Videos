@@ -49,7 +49,7 @@ def seconds(text):
 def what_to_show(group, ep, title, screen):
     if title.lower() == 'title card':
         return f'Picture `cards/{group}_{ep[:2]}_title.png`'
-    m = re.search(r'`(diagrams/[^`]+\.png)`', screen)
+    m = re.search(r'`((?:diagrams|animations)/[^`]+\.(?:png|mp4))`', screen)
     if m:
         return f'Picture `{m.group(1)}`'
     return 'Record in Excel: ' + screen.strip().replace('|', '/')

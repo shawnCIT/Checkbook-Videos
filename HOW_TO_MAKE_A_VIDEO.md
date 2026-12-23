@@ -30,12 +30,12 @@ Example: the folder for Field and vegetable crops, episode 1, is
 
 **How to read the checklist.** It is divided into **Parts** (headings that group the scenes) and
 **Scenes**, numbered `Scene 01`, `Scene 02`, … straight through all the Parts. Each scene becomes
-one scene in Vids. A scene either says **Show: the picture** `scene_NN_….png` (nothing to
-record) or **Record in Excel** (you record a clip). Every scene has a voice file
+one scene in Vids. A scene either says **Show: the picture** `scene_NN_….png` or **Show: the
+animation** `scene_NN_….mp4` (nothing to record), or **Record in Excel** (you record a clip). Every scene has a voice file
 `scene_NN_….txt`.
 
-**Which pictures go into the video:** every `.png` in the episode folder itself (title card,
-diagrams, end card). The pictures in the subfolder `reference_screens\` are only references of
+**Which files go into the video:** every `.png` and `.mp4` in the episode folder itself (title
+card, diagrams, animations, end card). The pictures in the subfolder `reference_screens\` are only references of
 what to record in Excel; they **never** go into the video. Excel scenes always use your own
 recording.
 
@@ -97,7 +97,7 @@ right end of the timeline adds a scene. The column of icons on the far right has
     1. **Select the scene**: click its box in the timeline so it has a blue border.
        Everything you insert goes into the selected scene.
     2. **Picture or clip**: **Insert → Upload**, choose the file, **Open**:
-       - a picture scene: `…\production\<group>\<episode>\scene_NN_….png`;
+       - a picture or animation scene: `…\production\<group>\<episode>\scene_NN_….png` or `….mp4`;
        - an Excel scene: your clip `C:\Users\<you>\Desktop\clips\<group>_<NN>_scene_NN.mp4`
          (never a picture from `reference_screens\`).
        (Or drag the file from File Explorer onto the scene.) Drag its corners until it fills the

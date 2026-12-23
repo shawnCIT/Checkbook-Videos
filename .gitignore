@@ -1,4 +1,4 @@
-# video and audio stay in Google Drive
+# video and audio stay in Google Drive (recordings, edits, finished videos)
 *.mp4
 *.mov
 *.mkv
@@ -18,3 +18,6 @@
 .~lock.*
 __pycache__/
 *.pyc
+# ...except the short animations made by tools/video/ (they are scenes, like the diagrams)
+!animations/*.mp4
+!production/*/*/scene_*.mp4

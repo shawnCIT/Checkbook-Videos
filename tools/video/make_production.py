@@ -4,10 +4,10 @@ Each folder holds everything for one video, in scene order:
   00_START_HERE.md                      checklist: one block per scene (what to show, what to record, voice file)
   workbooks/                            only the workbooks this episode records from
   scene_NN_<title>.txt                  voice text to paste into Google Vids (pronunciation fixes applied)
-  scene_NN_<title>.png                  picture to use in the video (title card, diagram, end card)
+  scene_NN_<title>.png / .mp4           picture or animation to use in the video (title card, diagram, animation, end card)
   reference_screens/scene_NN_<title>_SCREEN.png
                                         reference only: what the Excel screen should look like (never in the video;
-                                        every .png in the main folder does go in the video)
+                                        every .png and .mp4 in the main folder does go in the video)
 
 Built from masters/<episode>.md, .values.json and .screens.json (what to record in each Excel scene).
 The reference pictures are drawn by LibreOffice from the demo workbooks, so they look a little different
@@ -128,12 +128,13 @@ def main(args):
                 (out / f'{base}.txt').write_text(for_voice(narr) + '\n', encoding='utf8')
                 if pt: md += ['', f'## {pt}', '']
                 md += [f'### [ ] Scene {i:02d} – {title}  (about {seconds(narr)} s)', '']
-                dm = re.search(r'`(diagrams/[^`]+\.png)`', screen)
+                dm = re.search(r'`((?:diagrams|animations)/[^`]+\.(?:png|mp4))`', screen)
                 pic = (ROOT / 'cards' / f'{group}_{m.stem[:2]}_title.png' if title.lower() == 'title card'
                        else ROOT / dm.group(1) if dm else None)
                 if pic:
-                    shutil.copy2(pic, out / f'{base}.png')
-                    md += [f'- **Show:** the picture `{base}.png`', f'- **On screen:** {screen}' if dm else None]
+                    shutil.copy2(pic, out / f'{base}{pic.suffix}')
+                    what = 'the animation (video, no sound)' if pic.suffix == '.mp4' else 'the picture'
+                    md += [f'- **Show:** {what} `{base}{pic.suffix}`', f'- **On screen:** {screen}' if dm else None]
                 else:
                     sc = spec['scenes'].get(title)
                     md += ['- **Record in Excel** (one clip, name it `' + f'{group}_{ep_no:02d}_scene_{i:02d}.mp4`)']

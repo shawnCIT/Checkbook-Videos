@@ -48,6 +48,7 @@ Analysis copies get no videos.
 - `cards/` – title and end cards (`tools/video/cards.py`)
 - `workbooks/` – snapshot workbooks per episode; `base/` = the one-field demo of each group (episode 1)
 - `diagrams/` – diagrams
+- `animations/` – short animated scenes (MP4, no sound; `tools/video/animate_*.py`)
 - `captions/` – subtitle files (.srt), later also Spanish and Punjabi
 - `tools/video/` – scripts that build snapshots, one-field copies, screenshots and group scripts
 - `tools/checkbook_build/` – the scripts used to build and check the Checkbook workbooks

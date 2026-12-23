@@ -15,7 +15,7 @@ This is the Irrigation Checkbook for alfalfa. It tells you when to irrigate each
 Think of the soil in the root zone as a bank account for water. Rain and irrigation are deposits. Every day, the crop makes a withdrawal: the water it uses. The checkbook works out the crop water use from two things. The first is the weather's demand for water, called reference ET, or ETo. The second is the crop's growth stage, described by the crop coefficient, or Kc. When the water in the account drops to your irrigation point, the checkbook says IRRIGATE NOW. It also tells you how much water to put back.
 
 ### Scene 03 – Day by day
-*On screen:* Diagram `diagrams/ep1_daily_balance_en.png`: follow the blue line down, then up at each green irrigation mark; point at the rain.
+*On screen:* Animation `animations/ep1_daily_balance_en.mp4` (made by tools/video/animate_daily_balance.py): the soil column and the chart, day by day, with irrigation and rain.
 
 The checkbook keeps this balance day by day, from the start of the season to the end, for up to five fields. Each day, the crop uses some water. Each irrigation fills the account again. The method comes from the FAO-56 guidelines, with crop values from FAO and University of California research.
 

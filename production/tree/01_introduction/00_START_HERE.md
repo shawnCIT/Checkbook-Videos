@@ -31,8 +31,8 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
 ### [ ] Scene 03 – Day by day  (about 20 s)
 
-- **Show:** the picture `scene_03_day_by_day.png`
-- **On screen:** Diagram `diagrams/ep1_daily_balance_en.png`: follow the blue line down, then up at each green irrigation mark; point at the rain.
+- **Show:** the animation (video, no sound) `scene_03_day_by_day.mp4`
+- **On screen:** Animation `animations/ep1_daily_balance_en.mp4` (made by tools/video/animate_daily_balance.py): the soil column and the chart, day by day, with irrigation and rain.
 - **Voice:** `scene_03_day_by_day.txt`
 
   > The checkbook keeps this balance day by day, from the start of the season to the end, for up to five blocks. Each day, the crop uses some water. Each irrigation fills the account again. The method comes from the F A O fifty-six guidelines, with crop values from F A O and University of California research.

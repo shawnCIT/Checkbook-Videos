@@ -43,8 +43,10 @@ so the series look and sound like one family.
    no add-ins); save often and keep a backup. Episode 1 says this; keep it.
 6. **Never edit generated files** (`production/`, `scripts/`). Change the master (`masters/`),
    then rebuild (section 6).
-7. **Never commit video or audio files** to GitHub (`.gitignore` blocks them; GitHub refuses
-   files over 100 MB). Videos go to Google Drive.
+7. **Never commit your recordings, edits or finished videos** to GitHub (`.gitignore` blocks
+   video and audio; GitHub refuses files over 100 MB). They go to Google Drive. The only videos in
+   the repository are the short animations made by `tools/video/` (`animations/`, and copies named
+   `scene_NN_….mp4` in the episode folders), which are scenes like the diagrams.
 8. **Do not change the Checkbook workbooks themselves** (repository `shawnCIT/Checkbooks`). If a
    workbook looks wrong in a video, write down the tab, cell and what you saw, and tell the
    project lead.
@@ -62,7 +64,8 @@ edits and the tools turn into the production folders.
   `pronunciation.json` (how the voice should say words) and `voice.json` (the voice: Lomi).
 - `scripts/<group>/<episode>.md` – the readable script for each group (generated – do not edit).
 - `workbooks/<group>/<episode>/` – all demo workbooks (the production folders hold copies).
-- `cards/` – title and end cards; `diagrams/` – the diagrams (PNG for the video, SVG to edit).
+- `cards/` – title and end cards; `diagrams/` – the diagrams (PNG for the video, SVG to edit);
+  `animations/` – short animated scenes (MP4, no sound), made by `tools/video/animate_*.py`.
 - `tools/video/` – the scripts that build the workbooks, cards, diagrams and production folders.
 - `RELEASES.md` – which Checkbook version each episode was built from.
 - `VIDEOS.md` – links to the Google Drive folders, and a table to fill in for each video.
@@ -98,7 +101,7 @@ Open the episode's folder, for example `production/veg/01_introduction/`, and it
 | File | What it is |
 |---|---|
 | `scene_06_instructions_tab.txt` | the voice text of scene 6: paste it into the scene's voiceover |
-| `scene_02_…png` | a picture to use in the video (title card, diagram, end card) |
+| `scene_02_…png`, `scene_03_…mp4` | a picture or an animation to use in the video (title card, diagram, animation, end card) |
 | `reference_screens\scene_06_…_SCREEN.png` | **reference only**: what the Excel screen should look like. Record that screen live; never put these pictures in the video. Every `.png` in the episode folder itself does go in the video |
 
 For every Excel scene the checklist gives a short recipe: **Open** (which workbook), **Start on**
