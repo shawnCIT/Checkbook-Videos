@@ -1,0 +1,1 @@
+You cannot measure the depth of irrigation water directly. Once the water soaks in, there is nothing to put a ruler on. So the depth is calculated from two things: the volume of water you put on, and the acres of the field. Depth equals volume divided by acres.

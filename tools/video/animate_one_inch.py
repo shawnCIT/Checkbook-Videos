@@ -1,11 +1,13 @@
 """Animations for the extra video "What does 1 inch of water mean?" (all four crop groups).
 
-Four scenes, one MP4 each, silent (the voice is added in Vids). Each ends on a still hold, so a scene
+Six scenes, one MP4 each, silent (the voice is added in Vids). Each ends on a still hold, so a scene
 can be trimmed to its voiceover.
   02 one inch is a depth       field as a flat pan; water stands 1 inch deep; small and large field
   03 how much water            1 acre = 1 acre-inch = 27,154 gallons (tanker trucks); 40 acres
-  04 how fast                  application rate: 1,800 gpm on 40 acres = 0.1 in/hr, 1 inch in 10 hours
-  05 in the checkbook          Gross to apply, Acre-inches, Run time on the Summary row
+  04 depth is calculated       depth cannot be measured: depth = volume / acres
+  05 finding the volume        meter (after - before) or flow rate x run time; then to acre-inches and inches
+  06 how fast                  application rate: 1,800 gpm on 40 acres = 0.1 in/hr, 1 inch in 10 hours
+  07 in the checkbook          Gross to apply, Acre-inches, Run time on the Summary row
 
 Numbers: 1 acre-inch = 43,560 ft2 x 1/12 ft x 7.4805 gal/ft3 = 27,154 gal; 1 inch/hour on 1 acre =
 27,154 / 60 = 452.6 gpm; 1,800 gpm / (452.6 x 40) = 0.0994 in/hr; 1 inch takes 10.1 hours.
@@ -103,7 +105,7 @@ def scene02(t):
         text(cr, 1260, 760, '1 inch deep', 40, BLUE, True, 'middle', a)
         caption(cr, 880, 'Same depth on any field: 1 inch is a depth, not an amount', 46, INK, alpha_in(t, 14.0))
     return s
-LEN = {'02': 21.0}
+LEN = {'02': 25.0}
 
 def closeup(cr, cx, cy, r, fill, a):
     """A round close-up of the ruler at the field's surface: water rising to the 1 inch mark."""
@@ -185,7 +187,7 @@ def scene03(t):
     return s
 LEN['03'] = 28.0
 
-# ---------------------------------------------------------------- scene 04: how fast it goes on
+# ---------------------------------------------------------------- scene 06: how fast it goes on
 def clock(cr, x, y, r, hours):
     cr.set_source_rgb(1, 1, 1); cr.arc(x, y, r, 0, 2 * math.pi); cr.fill()
     cr.set_source_rgba(*rgb(INK)); cr.set_line_width(6); cr.arc(x, y, r, 0, 2 * math.pi); cr.stroke()
@@ -197,7 +199,7 @@ def clock(cr, x, y, r, hours):
     cr.set_line_width(5); cr.move_to(x, y); cr.line_to(x + 0.78 * r * math.sin(am), y - 0.78 * r * math.cos(am)); cr.stroke()
     cr.arc(x, y, 9, 0, 2 * math.pi); cr.fill()
 
-def scene04(t):
+def scene06(t):
     s, cr = canvas(); title(cr, 'How fast the water goes on')
     # definition, then rule of thumb, then the example
     text(cr, W / 2, 190, 'Application rate = how many inches per hour your system puts on', 44, INK, True, 'middle', alpha_in(t, 0.5))
@@ -229,15 +231,15 @@ def scene04(t):
     text(cr, 1690, 830, f'{depth:4.2f} inch', 44, BLUE, True, 'middle', a)
     boxed(cr, 310, 970, 1300, 80, 'About 0.1 inch per hour, so 1 inch takes about 10 hours', 40, '#ffffff', BLUE, alpha_in(t, 21.5))
     return s
-LEN['04'] = 30.0
+LEN['06'] = 30.0
 
-# ---------------------------------------------------------------- scene 05: in the checkbook
-def scene05(t):
+# ---------------------------------------------------------------- scene 07: in the checkbook
+def scene07(t):
     s, cr = canvas(); title(cr, 'The checkbook does this math for you')
     text(cr, W / 2, 200, 'Summary tab, the row for a field (example: 40 acres, 1,800 gallons per minute)', 34, GREY, False, 'middle', alpha_in(t, 0.3))
     cols = [('Field', 260), ('Gross to apply (in)', 400), ('Acre-inches', 340), ('Run time (hr)', 340)]
     vals = ['Field 1', '1.00', '40.0', '10.1']
-    notes = ['', 'the depth to put on', '1.00 inch × 40 acres', '40 acre-inches at 1,800 gpm']
+    notes = [[], ['the depth', 'to put on'], ['1.00 inch', '× 40 acres'], ['40 acre-inches', 'at 1,800 gpm']]
     x0, y0 = (W - sum(w for _, w in cols)) / 2, 300
     hl = [None, (2.0, 8.5), (8.5, 14.0), (14.0, 99)]
     x = x0
@@ -249,18 +251,96 @@ def scene05(t):
         cr.set_source_rgba(*rgb('#fff3c4' if cur else '#ffffff')); cr.rectangle(x, y0 + 110, w, 110); cr.fill()
         cr.set_source_rgba(*rgb('#90a4ae')); cr.set_line_width(2); cr.rectangle(x, y0, w, 220); cr.stroke()
         text(cr, x + w / 2, y0 + 182, v, 48, INK, True, 'middle', 1.0 if (i == 0 or on) else 0.25)
-        if n:
-            text(cr, x + w / 2, y0 + 290, n, 30, BLUE if cur else GREY, True, 'middle', alpha_in(t, hl[i][0]))
+        for j, line in enumerate(n):
+            text(cr, x + w / 2, y0 + 285 + j * 42, line, 32, BLUE if cur else GREY, True, 'middle', alpha_in(t, hl[i][0]))
         if cur:
             cr.set_source_rgba(*rgb(ORANGE)); cr.set_line_width(7); cr.rectangle(x + 4, y0 + 114, w - 8, 102); cr.stroke()
         x += w
-    text(cr, W / 2, 760, 'The acres and the flow rate come from your Questions tab.', 40, INK, True, 'middle', alpha_in(t, 16.0))
-    text(cr, W / 2, 830, 'You only check the numbers and run the system.', 40, INK, False, 'middle', alpha_in(t, 17.0))
+    text(cr, W / 2, 790, 'The acres and the flow rate come from your Questions tab.', 40, INK, True, 'middle', alpha_in(t, 16.0))
+    text(cr, W / 2, 860, 'You only check the numbers and run the system.', 40, INK, False, 'middle', alpha_in(t, 17.0))
     return s
-LEN['05'] = 22.0
+LEN['07'] = 22.0
+
+
+# ---------------------------------------------------------------- scene 04: depth is calculated, not measured
+def scene04(t):
+    s, cr = canvas(); title(cr, 'The depth is calculated, not measured')
+    # left: water on the field soaks in; nothing left to put a ruler on
+    ys, inch = 560, 60
+    x0, x1 = 120, 900
+    soak = ramp(t, 2.0, 7.0)
+    cr.set_source_rgba(*rgb(SOIL)); cr.rectangle(x0, ys, x1 - x0, 300); cr.fill()
+    cr.set_source_rgba(*rgb(WATER, 0.45 * soak)); cr.rectangle(x0, ys, x1 - x0, 240 * soak); cr.fill()
+    text(cr, (x0 + x1) / 2, ys + 140, 'wet soil', 36, '#174a7c', True, 'middle', alpha_in(t, 5.0))
+    if soak < 1:
+        cr.set_source_rgba(*rgb(WATER, 0.8)); cr.rectangle(x0, ys - inch * (1 - soak), x1 - x0, inch * (1 - soak)); cr.fill()
+    cr.set_source_rgba(*rgb(DARKSOIL)); cr.set_line_width(4); cr.move_to(x0, ys); cr.line_to(x1, ys); cr.stroke()
+    for i in range(7): plant(cr, x0 + (i + 0.5) * (x1 - x0) / 7, ys)
+    ruler(cr, x1 - 70, ys, inch * 1.4, 1.0, label=False)
+    q = alpha_in(t, 6.0)
+    text(cr, x1 - 140, ys - 120, '?', 110, RED, True, 'middle', q)
+    text(cr, (x0 + x1) / 2, ys + 360, 'Once the water soaks in,', 40, INK, True, 'middle', q)
+    text(cr, (x0 + x1) / 2, ys + 410, 'there is nothing to put a ruler on', 40, INK, True, 'middle', q)
+    # right: the formula
+    a = alpha_in(t, 9.0)
+    cr.set_source_rgba(*rgb('#f5f9ff', a)); rrect(cr, 1000, 250, 820, 520, 24); cr.fill()
+    cr.set_source_rgba(*rgb(BLUE, a)); cr.set_line_width(4); rrect(cr, 1000, 250, 820, 520, 24); cr.stroke()
+    text(cr, 1410, 330, 'Calculate it from two things:', 40, INK, True, 'middle', a)
+    text(cr, 1060, 420, '1.  the volume of water you put on', 38, BLUE, True, 'start', alpha_in(t, 10.5))
+    text(cr, 1060, 480, '2.  the acres of the field', 38, '#6d4c2f', True, 'start', alpha_in(t, 12.0))
+    b = alpha_in(t, 14.0)
+    boxed(cr, 1040, 540, 740, 100, 'Depth  =  Volume  ÷  Acres', 50, '#ffffff', BLUE, b)
+    text(cr, 1410, 700, 'inches  =  acre-inches  ÷  acres', 36, GREY, True, 'middle', alpha_in(t, 15.5))
+    return s
+LEN['04'] = 22.0
+
+# ---------------------------------------------------------------- scene 05: finding the volume
+def meter(cr, x, y, value, label, a=1.0):
+    cr.set_source_rgba(*rgb('#37474f', a)); rrect(cr, x, y, 360, 90, 12); cr.fill()
+    text(cr, x + 180, y + 62, f'{value:,.0f}', 50, '#ffffff', True, 'middle', a)
+    text(cr, x + 380, y + 60, label, 34, INK, True, 'start', a)
+
+def scene05(t):
+    t = t / 1.15                      # paced for a voice of about 45 seconds
+    s, cr = canvas(); title(cr, 'Two ways to find the volume')
+    # way 1: water meter
+    a1 = alpha_in(t, 0.8)
+    cr.set_source_rgba(*rgb('#f7f9fa', a1)); rrect(cr, 60, 160, 880, 450, 22); cr.fill()
+    text(cr, 100, 225, '1.  Read the water meter', 44, INK, True, 'start', a1)
+    before, after = 12_500_000, 13_586_000
+    v = before + (after - before) * ramp(t, 3.0, 6.0)
+    text(cr, 100, 310, 'Before', 34, GREY, True, 'start', a1)
+    meter(cr, 260, 255, before, 'gallons', a1)
+    text(cr, 100, 425, 'After', 34, GREY, True, 'start', alpha_in(t, 2.5))
+    meter(cr, 260, 370, v, 'gallons', alpha_in(t, 2.5))
+    boxed(cr, 100, 500, 800, 80, f'After − Before = 1,086,000 gallons', 38, '#ffffff', BLUE, alpha_in(t, 6.5))
+    # way 2: flow rate x run time
+    a2 = alpha_in(t, 8.0)
+    cr.set_source_rgba(*rgb('#f7f9fa', a2)); rrect(cr, 980, 160, 880, 450, 22); cr.fill()
+    text(cr, 1020, 225, '2.  Flow rate × run time', 44, INK, True, 'start', a2)
+    cr.set_source_rgba(*rgb('#546e7a', a2)); rrect(cr, 1030, 270, 170, 110, 16); cr.fill()
+    text(cr, 1115, 337, 'Pump', 34, '#ffffff', True, 'middle', a2)
+    text(cr, 1115, 425, '1,800 gallons', 32, INK, True, 'middle', a2)
+    text(cr, 1115, 462, 'per minute', 32, INK, True, 'middle', a2)
+    text(cr, 1285, 375, '×', 70, INK, True, 'middle', a2)
+    if a2 > 0:
+        cr.push_group(); clock(cr, 1450, 350, 85, 10 * ramp(t, 9.0, 13.0)); cr.pop_group_to_source(); cr.paint_with_alpha(a2)
+    text(cr, 1450, 475, f'{10 * ramp(t, 9.0, 13.0):.0f} hours', 38, INK, True, 'middle', a2)
+    boxed(cr, 1020, 500, 800, 80, '1,800 × 60 minutes × 10 hours = 1,080,000 gallons', 32, '#ffffff', BLUE, alpha_in(t, 13.5))
+    # from volume to depth
+    c = alpha_in(t, 17.0)
+    text(cr, W / 2, 680, 'Either way: about 1.1 million gallons', 42, INK, True, 'middle', c)
+    boxed(cr, 160, 720, 780, 90, '1,086,000 gallons ÷ 27,154 = 40 acre-inches', 36, '#ffffff', '#1f4e79', alpha_in(t, 19.0))
+    text(cr, 960, 778, '→', 60, INK, True, 'middle', alpha_in(t, 22.0))
+    boxed(cr, 1000, 720, 760, 90, '40 acre-inches ÷ 40 acres = 1.0 inch', 36, '#ffffff', GREEN, alpha_in(t, 22.0))
+    boxed(cr, 160, 880, 1600, 110, 'In the Irrigation Log, type the gallons or the hours run: the checkbook works out the inches',
+          34, INK, '#fff3c4', alpha_in(t, 26.0))
+    return s
+LEN['05'] = 50.0
 
 SCENES = {'02': ('one_inch_is_a_depth', scene02), '03': ('how_much_water', scene03),
-          '04': ('how_fast_it_goes_on', scene04), '05': ('in_the_checkbook', scene05)}
+          '04': ('depth_is_calculated', scene04), '05': ('finding_the_volume', scene05),
+          '06': ('how_fast_it_goes_on', scene06), '07': ('in_the_checkbook', scene07)}
 
 def render(key):
     name, fn = SCENES[key]

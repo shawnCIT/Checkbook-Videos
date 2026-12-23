@@ -53,8 +53,7 @@ for g, (name, c1, c2) in GROUPS.items():
         inner = (t(960, 300, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
                  f'<line x1="760" y1="350" x2="1160" y2="350" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
                  t(960, 490, name, 104, 'bold') +
-                 t(960, 620, 'Extra video', 52, opacity=0.85) +
-                 t(960, 705, ep, 72, 'bold') + logo_band())
+                 t(960, 650, ep, 72, 'bold') + logo_band())
         save(f'{g}_{key}_title', frame(c1, c2, inner))
     items = ''.join(t(700, 540 + k * 74, f'{k + 1}.  {e}', 50, anchor='start') for k, e in enumerate(EPISODES))
     inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +

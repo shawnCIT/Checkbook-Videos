@@ -17,12 +17,22 @@ When the checkbook says apply one inch, it means a depth of water. Picture your 
 
 One inch of water on one acre is called one acre inch. An acre is a little smaller than a football field. One acre inch is about twenty seven thousand gallons. That fills about five and a half water trucks of five thousand gallons each. On forty acres, one inch is forty acre inches. That is about one point one million gallons.
 
-### Scene 04 – How fast it goes on
-*On screen:* Animation `animations/x1_one_inch_04_how_fast_it_goes_on.mp4`: the application rate, the rule of thumb, then the pump, the rising water and the clock.
+### Scene 04 – The depth is calculated
+*On screen:* Animation `animations/x1_one_inch_04_depth_is_calculated.mp4`: water soaks into the field, nothing is left to measure; then the formula Depth = Volume ÷ Acres.
+
+You cannot measure the depth of irrigation water directly. Once the water soaks in, there is nothing to put a ruler on. So the depth is calculated from two things: the volume of water you put on, and the acres of the field. Depth equals volume divided by acres.
+
+### Scene 05 – Two ways to find the volume
+*On screen:* Animation `animations/x1_one_inch_05_finding_the_volume.mp4`: the water meter before and after; the pump flow rate times the run time; then gallons to acre-inches to inches; then the Irrigation Log.
+
+You can find the volume in two ways. One: read your water meter before and after the irrigation, and subtract. Two: multiply your pump flow rate by the run time. Eighteen hundred gallons per minute for ten hours is about one point one million gallons. Divide by twenty seven thousand gallons per acre inch, and you get forty acre inches. Spread over forty acres, that is one inch. You do not have to do this math. In the Irrigation Log, type the gallons or the hours run, and the checkbook works out the inches for you, as long as the acres and the flow rate are on your Questions tab.
+
+### Scene 06 – How fast it goes on
+*On screen:* Animation `animations/x1_one_inch_06_how_fast_it_goes_on.mp4`: the application rate, the rule of thumb, then the pump, the rising water and the clock.
 
 The application rate is how fast your system puts the water on, in inches per hour. A handy rule: about four hundred fifty gallons per minute puts one inch per hour on one acre. For example, a pump giving eighteen hundred gallons per minute on forty acres puts on about one tenth of an inch per hour. So one inch takes about ten hours.
 
-### Scene 05 – In the checkbook
-*On screen:* Animation `animations/x1_one_inch_05_in_the_checkbook.mp4`: the Summary row, with Gross to apply, Acre-inches and Run time lighting up in turn.
+### Scene 07 – In the checkbook
+*On screen:* Animation `animations/x1_one_inch_07_in_the_checkbook.mp4`: the Summary row, with Gross to apply, Acre-inches and Run time lighting up in turn.
 
 The checkbook does this math for you. On the Summary tab, Gross to apply is the depth to put on, in inches. Acre inches is that depth times the acres of the field. Run time is the hours your system needs, from the flow rate on your Questions tab. You only check the numbers and run the system.
