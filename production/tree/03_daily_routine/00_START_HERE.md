@@ -1,7 +1,8 @@
 # Tree and vine crops – Episode 3: The daily routine
 
 Everything for this video is in this folder, in scene order. Generated from `masters/03_daily_routine.md`;
-do not edit files here: ask for changes in the master.
+do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
+at the top of the repository.
 
 **Vid name:** `tree_03_daily_routine_v1` · **Voice:** Lomi · **Scenes:** 12 · **Length:** about 3 min 40 s
 

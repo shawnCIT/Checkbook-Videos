@@ -1,7 +1,8 @@
 # Field and vegetable crops – Episode 5: End of season and results
 
 Everything for this video is in this folder, in scene order. Generated from `masters/05_season_end.md`;
-do not edit files here: ask for changes in the master.
+do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
+at the top of the repository.
 
 **Vid name:** `veg_05_season_end_v1` · **Voice:** Lomi · **Scenes:** 13 · **Length:** about 4 min 55 s
 

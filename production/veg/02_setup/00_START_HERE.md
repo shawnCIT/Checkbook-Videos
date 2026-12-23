@@ -1,7 +1,8 @@
 # Field and vegetable crops – Episode 2: Setting up
 
 Everything for this video is in this folder, in scene order. Generated from `masters/02_setup.md`;
-do not edit files here: ask for changes in the master.
+do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
+at the top of the repository.
 
 **Vid name:** `veg_02_setup_v1` · **Voice:** Lomi · **Scenes:** 17 · **Length:** about 5 min 50 s
 

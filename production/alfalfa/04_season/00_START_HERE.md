@@ -1,7 +1,8 @@
 # Alfalfa – Episode 4: During the season
 
 Everything for this video is in this folder, in scene order. Generated from `masters/04_season.md`;
-do not edit files here: ask for changes in the master.
+do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
+at the top of the repository.
 
 **Vid name:** `alfalfa_04_season_v1` · **Voice:** Lomi · **Scenes:** 11 · **Length:** about 4 min 00 s
 

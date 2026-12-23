@@ -41,6 +41,7 @@ Analysis copies get no videos.
 
 ## Folders
 
+- `HOW_TO_MAKE_A_VIDEO.md` – the step-by-step for the student, from download to MP4
 - `production/` – generated: one folder per group and episode, everything the student needs
 - `masters/` – master scripts, group values, screen lists, pronunciation and voice settings
 - `scripts/` – generated scripts, one folder per group

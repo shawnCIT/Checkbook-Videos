@@ -112,7 +112,8 @@ def main(args):
             total = sum(seconds(s[3]) for s in scenes) + 5
             md = [f'# {series} – Episode {ep_no}: {ep_title}', '',
                   f'Everything for this video is in this folder, in scene order. Generated from `masters/{m.name}`;',
-                  'do not edit files here: ask for changes in the master.', '',
+                  'do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`',
+                  'at the top of the repository.', '',
                   f'**Vid name:** `{group}_{m.stem}_v1` · **Voice:** Lomi · **Scenes:** {len(scenes) + 1} · **Length:** about {total // 60} min {total % 60:02d} s', '',
                   '**For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of',
                   'the scene\'s `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.', '',

@@ -89,6 +89,9 @@ not, stop and report it.
 
 ## 5. How to make one episode
 
+**The full step-by-step, with every path and button, is in `HOW_TO_MAKE_A_VIDEO.md`.** This
+section is the overview.
+
 Open the episode's folder, for example `production/veg/01_introduction/`, and its
 `00_START_HERE.md`. The files are numbered by scene, so you work straight down the folder:
 
@@ -108,18 +111,24 @@ colors differ a little from Excel; the tab, the area and the numbers are what co
    (`veg_01_scene_06.mp4`). Record inside Vids (Record) or with the Windows Snipping Tool,
    whichever gives a sharper picture.
    - Windows, Excel (desktop), screen 1920 × 1080; close other windows and notifications.
-   - Open a copy of the workbook, maximize Excel, zoom about 120% so the Summary fits from
-     column A to the Data note; collapse the ribbon (Ctrl+F1) except when a step uses it
-     (episode 1 uses the Review tab).
+   - Open a copy of the workbook, maximize Excel, and check that the sheet tabs show along the
+     bottom (they must be visible in every clip). Zoom to about 150% so the text is easy to
+     read in the video (120% was too small); scroll during a take if an area does not fit.
+     Collapse the ribbon (Ctrl+F1) except when a step uses it (episode 1 uses the Review tab).
+   - The Snipping Tool (Win + Shift + R) saves each clip automatically to
+     `C:\Users\<you>\Videos\Screen Recordings\`; move and rename it as the checklist says.
    - Read the voice text before each take. Move the mouse slowly and pause after each click.
      Record a little longer than the "about" time.
 2. **Build the vid in Google Vids**, named as the checklist says (`veg_01_introduction_v1`), in
    the shared Drive folder `2 Editing projects/<group>/`. Add one scene per checklist block, in
    order, so Vids' scene numbers match:
-   - put in the scene's picture or your Excel clip;
+   - select the scene in the timeline first (blue border): everything you insert goes into the
+     selected scene;
+   - put in the scene's picture or your Excel clip (Insert → Upload);
    - paste the text of the scene's `.txt` file into the voiceover, choose **Lomi**, and
      generate. Vids lengthens the scene to fit the voice;
    - the last scene is the end card, with no voice (5 seconds);
+   - check that the scene has exactly one picture or clip (yellow bar) and one voice (blue bar);
    - tick the scene's box in your copy of the checklist.
 3. **Check** the whole vid against the checklist: every scene present and in order, the numbers
    on screen match what the voice says, nothing private on screen (no e-mail, no other files, no

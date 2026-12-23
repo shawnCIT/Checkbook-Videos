@@ -1,7 +1,8 @@
 # Tree and vine crops – Episode 1: Introduction
 
 Everything for this video is in this folder, in scene order. Generated from `masters/01_introduction.md`;
-do not edit files here: ask for changes in the master.
+do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
+at the top of the repository.
 
 **Vid name:** `tree_01_introduction_v1` · **Voice:** Lomi · **Scenes:** 22 · **Length:** about 7 min 50 s
 
