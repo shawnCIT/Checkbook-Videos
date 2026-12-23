@@ -99,12 +99,12 @@ Open the episode's folder, for example `production/veg/01_introduction/`, and it
 |---|---|
 | `scene_06_instructions_tab.txt` | the voice text of scene 6: paste it into the scene's voiceover |
 | `scene_02_…png` | a picture to use in the video (title card, diagram, end card) |
-| `scene_06_…_SCREEN.png` | **reference only**: what the Excel screen should look like. Record that screen live; do not put this picture in the video |
+| `reference_screens\scene_06_…_SCREEN.png` | **reference only**: what the Excel screen should look like. Record that screen live; never put these pictures in the video. Every `.png` in the episode folder itself does go in the video |
 
 For every Excel scene the checklist gives a short recipe: **Open** (which workbook), **Start on**
 (where the take begins), **Do** (the actions), **End on** (what is on screen at the end), and
 the tabs you will show. When a scene shows several tabs, the reference picture shows them side
-by side, numbered in order. (The reference pictures are drawn by LibreOffice, so fonts and
+by side, numbered in order. (The reference pictures in `reference_screens\` are drawn by LibreOffice, so fonts and
 colors differ a little from Excel; the tab, the area and the numbers are what count.)
 
 1. **Record the Excel scenes**, one clip per scene, named as the checklist says
@@ -128,6 +128,8 @@ colors differ a little from Excel; the tab, the area and the numbers are what co
    - paste the text of the scene's `.txt` file into the voiceover, choose **Lomi**, and
      generate. Vids lengthens the scene to fit the voice;
    - the last scene is the end card, with no voice (5 seconds);
+   - shorten each scene to its voice and put a Dissolve transition between scenes, so there are
+     no long silences at the scene changes;
    - check that the scene has exactly one picture or clip (yellow bar) and one voice (blue bar);
    - tick the scene's box in your copy of the checklist.
 3. **Check** the whole vid against the checklist: every scene present and in order, the numbers

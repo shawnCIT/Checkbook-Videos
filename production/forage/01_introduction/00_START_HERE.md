@@ -45,7 +45,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Excel open on the Summary tab.
   - **End on:** Summary tab, still
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_04_a_plain_excel_file_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_04_a_plain_excel_file_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_a_plain_excel_file.txt`
 
   > The checkbook is a plain Excel file. It has no macros and no add-ins, and it needs no internet connection. Your data stays on your computer. Nothing is sent anywhere. So save the file often, and keep a backup copy, for example on a U S B drive or in your own cloud folder.
@@ -61,7 +61,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Questions tab, scrolling slowly from section 1 to section 3.
   - **End on:** Questions tab, section 3 on screen
   - **Tabs you will show:** Questions
-  - **Looks like:** `scene_05_what_you_need_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_05_what_you_need_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_05_what_you_need.txt`
 
   > To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily E T O, and the rain, if there was any. You get them from your Seemiss station or your own weather source. That takes about two minutes each morning.
@@ -77,7 +77,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Instructions tab.
   - **End on:** Instructions tab, top of the page
   - **Tabs you will show:** Instructions
-  - **Looks like:** `scene_06_instructions_tab_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_06_instructions_tab_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_instructions_tab.txt`
 
   > The tabs at the bottom are in the order you use them. The first tab, Instructions, explains the whole workbook: every tab, every term, and where the numbers come from. Come back to it whenever something is unclear.
@@ -90,7 +90,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Questions tab. Point at a yellow cell, then a grey cell.
   - **End on:** Questions tab, a grey cell pointed at
   - **Tabs you will show:** Questions
-  - **Looks like:** `scene_07_questions_tab_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_07_questions_tab_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_07_questions_tab.txt`
 
   > The Questions tab is where you set up the season and your fields. Each field has its own column. You type your answers in the yellow cells. The grey cells fill in by themselves. If you leave a yellow cell blank, the checkbook uses the typical value. At the bottom, the Check row must say okay. We fill in this tab together in the next video.
@@ -103,7 +103,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Help tab, then one "← Back to Questions" link.
   - **End on:** Back on the Questions tab, after the link
   - **Tabs you will show:** Help, Questions
-  - **Looks like:** `scene_08_help_tab_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_08_help_tab_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_08_help_tab.txt`
 
   > The Help tab explains each question in more detail. On the Questions tab, each question has a short note with a link. The link jumps to the right part of Help, and a link there brings you back.
@@ -116,7 +116,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Open the spare copy `workbooks/forage/03_daily_routine/forage_2_weather_entered.xlsx` (a morning in mid-season) and click its Summary tab. Close it afterwards and go back to the demo workbook.
   - **End on:** Summary of the spare copy; then close it
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_09_summary_tab_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_09_summary_tab_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_09_summary_tab.txt`
 
   > The Summary tab is your daily page. Under Today, what to do, each field has a status: okay, Irrigate soon, or irrigate now. Next to it, you see how much water to apply, and how long to run. The links on the right walk you through the daily routine.
@@ -129,7 +129,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Weather Log tab, then the Irrigation Log tab.
   - **End on:** Irrigation Log tab, top rows
   - **Tabs you will show:** Weather Log, Irrigation Log
-  - **Looks like:** `scene_10_weather_log_and_irrigation_log_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_10_weather_log_and_irrigation_log_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_10_weather_log_and_irrigation_log.txt`
 
   > On the Weather Log, you type yesterday's E T O and rain each morning. On the Irrigation Log, you add one line after each irrigation: the date, the field, and the amount.
@@ -142,7 +142,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Observations tab.
   - **End on:** Observations tab, top rows
   - **Tabs you will show:** Observations
-  - **Looks like:** `scene_11_recording_what_you_see_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_11_recording_what_you_see_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_11_recording_what_you_see.txt`
 
   > The Observations tab is where you record what you see in the field. That can be the real planting or green-up date, full cover, the start of the late season, or the harvest date. It can also be a change of your irrigation target, or a soil moisture reading. From that date on, the checkbook uses what you saw instead of the typical value.
@@ -155,7 +155,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Click the Water Balance tab, then the Charts tab. Change the field picker once.
   - **End on:** Charts tab, after one change of the field picker
   - **Tabs you will show:** Water Balance, Charts
-  - **Looks like:** `scene_12_water_balance_and_charts_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_12_water_balance_and_charts_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_12_water_balance_and_charts.txt`
 
   > The Water Balance tab shows the numbers for one field, day by day: water use, rain, irrigation, and the water left in the soil. The Charts tab shows the same season as pictures. On both tabs, you pick the field at the top.
@@ -168,7 +168,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Point at the colors: a yellow cell, a grey cell, then a red Check cell (or the legend).
   - **End on:** Questions tab, the Check row
   - **Tabs you will show:** Questions
-  - **Looks like:** `scene_13_what_the_colors_mean_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_13_what_the_colors_mean_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_13_what_the_colors_mean.txt`
 
   > The colors mean the same thing on every tab. Yellow is for you to type in. Grey is calculated. Red means something needs checking, and the Check column next to it tells you what.
@@ -184,7 +184,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Instructions tab, the paragraph about hidden tabs. Then Review → Unprotect Workbook, right-click a tab → Unhide.
   - **End on:** The Unhide window open, list of hidden tabs
   - **Tabs you will show:** Instructions
-  - **Looks like:** `scene_14_opening_the_hidden_tabs_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_14_opening_the_hidden_tabs_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_14_opening_the_hidden_tabs.txt`
 
   > Behind these tabs are seven more tabs, which are hidden. They do the calculations, and they hold the crop, soil, and irrigation data. Here is how to see them. On the Review menu, choose Unprotect Workbook. There is no password. Then right-click any tab, choose Unhide, and pick the tab you want. These steps are also on the Instructions tab.
@@ -197,7 +197,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Unhide and click Setup, then Field Data.
   - **End on:** Field Data tab, top
   - **Tabs you will show:** Setup, Field Data
-  - **Looks like:** `scene_15_setup_and_field_data_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_15_setup_and_field_data_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_15_setup_and_field_data.txt`
 
   > Setup and Field Data take your answers from the Questions tab. They turn them into the numbers each field needs: how much water the root zone can hold, the root depth, the crop coefficients, and the stage dates. Each field also gets a permanent I D, from F zero one to F zero five. The I D links the field to your irrigation records.
@@ -210,7 +210,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Unhide and click Daily Calc, then Chart Data and QLists.
   - **End on:** QLists tab
   - **Tabs you will show:** Daily Calc, Chart Data, QLists
-  - **Looks like:** `scene_16_daily_calc_and_the_other_calculation_tabs_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_16_daily_calc_and_the_other_calculation_tabs_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_16_daily_calc_and_the_other_calculation_tabs.txt`
 
   > Daily Calc is the engine. It has one row for each day of the season, and a block of columns for each field. Chart Data feeds the charts. Q Lists holds the dropdown lists and the help text. These tabs fill in by themselves, so they are protected. Never type in them.
@@ -223,7 +223,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Unhide and click Crops. Point at a crop row, the column headers, then the yellow rows below the library.
   - **End on:** Crops tab, yellow rows pointed at
   - **Tabs you will show:** Crops
-  - **Looks like:** `scene_17_crops_tab_the_crop_library_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_17_crops_tab_the_crop_library_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_17_crops_tab_the_crop_library.txt`
 
   > Crops is the crop library, with one row for each crop. It holds the crop coefficients for each growth stage, the typical stage dates for our region, the root depth, and the typical irrigation point. It also holds the number of days without irrigation before harvest. When you pick a crop on the Questions tab, the checkbook takes its values from this row.
@@ -236,7 +236,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Stay on Crops. Point at row 2 and the yellow rows 9 to 28.
   - **End on:** Crops tab
   - **Tabs you will show:** Crops
-  - **Looks like:** `scene_18_crops_tab_check_with_your_advisor_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_18_crops_tab_check_with_your_advisor_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_18_crops_tab_check_with_your_advisor.txt`
 
   > These are typical values. They are not the values of your field. Look at them closely, and talk them over with your local farm advisor or consultant before you rely on the advice. If a value is different for all your fields with this crop, change it here. If it is different for one field only, enter it on the Questions tab instead, in section 5. You can also make your own version of a crop. Add it in the yellow rows below the library, with a new name. The library crop stays as it is.
@@ -249,7 +249,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Unhide and click Lookups. Point at the soil table, then the irrigation system table.
   - **End on:** Lookups tab, irrigation system table
   - **Tabs you will show:** Lookups
-  - **Looks like:** `scene_19_lookups_tab_soils_and_irrigation_systems_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_19_lookups_tab_soils_and_irrigation_systems_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_19_lookups_tab_soils_and_irrigation_systems.txt`
 
   > Lookups holds the soil and irrigation tables. For each soil texture, it lists the field capacity, the wilting point, and the available water in inches per foot of soil. For each irrigation system, it lists the application efficiency. That is the share of the water you apply that stays in the root zone. You may adjust the values in blue. Here too, check the numbers with your advisor. Your soil and your system decide how much water you put on, and how often.
@@ -262,7 +262,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Right-click each extra tab → Hide. Then Review → Protect Workbook → OK (no password).
   - **End on:** Only the usual tabs showing; workbook protected again
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_20_hiding_the_tabs_again_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_20_hiding_the_tabs_again_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_20_hiding_the_tabs_again.txt`
 
   > When you are done, hide the extra tabs again. Right-click each one and choose Hide. Then, on the Review menu, choose Protect Workbook, and click okay. If you changed Crops or Lookups, save the file, and update your backup.
@@ -278,7 +278,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Summary tab. End card with the series list.
   - **End on:** Summary tab, still (the end card follows)
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_21_next_video_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_21_next_video_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_21_next_video.txt`
 
   > That is the whole workbook. Remember to save often, and keep a backup. In the next video, we answer the questions on the Questions tab, and set up your first field.

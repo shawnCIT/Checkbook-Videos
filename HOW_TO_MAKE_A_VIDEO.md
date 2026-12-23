@@ -32,8 +32,12 @@ Example: the folder for Field and vegetable crops, episode 1, is
 **Scenes**, numbered `Scene 01`, `Scene 02`, … straight through all the Parts. Each scene becomes
 one scene in Vids. A scene either says **Show: the picture** `scene_NN_….png` (nothing to
 record) or **Record in Excel** (you record a clip). Every scene has a voice file
-`scene_NN_….txt`. A `…_SCREEN.png` file is only a reference picture of what to record; it never
-goes into the video.
+`scene_NN_….txt`.
+
+**Which pictures go into the video:** every `.png` in the episode folder itself (title card,
+diagrams, end card). The pictures in the subfolder `reference_screens\` are only references of
+what to record in Excel; they **never** go into the video. Excel scenes always use your own
+recording.
 
 ## B. Prepare the computer (each recording session)
 
@@ -60,7 +64,7 @@ goes into the video.
 
 9. For each scene that says **Record in Excel**, in the order of the checklist:
    1. Read its block: **Open**, **Start on**, **Do**, **End on**. Look at its reference picture
-      `C:\Users\<you>\Documents\Checkbook-Videos-main\production\<group>\<episode>\scene_NN_…_SCREEN.png`.
+      `C:\Users\<you>\Documents\Checkbook-Videos-main\production\<group>\<episode>\reference_screens\scene_NN_…_SCREEN.png`.
    2. Read its voice file `…\production\<group>\<episode>\scene_NN_….txt`, so you know what
       the voice will say and how long to stay on each part.
    3. Go to the **Start on** place in Excel.
@@ -94,7 +98,8 @@ right end of the timeline adds a scene. The column of icons on the far right has
        Everything you insert goes into the selected scene.
     2. **Picture or clip**: **Insert → Upload**, choose the file, **Open**:
        - a picture scene: `…\production\<group>\<episode>\scene_NN_….png`;
-       - an Excel scene: your clip `C:\Users\<you>\Desktop\clips\<group>_<NN>_scene_NN.mp4`.
+       - an Excel scene: your clip `C:\Users\<you>\Desktop\clips\<group>_<NN>_scene_NN.mp4`
+         (never a picture from `reference_screens\`).
        (Or drag the file from File Explorer onto the scene.) Drag its corners until it fills the
        white area.
     3. **Voice**: open `…\production\<group>\<episode>\scene_NN_….txt` in Notepad, **Ctrl+A**,
@@ -107,17 +112,27 @@ right end of the timeline adds a scene. The column of icons on the far right has
     5. Click the **blue +** to add the next scene.
 16. The last scene is the end card:
     `…\production\<group>\<episode>\scene_NN_end_card.png`, no voice, 5 seconds.
+17. **Smooth the scene changes.**
+    1. **Shorten each scene to its voice:** in the timeline, drag the right edge of each scene's
+       box to the left until it lines up with the end of its blue voice bar (leave about half a
+       second; a short pause between steps helps farmers follow).
+    2. **Dissolve between scenes:** click the small round icon between two scenes in the
+       timeline. In the **Transition** panel choose **Dissolve** (not None). Do this at every
+       scene change, then close the panel with its **X**.
 
 ## E. Check, share and export
 
-17. Click **Play** (top right) and watch the whole video with the checklist open. Check:
+18. Click **Play** (top right, next to Share): the video plays full screen, as farmers see it
+    (press **Esc** to leave). Watch the whole video with the checklist open. Check:
     - the scenes are in the checklist's order, one picture or clip and one voice each;
+    - every Excel scene is your recording (sheet tabs and mouse visible), not a reference picture;
+    - no long silences or jumps between scenes;
     - the voice says the words correctly (listen for "E T O", "K C", "M A D", "CIMIS", "MAGSA");
     - what is on screen matches what the voice says, and the numbers match;
     - no clip ends before its voice (if one does, record that scene again, a little longer);
     - nothing private is visible.
-18. Click **Share** and share the vid with the project lead, who will comment on scenes by number.
-19. When it is approved: **File → Download → MP4**, save as
+19. Click **Share** and share the vid with the project lead, who will comment on scenes by number.
+20. When it is approved: **File → Download → MP4**, save as
     `<group>_<episode>_v1.mp4` (for example `veg_01_introduction_v1.mp4`), put it in the Drive
     folder `Checkbook videos / 3 Final videos / <group> /`, and fill in `VIDEOS.md`.
 
@@ -127,7 +142,11 @@ right end of the timeline adds a scene. The column of icons on the far right has
   still missing: in Excel, **File → Options → Advanced → Display options for this workbook**,
   tick **Show sheet tabs**, **OK**. If only a few tabs show, drag the small handle (three dots)
   between the tabs and the scroll bar to the right.
-- **Text too small in the video.** Zoom Excel in (about 150%) and record again.
+- **Text too small or no sheet tabs in an Excel scene.** Check that the scene holds your
+  recording, not a picture from `reference_screens\` (click the scene: its yellow bar shows the
+  file name). Then zoom Excel in (about 150%), maximize it, and record again.
+- **A break or silence between scenes.** Shorten the scene to its voice and use a Dissolve
+  transition (step 17).
 - **A picture went into the wrong scene.** Select that scene, click the picture's yellow bar under
   the timeline, **Ctrl+X**; select the right scene, **Ctrl+V**.
 - **A scene has no voice, or the wrong one.** Select the scene and add the voice again (step 15.3);

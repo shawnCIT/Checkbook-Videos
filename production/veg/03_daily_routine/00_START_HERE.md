@@ -26,7 +26,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Summary tab, top of the sheet. Point at Latest weather date.
   - **End on:** Latest weather date pointed at
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_02_open_the_summary_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_02_open_the_summary_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_02_open_the_summary.txt`
 
   > Every morning, your checkbook needs about two minutes. Open the workbook, and go to the Summary tab. At the top, Latest weather date shows the last day you entered weather. Here it says June 10, so yesterday's weather is still missing. Until you enter it, the Status column still shows yesterday's advice.
@@ -39,7 +39,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** move the pointer down the Daily routine links on the right. Click line 1.
   - **End on:** Weather Log open after clicking line 1
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_03_the_daily_routine_links_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_03_the_daily_routine_links_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_03_the_daily_routine_links.txt`
 
   > On the right is the daily routine. Each line is a link. Line 1 takes you to the Weather Log. Line 2 is for irrigations. Line 3 is for planting and harvest dates. Line 4 reminds you to read the status. Let's start with line 1.
@@ -52,7 +52,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** Weather Log. Point at Filled in through, then at yesterday's empty row.
   - **End on:** Yesterday's empty row pointed at
   - **Tabs you will show:** Weather Log
-  - **Looks like:** `scene_04_weather_log_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_04_weather_log_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_weather_log.txt`
 
   > The Weather Log has one row for each day. Filled in through shows the last day with E T O. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was June 11. Get yesterday's E T O from your Seemiss station, or your own weather source.
@@ -65,7 +65,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** type 0.27 in the ETo cell and press Enter. Leave Rain blank.
   - **End on:** ETo typed in yesterday's row
   - **Tabs you will show:** Weather Log
-  - **Looks like:** `scene_05_enter_yesterdays_weather_SCREEN.png` (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
+  - **Looks like:** `reference_screens/scene_05_enter_yesterdays_weather_SCREEN.png` (reference only, not for the video) (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
 - **Voice:** `scene_05_enter_yesterdays_weather.txt`
 
   > Type yesterday's E T O in the E T O column: 0.27 inches. If it rained, type the rain in inches in the Rain column. If not, leave it blank. Source and notes is optional. If a cell turns red, the Check column tells you what to fix. Filled in through now shows June 11.
@@ -78,7 +78,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** click the Summary tab. Point at Latest weather date, then the Status column.
   - **End on:** Summary, the Status column pointed at
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_06_summary_todays_status_SCREEN.png` (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
+  - **Looks like:** `reference_screens/scene_06_summary_todays_status_SCREEN.png` (reference only, not for the video) (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
 - **Voice:** `scene_06_summary_todays_status.txt`
 
   > Back on the Summary, Latest weather date now shows June 11. Look at Today, what to do. Each field has one row and one status. Okay means the soil still holds enough water. Irrigate soon means the field will reach its irrigation point within the next few days. Irrigate now means it has reached it.
@@ -91,7 +91,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** move the pointer across the row of Processing tomato: Net, Gross, Acre-inches, Run time, Available water left.
   - **End on:** Pointer at the end of the field's row
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_07_summary_how_much_to_apply_SCREEN.png` (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
+  - **Looks like:** `reference_screens/scene_07_summary_how_much_to_apply_SCREEN.png` (reference only, not for the video) (drawn from `veg_2_weather_entered.xlsx`, the result of this step)
 - **Voice:** `scene_07_summary_how_much_to_apply.txt`
 
   > Processing tomato shows irrigate now. Net to apply is 1.73 inches. That is the water the root zone needs. Gross to apply is 1.92 inches. It adds your system's losses, so that is what you put on. Acre inches and run time use the acres and the flow rate from your Questions tab. Here, the run time is about 27 hours. Available water left shows how full the soil is: 66 percent.
@@ -104,7 +104,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** click line 2. In the Irrigation Log type 06/12/2021, pick Processing tomato, type 1.92, leave Unit blank. Point at Check = OK.
   - **End on:** The new line with Check = OK
   - **Tabs you will show:** Irrigation Log
-  - **Looks like:** `scene_08_log_the_irrigation_SCREEN.png` (drawn from `veg_3_irrigation_logged.xlsx`, the result of this step)
+  - **Looks like:** `reference_screens/scene_08_log_the_irrigation_SCREEN.png` (reference only, not for the video) (drawn from `veg_3_irrigation_logged.xlsx`, the result of this step)
 - **Voice:** `scene_08_log_the_irrigation.txt`
 
   > You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type today's date, June 12. Pick the field from the list. Type the amount: 1.92. Leave Unit blank for gross inches. Or pick another unit, such as hours run, gallons, or acre inches, and the log converts it for you. When the Check column says okay, the irrigation is recorded.
@@ -117,7 +117,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** click the Summary tab. Point at the Status, still IRRIGATE NOW.
   - **End on:** Summary, still IRRIGATE NOW
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_09_status_after_logging_SCREEN.png` (drawn from `veg_3_irrigation_logged.xlsx`, the result of this step)
+  - **Looks like:** `reference_screens/scene_09_status_after_logging_SCREEN.png` (reference only, not for the video) (drawn from `veg_3_irrigation_logged.xlsx`, the result of this step)
 - **Voice:** `scene_09_status_after_logging.txt`
 
   > Back on the Summary, the status still says irrigate now. That is normal. Today's advice is based on the soil this morning. Your irrigation counts when you enter today's weather, tomorrow morning.
@@ -130,7 +130,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** next morning (open `_4_next_morning`). Point at the Status and Available water left.
   - **End on:** Status and Available water left pointed at
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_10_the_next_morning_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_10_the_next_morning_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_10_the_next_morning.txt`
 
   > The next morning, enter the weather for June 12, just as before. Now Processing tomato shows okay, and Available water left is back up to 100 percent.
@@ -143,7 +143,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Do:** pointer back on the Daily routine links.
   - **End on:** Pointer on the Daily routine links
   - **Tabs you will show:** Summary
-  - **Looks like:** `scene_11_that_is_the_routine_SCREEN.png`
+  - **Looks like:** `reference_screens/scene_11_that_is_the_routine_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_11_that_is_the_routine.txt`
 
   > That is the whole routine. Enter the weather every morning. Add one log line after each irrigation. Then read the status. Planting and harvest dates go in line 3. We show that in another video.

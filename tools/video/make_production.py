@@ -5,7 +5,9 @@ Each folder holds everything for one video, in scene order:
   workbooks/                            only the workbooks this episode records from
   scene_NN_<title>.txt                  voice text to paste into Google Vids (pronunciation fixes applied)
   scene_NN_<title>.png                  picture to use in the video (title card, diagram, end card)
-  scene_NN_<title>_SCREEN.png           reference only: what the Excel screen should look like (not in the video)
+  reference_screens/scene_NN_<title>_SCREEN.png
+                                        reference only: what the Excel screen should look like (never in the video;
+                                        every .png in the main folder does go in the video)
 
 Built from masters/<episode>.md, .values.json and .screens.json (what to record in each Excel scene).
 The reference pictures are drawn by LibreOffice from the demo workbooks, so they look a little different
@@ -101,10 +103,12 @@ def main(args):
             p = 'alf' if group == 'alfalfa' else group
             series = v.get('series_title', group)
             out = ROOT / 'production' / group / m.stem
-            keep = {f.name: f.read_bytes() for f in out.glob('*_SCREEN.png')} if out.exists() and not do_screens else {}
+            keep = ({f.name: f.read_bytes() for f in list(out.glob('*_SCREEN.png')) + list(out.glob('reference_screens/*_SCREEN.png'))}
+                    if out.exists() and not do_screens else {})
             if out.exists(): shutil.rmtree(out)
             (out / 'workbooks').mkdir(parents=True)
-            for name, data in keep.items(): (out / name).write_bytes(data)
+            ref_dir = out / 'reference_screens'; ref_dir.mkdir()
+            for name, data in keep.items(): (ref_dir / name).write_bytes(data)
             files = {k: f.format(g=group, p=p, **{kk: vv for kk, vv in v.items() if isinstance(vv, str)})
                      for k, f in spec['files'].items()}
             files = {k: f for k, f in files.items() if (ROOT / f).exists()}
@@ -141,10 +145,10 @@ def main(args):
                         md += [f'  - **Open:** `{wbf}`', f'  - **Start on:** {sc["start"]}',
                                f'  - **Do:** {screen}', f'  - **End on:** {sc["end"]}',
                                f'  - **Tabs you will show:** ' + ', '.join(s['sheet'] for s in shots),
-                               f'  - **Looks like:** `{base}_SCREEN.png`' + (f' (drawn from `{ref.name}`, the result of this step)' if ref.name != wbf else '')]
+                               f'  - **Looks like:** `reference_screens/{base}_SCREEN.png` (reference only, not for the video)' + (f' (drawn from `{ref.name}`, the result of this step)' if ref.name != wbf else '')]
                         if do_screens:
                             reference(i, title, [(s.get('label', s['sheet']), render(ref, s['sheet'], *area(ref, s, v)))
-                                                 for s in shots], out / f'{base}_SCREEN.png')
+                                                 for s in shots], ref_dir / f'{base}_SCREEN.png')
                     else:
                         md += [f'  - **Do:** {screen}']
                 md += [f'- **Voice:** `{base}.txt`', '', '  > ' + for_voice(narr), '']

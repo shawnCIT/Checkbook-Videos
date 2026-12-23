@@ -28,7 +28,7 @@ Analysis copies get no videos.
    for one video in scene order – `00_START_HERE.md` (checklist with a recipe for each Excel
    scene), the workbooks, the voice text of each scene (`scene_NN_<title>.txt`, with
    `masters/pronunciation.json` applied), the title card, diagrams and end card, and a reference
-   screenshot (`_SCREEN.png`, drawn by LibreOffice) of each Excel scene. `--no-screens` rebuilds
+   screenshot of each Excel scene (`reference_screens/…_SCREEN.png`, drawn by LibreOffice; never in the video). `--no-screens` rebuilds
    only the text. `python3 tools/video/make_scripts.py` writes the readable scripts in `scripts/`.
    Edit the masters, never the generated files.
 4. `workbooks/<group>/<episode>/` holds the workbooks to record from. Episode 2: record from `_2_setup_start` (no answers, no weather); `_2_setup_done` is the finished result. For episode 3:
