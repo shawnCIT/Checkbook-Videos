@@ -18,8 +18,10 @@ PRON = json.loads((ROOT / 'masters' / 'pronunciation.json').read_text(encoding='
 SAY = sorted(PRON.get('say', {}).items(), key=lambda kv: -len(kv[0]))
 EPISODE = {'01_introduction': (1, 'Introduction'), '02_setup': (2, 'Setting up'),
            '03_daily_routine': (3, 'The daily routine'), '04_season': (4, 'During the season'),
-           '05_season_end': (5, 'End of season and results')}
+           '05_season_end': (5, 'End of season and results'),
+           'x1_one_inch': ('Extra', 'What does 1 inch of water mean?')}
 WORKBOOKS = {   # what the student opens for the Excel scenes ({p} = file prefix: alf for alfalfa)
+    'x1_one_inch': ['none: every scene is an animation, nothing to record in Excel'],
     '01_introduction': ['`workbooks/{g}/base/{g}_one_field_demo.xlsx`',
                         'for the Summary scene `workbooks/{g}/03_daily_routine/{p}_2_weather_entered.xlsx` (a morning in mid-season)'],
     '02_setup': ['`workbooks/{g}/02_setup/{p}_2_setup_start.xlsx` (record from this one)',
@@ -89,7 +91,7 @@ def main(args):
         series = v.get('series_title', v.get('title', group))
         prefix = 'alf' if group == 'alfalfa' else group
         # 1. readable script
-        lines = [f'# Episode {ep_no} – {ep_title} – {series}', '',
+        lines = [(f'# Episode {ep_no} – {ep_title} – {series}' if isinstance(ep_no, int) else f'# {ep_no} video – {ep_title} – {series}'), '',
                  f'Generated from masters/{m.name}. Edit the master or the values file, not this file.', '']
         for i, (pt, title, screen, narr) in enumerate(scenes, 1):
             if pt: lines += [f'## {pt}', '']

@@ -114,15 +114,16 @@ def main(args):
             files = {k: f for k, f in files.items() if (ROOT / f).exists()}
             for f in set(files.values()): shutil.copy2(ROOT / f, out / 'workbooks')
             total = sum(seconds(s[3]) for s in scenes) + 5
-            md = [f'# {series} – Episode {ep_no}: {ep_title}', '',
+            md = [(f'# {series} – Episode {ep_no}: {ep_title}' if isinstance(ep_no, int) else f'# {series} – {ep_no} video: {ep_title}'), '',
                   f'Everything for this video is in this folder, in scene order. Generated from `masters/{m.name}`;',
                   'do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`',
                   'at the top of the repository.', '',
                   f'**Vid name:** `{group}_{m.stem}_v1` · **Voice:** Lomi · **Scenes:** {len(scenes) + 1} · **Length:** about {total // 60} min {total % 60:02d} s', '',
                   '**For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of',
                   'the scene\'s `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.', '',
-                  '**Workbooks** (in `workbooks/`): ' + ', '.join(f'`{pathlib.Path(f).name}`' for f in dict.fromkeys(files.values())) +
-                  '. Record from copies, so the originals stay clean.', '']
+                  ('**Workbooks** (in `workbooks/`): ' + ', '.join(f'`{pathlib.Path(f).name}`' for f in dict.fromkeys(files.values())) +
+                   '. Record from copies, so the originals stay clean.' if files else
+                   '**Workbooks:** none. Every scene is a picture or an animation; nothing to record in Excel.'), '']
             for i, (pt, title, screen, narr) in enumerate(scenes, 1):
                 base = f'scene_{i:02d}_{slug(title)}'
                 (out / f'{base}.txt').write_text(for_voice(narr) + '\n', encoding='utf8')

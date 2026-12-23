@@ -1,0 +1,1 @@
+The application rate is how fast your system puts the water on, in inches per hour. A handy rule: about four hundred fifty gallons per minute puts one inch per hour on one acre. For example, a pump giving eighteen hundred gallons per minute on forty acres puts on about one tenth of an inch per hour. So one inch takes about ten hours.

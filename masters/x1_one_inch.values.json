@@ -1,0 +1,18 @@
+{
+  "tree": {
+    "series_title": "Tree and vine crops",
+    "title": "Tree and vine crops"
+  },
+  "veg": {
+    "series_title": "Field and vegetable crops",
+    "title": "Field and vegetable crops"
+  },
+  "forage": {
+    "series_title": "Annual forage crops",
+    "title": "Annual forage crops"
+  },
+  "alfalfa": {
+    "series_title": "Alfalfa",
+    "title": "Alfalfa"
+  }
+}

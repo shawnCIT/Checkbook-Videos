@@ -13,6 +13,7 @@ GROUPS = {   # group: (name on the card, main color, darker color)
     'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
+EXTRAS = [('x1', 'What does 1 inch of water mean?')]   # extra videos: cards/<group>_x1_title.png
 EPISODES = ['Introduction', 'Setting up', 'The daily routine', 'During the season', 'End of season and results']
 FONT = "Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif"
 OUT = pathlib.Path(__file__).resolve().parents[2] / 'cards'
@@ -48,10 +49,18 @@ for g, (name, c1, c2) in GROUPS.items():
                  t(960, 620, f'Video {i} of 5', 52, opacity=0.85) +
                  t(960, 705, ep, 72, 'bold') + logo_band())
         save(f'{g}_{i:02d}_title', frame(c1, c2, inner))
+    for key, ep in EXTRAS:
+        inner = (t(960, 300, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+                 f'<line x1="760" y1="350" x2="1160" y2="350" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
+                 t(960, 490, name, 104, 'bold') +
+                 t(960, 620, 'Extra video', 52, opacity=0.85) +
+                 t(960, 705, ep, 72, 'bold') + logo_band())
+        save(f'{g}_{key}_title', frame(c1, c2, inner))
     items = ''.join(t(700, 540 + k * 74, f'{k + 1}.  {e}', 50, anchor='start') for k, e in enumerate(EPISODES))
     inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
              t(960, 330, name, 84, 'bold') +
              t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
-             t(960, 930, 'Narration: AI voice (Google)', 38, opacity=0.8))
+             ''.join(t(700, 540 + (len(EPISODES) + k) * 74 + 10, f'Extra:  {e}', 42, anchor='start', opacity=0.9) for k, (_, e) in enumerate(EXTRAS)) +
+             t(960, 1010, 'Narration: AI voice (Google)', 34, opacity=0.8))
     save(f'{g}_end', frame(c1, c2, inner))
 print('wrote', len(list(OUT.glob('*.png'))), 'cards in', OUT)
