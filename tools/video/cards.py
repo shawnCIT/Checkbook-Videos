@@ -13,8 +13,8 @@ GROUPS = {   # group: (name on the card, main color, darker color)
     'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
-EXTRAS = [('x1', 'What does 1 inch of water mean?')]   # companion videos built here: cards/<group>_x1_title.png
-COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency']   # listed on the end cards
+EXTRAS = [('x1', 'What does 1 inch of water mean?'), ('x3', 'Kc and crop water use')]   # companion videos built here: cards/<group>_x1_title.png
+COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency', 'Kc and crop water use']   # listed on the end cards
 EPISODES = ['Introduction', 'Setting up', 'The daily routine', 'During the season', 'End of season and results']
 FONT = "Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif"
 OUT = pathlib.Path(__file__).resolve().parents[2] / 'cards'
@@ -61,17 +61,17 @@ for g, (name, c1, c2) in GROUPS.items():
              t(960, 330, name, 84, 'bold') +
              t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
              t(960, 912, 'Other related videos:', 34, opacity=0.8) +
-             t(960, 962, '   ·   '.join(COMPANIONS), 38) +
-             t(960, 1036, 'Narration: AI voice (Google)', 30, opacity=0.7))
+             ''.join(t(960, 958 + 46 * k, '   ·   '.join(COMPANIONS[2 * k:2 * k + 2]), 36) for k in range((len(COMPANIONS) + 1) // 2)) +
+             t(960, 1060, 'Narration: AI voice (Google)', 26, opacity=0.7))
     save(f'{g}_end', frame(c1, c2, inner))
 # Shared cards for a related video made once for all four series (no series name): cards/shared_<key>_title.png, _end.png
 SHARED = ('#1f4e79', '#0f2c47')
-for key, ep in EXTRAS:
+for key, ep in EXTRAS[:1]:
     inner = (t(960, 330, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
              f'<line x1="760" y1="380" x2="1160" y2="380" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
              t(960, 540, ep, 92, 'bold') + logo_band())
     save(f'shared_{key}_title', frame(*SHARED, inner))
-    others = [c for c in COMPANIONS if c != ep]
+    others = ['Choosing your irrigation efficiency']   # as on the finished x1 video
     inner = (t(960, 300, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
              t(960, 420, 'Thank you for watching', 84, 'bold') +
              t(960, 560, 'Other related video:' if len(others) == 1 else 'Other related videos:', 40, opacity=0.8) +

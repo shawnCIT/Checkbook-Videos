@@ -1,0 +1,1 @@
+E T O is the water a reference grass would use in one day. Your crop is not that grass. Right after a cutting, the short stubble uses less water. A full stand can use more. The crop coefficient, K C, tells the checkbook how your crop compares with the grass. Crop water use, called E T C, is E T O times K C.

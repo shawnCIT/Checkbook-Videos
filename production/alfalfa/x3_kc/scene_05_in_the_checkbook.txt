@@ -1,0 +1,1 @@
+The checkbook does this for you. The Crops tab has the typical K C values and stage dates for alfalfa. Check them with your farm advisor. During the season, record each real cut date on the Cuttings tab, and the K C curve follows your cuttings. Then, every day, the checkbook multiplies E T O by K C to find how much water your crop used.

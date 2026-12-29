@@ -1,0 +1,42 @@
+{
+  "veg": {
+    "series_title": "Field and vegetable crops",
+    "title": "Field and vegetable crops",
+    "g": "veg",
+    "crop_plural": "processing tomatoes",
+    "young_text": "Young plants with little leaf cover use less water. A full canopy can use more.",
+    "curve_text": "For processing tomatoes, Kc starts at 0.6 at planting in early April. It rises as the plants cover the ground, and reaches 1.1 at full cover in early June. It stays there until mid July, and then falls to 0.85 by harvest in mid August.",
+    "two_days_text": "Here are two days of the season. On April 15, ETo was 0.21 inch, and Kc was 0.6. The young tomatoes used about 0.13 inch. On July 1, ETo was 0.30 inch, and Kc was 1.1. The tomatoes used about 0.33 inch, more than twice as much. Over a whole week, that is about 0.9 inch in April, and about 2.2 inches in July.",
+    "record_text": "During the season, record the real dates of the crop stages on the Observations tab, and the Kc curve moves to match your field."
+  },
+  "tree": {
+    "series_title": "Tree and vine crops",
+    "title": "Tree and vine crops",
+    "g": "tree",
+    "crop_plural": "almonds",
+    "young_text": "In spring, before the canopy fills, the trees use less water. A full summer canopy can use more.",
+    "curve_text": "For almonds, Kc starts at 0.4 at leafout in early March. It rises as the canopy fills, and reaches 1.1 by early June. It stays there until mid August, and then falls to 0.45 by leaf drop at the end of November.",
+    "two_days_text": "Here are two days of the season. On April 15, ETo was 0.21 inch, and Kc was 0.74. The trees used about 0.16 inch. On July 15, ETo was 0.30 inch, and Kc was 1.1. The trees used about 0.33 inch, about twice as much. Over a whole week, that is about 1.1 inches in April, and about 2.1 inches in July.",
+    "record_text": "During the season, record the real dates of the crop stages on the Observations tab, and the Kc curve moves to match your block."
+  },
+  "forage": {
+    "series_title": "Annual forage crops",
+    "title": "Annual forage crops",
+    "g": "forage",
+    "crop_plural": "corn silage",
+    "young_text": "Young plants with little leaf cover use less water. A full canopy can use more.",
+    "curve_text": "For spring planted corn silage, Kc starts very low, at 0.16, after planting in early April, because the soil is mostly bare. It climbs fast in late May and June, reaches 1.18 at full cover in mid June, stays there through July, and is about 1.0 at harvest in late August.",
+    "two_days_text": "Here are two days of the season. On April 20, ETo was 0.23 inch, but Kc was only 0.16, because the soil was mostly bare. The young corn used only about 0.04 inch. On July 15, ETo was 0.30 inch, and Kc was 1.18. The corn used about 0.35 inch, almost ten times as much. Over a whole week, that is about a quarter of an inch in April, and about 2.3 inches in July.",
+    "record_text": "During the season, record the real dates of the crop stages on the Observations tab, and the Kc curve moves to match your field."
+  },
+  "alfalfa": {
+    "series_title": "Alfalfa",
+    "title": "Alfalfa",
+    "g": "alfalfa",
+    "crop_plural": "alfalfa",
+    "young_text": "Right after a cutting, the short stubble uses less water. A full stand can use more.",
+    "curve_text": "For established alfalfa, Kc follows the cuttings. It reaches 1.2 at full cover in early March. Right after each cutting, Kc drops to 0.5, because most of the leaves are gone. As the crop grows back, Kc climbs again, and reaches 1.2 about two weeks later. It stays there until the next cutting.",
+    "two_days_text": "Here are two summer days with the same weather: ETo was 0.30 inch on both. On July 8, the day after a cutting, Kc was 0.5, and the alfalfa used about 0.15 inch. On July 21, at full cover, Kc was 1.2, and it used about 0.36 inch, more than twice as much. Over a whole week, that is about 1.5 inches after a cutting, and about 2.4 inches at full cover.",
+    "record_text": "During the season, record each real cut date on the Cuttings tab, and the Kc curve follows your cuttings."
+  }
+}

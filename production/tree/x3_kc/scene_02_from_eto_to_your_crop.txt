@@ -1,0 +1,1 @@
+E T O is the water a reference grass would use in one day. Your crop is not that grass. In spring, before the canopy fills, the trees use less water. A full summer canopy can use more. The crop coefficient, K C, tells the checkbook how your crop compares with the grass. Crop water use, called E T C, is E T O times K C.

@@ -92,7 +92,7 @@ def reference(num, title, shots, dest):
 def main(args):
     do_screens = '--no-screens' not in args
     groups = [args[args.index('--group') + 1]] if '--group' in args else None
-    eps = [a for a in args if re.fullmatch(r'\d\d_\w+', a)]
+    eps = [a for a in args if re.fullmatch(r'(\d\d|x\d)_\w+', a)]
     for m in sorted((ROOT / 'masters').glob('*.md')):
         if not m.with_suffix('.values.json').exists() or (eps and m.stem not in eps): continue
         sf = m.with_suffix('.screens.json')

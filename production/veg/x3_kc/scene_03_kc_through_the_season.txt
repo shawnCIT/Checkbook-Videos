@@ -1,0 +1,1 @@
+For processing tomatoes, K C starts at 0.6 at planting in early April. It rises as the plants cover the ground, and reaches 1.1 at full cover in early June. It stays there until mid July, and then falls to 0.85 by harvest in mid August.
