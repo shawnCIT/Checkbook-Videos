@@ -17,7 +17,7 @@ Every morning, your checkbook needs about two minutes. Open the workbook, and go
 On the right is the daily routine. Each line is a link. Line 1 takes you to the Weather Log. Line 2 is for irrigations. {line3}. Line 4 reminds you to read the status. Let's start with line 1.
 
 ## Cue 4 – [Weather Log] Weather Log. Point at Filled in through, then at yesterday's empty row.
-The Weather Log has one row for each day. Filled in through shows the last day with ETo. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was {date03_say}. Get yesterday's ETo from your CIMIS station, or your own weather source.
+The Weather Log has one row for each day. Filled in through shows the last day with ETo. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was {date03_say}. Get yesterday's ETo and rain from the MAGSA weather website: on the Daily Summary page, pick the zone closest to your farm, from Zone 1 to Zone 5.
 
 ## Cue 5 – [Enter yesterday's weather] type {eto} in the ETo cell and press Enter. Leave Rain blank.
 Type yesterday's ETo in the ETo column: {eto} inches. If it rained, type the rain in inches in the Rain column. If not, leave it blank. Source and notes is optional. If a cell turns red, the Check column tells you what to fix. Filled in through now shows {date03_say}.

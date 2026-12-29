@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `forage_01_introduction_v1` · **Voice:** Lomi · **Scenes:** 22 · **Length:** about 7 min 45 s
+**Vid name:** `forage_01_introduction_v1` · **Voice:** Lomi · **Scenes:** 22 · **Length:** about 7 min 50 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -53,7 +53,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
 ## Part 2 – What you need
 
-### [ ] Scene 05 – What you need  (about 25 s)
+### [ ] Scene 05 – What you need  (about 30 s)
 
 - **Record in Excel** (one clip, name it `forage_01_scene_05.mp4`)
   - **Open:** `forage_one_field_demo.xlsx`
@@ -64,7 +64,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_05_what_you_need_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_05_what_you_need.txt`
 
-  > To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily E T O, and the rain, if there was any. You get them from your Seemiss station or your own weather source. That takes about two minutes each morning.
+  > To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily E T O, and the rain, if there was any. You get them from the Magsa weather stations, for the zone closest to your farm. That takes about two minutes each morning.
 
 
 ## Part 3 – The tabs you work with

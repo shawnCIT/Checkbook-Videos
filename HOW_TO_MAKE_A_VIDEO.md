@@ -127,7 +127,7 @@ right end of the timeline adds a scene. The column of icons on the far right has
     - the scenes are in the checklist's order, one picture or clip and one voice each;
     - every Excel scene is your recording (sheet tabs and mouse visible), not a reference picture;
     - no long silences or jumps between scenes;
-    - the voice says the words correctly (listen for "E T O", "K C", "M A D", "CIMIS", "MAGSA");
+    - the voice says the words correctly (listen for "E T O", "K C", "M A D", "MAGSA");
     - what is on screen matches what the voice says, and the numbers match;
     - no clip ends before its voice (if one does, record that scene again, a little longer);
     - nothing private is visible.

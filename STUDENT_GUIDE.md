@@ -164,7 +164,7 @@ for every scene, so all 20 videos sound like one series. Use the normal pace: do
 `masters/pronunciation.json` (written form → how to say it), run
 `python3 tools/video/make_production.py --no-screens`, paste the new text, and generate that scene again. Tell
 the project lead, so the fix is committed and every video gets it. The first words to listen
-for: CIMIS, MAGSA, ETo, Kc, MAD, F01.
+for: MAGSA, ETo, Kc, MAD, F01.
 
 **Changing words.** If the narration changes (in the masters), the production folders are
 rebuilt; paste the new text of the scene file into the matching scene and generate its

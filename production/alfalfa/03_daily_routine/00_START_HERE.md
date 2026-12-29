@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `alfalfa_03_daily_routine_v1` · **Voice:** Lomi · **Scenes:** 12 · **Length:** about 4 min 15 s
+**Vid name:** `alfalfa_03_daily_routine_v1` · **Voice:** Lomi · **Scenes:** 12 · **Length:** about 4 min 20 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -44,7 +44,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > On the right is the daily routine. Each line is a link. Line 1 takes you to the Weather Log. Line 2 is for irrigations. Line 3 is for cutting dates. Line 4 reminds you to read the status. Let's start with line 1.
 
-### [ ] Scene 04 – Weather Log  (about 20 s)
+### [ ] Scene 04 – Weather Log  (about 25 s)
 
 - **Record in Excel** (one clip, name it `alfalfa_03_scene_04.mp4`)
   - **Open:** `alf_1_before.xlsx`
@@ -55,7 +55,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_04_weather_log_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_weather_log.txt`
 
-  > The Weather Log has one row for each day. Filled in through shows the last day with E T O. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was June 13. Get yesterday's E T O from your Seemiss station, or your own weather source.
+  > The Weather Log has one row for each day. Filled in through shows the last day with E T O. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was June 13. Get yesterday's E T O and rain from the Magsa weather website: on the Daily Summary page, pick the zone closest to your farm, from Zone 1 to Zone 5.
 
 ### [ ] Scene 05 – Enter yesterday's weather  (about 20 s)
 

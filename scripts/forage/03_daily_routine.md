@@ -20,7 +20,7 @@ On the right is the daily routine. Each line is a link. Line 1 takes you to the 
 ### Scene 04 – Weather Log
 *On screen:* Weather Log. Point at Filled in through, then at yesterday's empty row.
 
-The Weather Log has one row for each day. Filled in through shows the last day with ETo. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was June 26. Get yesterday's ETo from your CIMIS station, or your own weather source.
+The Weather Log has one row for each day. Filled in through shows the last day with ETo. When you use your own checkbook during the season, today's row is highlighted in blue. Yesterday was June 26. Get yesterday's ETo and rain from the MAGSA weather website: on the Daily Summary page, pick the zone closest to your farm, from Zone 1 to Zone 5.
 
 ### Scene 05 – Enter yesterday's weather
 *On screen:* type 0.29 in the ETo cell and press Enter. Leave Rain blank.

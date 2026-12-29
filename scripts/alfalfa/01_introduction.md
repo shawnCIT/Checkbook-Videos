@@ -29,7 +29,7 @@ The checkbook is a plain Excel file. It has no macros and no add-ins, and it nee
 ### Scene 05 – What you need
 *On screen:* Questions tab, scrolling slowly from section 1 to section 3.
 
-To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily ETo, and the rain, if there was any. You get them from your CIMIS station or your own weather source. That takes about two minutes each morning.
+To set up the checkbook, you need a few facts about each field: the crop, the soil, the irrigation system, and the acres. For run times, you also need the flow rate. During the season, you need the daily ETo, and the rain, if there was any. You get them from the MAGSA weather stations, for the zone closest to your farm. That takes about two minutes each morning.
 
 ## Part 3 – The tabs you work with
 
