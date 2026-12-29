@@ -26,5 +26,5 @@ extra videos anywhere farmers see them; the end cards list them as "Other relate
 
 | Video | Made how | Final video (Drive) | Captions | Published link | Date |
 |---|---|---|---|---|---|
-| What does 1 inch of water mean? (`x1_one_inch`) | built in Vids from `production/<group>/x1_one_inch/` (one per series) | `3 Final videos/<group>/<group>_x1_one_inch_v1.mp4` | | | |
+| What does 1 inch of water mean? (`x1_one_inch`) | **made by the project lead** in Vids (Lomi voice), one video for all series: animations and voice texts from `production/veg/x1_one_inch/`, shared cards `cards/shared_x1_title.png` and `cards/shared_x1_end.png`. The student skips it | `3 Final videos/x1_one_inch_v1.mp4` | | | |
 | Choosing your irrigation efficiency (`x2_efficiency`) | finished video (9:50, with narration), one for all series | `3 Final videos/` (not in GitHub: 78 MB with sound) | `captions/x2_efficiency_choosing_your_irrigation_efficiency.srt` | | |
