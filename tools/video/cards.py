@@ -64,4 +64,20 @@ for g, (name, c1, c2) in GROUPS.items():
              t(960, 962, '   ·   '.join(COMPANIONS), 38) +
              t(960, 1036, 'Narration: AI voice (Google)', 30, opacity=0.7))
     save(f'{g}_end', frame(c1, c2, inner))
+# Shared cards for a related video made once for all four series (no series name): cards/shared_<key>_title.png, _end.png
+SHARED = ('#1f4e79', '#0f2c47')
+for key, ep in EXTRAS:
+    inner = (t(960, 330, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+             f'<line x1="760" y1="380" x2="1160" y2="380" stroke="#ffffff" stroke-width="4" opacity="0.6"/>' +
+             t(960, 540, ep, 92, 'bold') + logo_band())
+    save(f'shared_{key}_title', frame(*SHARED, inner))
+    others = [c for c in COMPANIONS if c != ep]
+    inner = (t(960, 300, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+             t(960, 420, 'Thank you for watching', 84, 'bold') +
+             t(960, 560, 'Other related video:' if len(others) == 1 else 'Other related videos:', 40, opacity=0.8) +
+             ''.join(t(960, 630 + k * 66, c, 52) for k, c in enumerate(others)) +
+             t(960, 760 + 66 * max(0, len(others) - 1), 'The Irrigation Checkbook video series: Tree and vine crops · Field and vegetable crops ·', 34, opacity=0.8) +
+             t(960, 810 + 66 * max(0, len(others) - 1), 'Annual forage crops · Alfalfa', 34, opacity=0.8) +
+             t(960, 1000, 'Narration: AI voice (Google)', 30, opacity=0.7) + logo_band())
+    save(f'shared_{key}_end', frame(*SHARED, inner))
 print('wrote', len(list(OUT.glob('*.png'))), 'cards in', OUT)
