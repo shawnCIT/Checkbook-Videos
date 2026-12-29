@@ -57,9 +57,8 @@ so the series look and sound like one family.
 edits and the tools turn into the production folders.
 
 - `production/<group>/<episode>/` – **one folder per video, with everything for it in scene
-  order**. `x1_one_inch` is a related video ("What does 1 inch of water mean?") that the project lead
-  makes once for all series: **skip it**. Farmers are pointed to it in episode 2. Never call it an
-  extra video on screen (section 5): `00_START_HERE.md` (the checklist), the workbooks to record from, and for
+  order**. folders whose name starts with `x` (`x1_one_inch`, `x3_kc`, …) are **related videos, which the
+  project lead builds: skip them**. Never call them extra videos on screen (section 5): `00_START_HERE.md` (the checklist), the workbooks to record from, and for
   each scene its voice text and its picture or reference screenshot. Generated – do not edit.
 - `masters/` – the source: `<episode>.md` (one script for all four groups; `{slots}` filled from
   `<episode>.values.json`), `<episode>.screens.json` (what to record in each Excel scene),

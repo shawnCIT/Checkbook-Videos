@@ -21,10 +21,12 @@ Do not keep the GitHub folder inside a Drive-synced folder.
 
 ## Other related videos (the same for all four series)
 
-Farmers are told about these in episode 2, scene 12 ("watch them any time"). They are not called
+All related videos are built by the project lead in Vids (Lomi voice) from `production/<group>/x…/`;
+the student skips them. Farmers are told about the first two in episode 2, scene 12 ("watch them any time"). They are not called
 extra videos anywhere farmers see them; the end cards list them as "Other related videos".
 
 | Video | Made how | Final video (Drive) | Captions | Published link | Date |
 |---|---|---|---|---|---|
 | What does 1 inch of water mean? (`x1_one_inch`) | **made by the project lead** in Vids (Lomi voice), one video for all series: animations and voice texts from `production/veg/x1_one_inch/`, shared cards `cards/shared_x1_title.png` and `cards/shared_x1_end.png`. The student skips it | [x1_one_inch.mp4](https://drive.google.com/file/d/1zW2FfMd8HHYfNvNdX0mNELA-CVe-JQkk/view) in `3 Final videos/` [related](https://drive.google.com/drive/folders/1745oRBkdX8lTDPhyaLtbpYgo-B5qc6Ui) | | | 2026-12-29 |
 | Choosing your irrigation efficiency (`x2_efficiency`) | finished video (9:50, with narration), one for all series | [x2_efficiency_v1.mp4](https://drive.google.com/file/d/1xX5TetJAT4IU5SpQMKzyaoiET7dlF-JL/view) in `3 Final videos/` [related](https://drive.google.com/drive/folders/1745oRBkdX8lTDPhyaLtbpYgo-B5qc6Ui) | `captions/x2_efficiency_choosing_your_irrigation_efficiency.srt` | | 2026-12-29 |
+| Kc and crop water use (`x3_kc`), one per series: almond, processing tomato, corn silage, alfalfa | built by the project lead from `production/<group>/x3_kc/` | `3 Final videos/related/x3_kc_<group>_v1.mp4` | | | |
