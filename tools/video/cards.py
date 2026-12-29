@@ -14,7 +14,9 @@ GROUPS = {   # group: (name on the card, main color, darker color)
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
 EXTRAS = [('x1', 'What does 1 inch of water mean?'), ('x3', 'Kc and crop water use')]   # companion videos built here: cards/<group>_x1_title.png
-COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency', 'Kc and crop water use']   # listed on the end cards
+COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency', 'What ETo is, and where to get it',
+              'Kc and crop water use', 'How much water your soil holds', 'MAD and crop stress', 'Effective rain',
+              'Checking the checkbook with soil moisture sensors']   # listed on the end cards, made or planned
 EPISODES = ['Introduction', 'Setting up', 'The daily routine', 'During the season', 'End of season and results']
 FONT = "Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif"
 OUT = pathlib.Path(__file__).resolve().parents[2] / 'cards'
@@ -56,13 +58,14 @@ for g, (name, c1, c2) in GROUPS.items():
                  t(960, 490, name, 104, 'bold') +
                  t(960, 650, ep, 72, 'bold') + logo_band())
         save(f'{g}_{key}_title', frame(c1, c2, inner))
-    items = ''.join(t(700, 540 + k * 74, f'{k + 1}.  {e}', 50, anchor='start') for k, e in enumerate(EPISODES))
-    inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
-             t(960, 330, name, 84, 'bold') +
-             t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
-             t(960, 912, 'Other related videos:', 34, opacity=0.8) +
-             ''.join(t(960, 958 + 46 * k, '   ·   '.join(COMPANIONS[2 * k:2 * k + 2]), 36) for k in range((len(COMPANIONS) + 1) // 2)) +
-             t(960, 1060, 'Narration: AI voice (Google)', 26, opacity=0.7))
+    items = ''.join(t(170, 470 + k * 70, f'{k + 1}.  {e}', 46, anchor='start') for k, e in enumerate(EPISODES))
+    others = ''.join(t(1000, 462 + k * 56, f'•  {e}', 32, anchor='start') for k, e in enumerate(COMPANIONS))
+    inner = (t(960, 170, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
+             t(960, 275, name, 84, 'bold') +
+             t(170, 395, 'The videos in this series:', 38, anchor='start', opacity=0.8) + items +
+             t(1000, 395, 'Other related videos:', 38, anchor='start', opacity=0.8) + others +
+             f'<line x1="940" y1="370" x2="940" y2="900" stroke="#ffffff" stroke-width="2" opacity="0.35"/>' +
+             t(960, 1030, 'Narration: AI voice (Google)', 28, opacity=0.7))
     save(f'{g}_end', frame(c1, c2, inner))
 # Shared cards for a related video made once for all four series (no series name): cards/shared_<key>_title.png, _end.png
 SHARED = ('#1f4e79', '#0f2c47')
