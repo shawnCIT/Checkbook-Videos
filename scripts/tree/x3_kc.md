@@ -15,7 +15,7 @@ ETo is the water a reference grass would use in one day. Your crop is not that g
 ### Scene 03 – Kc through the season
 *On screen:* Animation `animations/x3_kc_tree_03_kc_curve.mp4`: the season's Kc curve drawn day by day, the crop growing with it.
 
-For almonds, Kc starts at 0.4 at leafout in early March. It rises as the canopy fills, and reaches 1.1 by early June. It stays there until mid August, and then falls to 0.45 by leaf drop at the end of November.
+For almonds, Kc starts at 0.4 at leafout in early March. It rises as the canopy fills, and reaches 1.1 by early June. It stays there until mid August, and then falls to 0.45 by leaf drop at the end of November. These are typical Kc values and dates. Your orchard's Kc may be different, so ask your farm advisor for the right Kc values for your orchard. The weather in each season can also make the growth stages come earlier or later.
 
 ### Scene 04 – Two days, two Kc values
 *On screen:* Animation `animations/x3_kc_tree_04_two_days.mp4`: two days of the season, ETo × Kc, the water used that day, and over a week.

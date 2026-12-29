@@ -8,7 +8,10 @@ and its own Kc curve, taken day by day from the group's demo workbook (Daily Cal
 
 Scenes (one silent MP4 each, ending on a still hold so a scene can be trimmed to its voice):
   02 eto_to_etc        reference grass (ETo) vs. a young and a full crop; ETc = ETo x Kc
-  03 kc_curve          the season's Kc curve drawn day by day, the crop growing with it, stage dates marked
+  03 kc_curve          the season's Kc curve drawn day by day, the crop growing with it, stage dates marked;
+                       veg: then UC Kc curves for four planting dates (Hanson and May 2006, fig. 5);
+                       tree: a note to check the Kc with the farm advisor;
+                       alfalfa: Kc after a cut, at the peak and before the next cut, and the UC constant Kc (0.95)
   04 two_days          two days of the demo season: ETo x Kc, the day's water use, and the week around it
   05 in_the_checkbook  the Crops tab row (Kc values, stage dates), where real dates are recorded, ETo x Kc daily
 
@@ -31,7 +34,7 @@ CROPS = {
                 stages=[('2021-04-01', 'Planting'), ('2021-04-29', 'End of initial stage'), ('2021-06-06', 'Full cover'),
                         ('2021-07-18', 'Late season'), ('2021-08-15', 'Harvest')],
                 days=[('2021-04-15', 'April 15'), ('2021-07-01', 'July 1')],
-                row=['Processing tomato', '0.60', '1.10', '0.85', 'Apr 1 · Apr 29 · Jun 6 · Jul 18 · Aug 15'],
+                row=['Processing tomato', '0.15', '1.10', '0.85', 'Apr 1 · Apr 29 · Jun 6 · Jul 18 · Aug 15'],
                 record='Observations tab: record the real stage dates'),
     'tree': dict(name='Almond', icon='almond', start='2021-02-15', end='2021-12-10',
                  stages=[('2021-03-01', 'Leafout'), ('2021-06-01', 'Mid-season'), ('2021-08-15', 'Late season'),
@@ -200,6 +203,76 @@ def scene03(g, t):
     cr.set_source_rgba(*rgb(INK)); rrect(cr, 60, 150, 300, 70, 12); cr.fill()
     text(cr, 210, 198, r[0].strftime('%b %d'), 38, '#ffffff', True, 'middle')
     text(cr, 210, 262, f'Kc {r[2]:.2f}' if r[2] > 0 else 'no crop', 40, GREEN, True, 'middle')
+    if g == 'tree':
+        boxed(cr, 390, 150, 1080, 110, 'Typical values. Ask your farm advisor for your orchard\'s Kc.', 34, INK, '#fff3c4', alpha_in(t, 18.0))
+        text(cr, 920, 300, 'The weather can move the stages earlier or later.', 32, GREY, False, 'middle', alpha_in(t, 26.0))
+    if g == 'alfalfa':
+        alf_cycle(cr, t, pts, cuts, xd, yk, X0, X1, pts[n - 1][0])
+    if g == 'veg' and t >= PHASE2:
+        s = veg_planting(t)
+    return s
+
+# ------------------------------------------------------------------ alfalfa: one cutting cycle and the UC constant Kc
+def alf_cycle(cr, t, pts, cuts, xd, yk, X0, X1, xnow):
+    c = min(cuts, key=lambda p: abs((p[2][0] - D('2021-07-08')).days))          # the cut nearest early July
+    i = [k for k, p in enumerate(pts) if p[2][0] == c[2][0]][0]
+    nxt = [p for p in cuts if p[2][0] > c[2][0]][0]; j = [k for k, p in enumerate(pts) if p[2][0] == nxt[2][0]][0]
+    seg = pts[i:j]; hi = max(p[2][2] for p in seg); flat = [p for p in seg if p[2][2] >= hi - 1e-6]
+    top = flat[len(flat) // 2]; before = pts[j - 1]
+    for (x, y, r), lab, t0, dx, dy, anc in ((c, 'right after cut', 13.0, 0, 70, 'middle'), (top, 'peak', 17.0, -24, -36, 'end'),
+                                            (before, 'just before cut', 20.0, 22, -44, 'start')):
+        if x > xnow: continue                      # wait until the curve has been drawn that far
+        a = alpha_in(t, t0)
+        cr.set_source_rgba(*rgb(ORANGE, a)); cr.arc(x, y, 12, 0, 2 * math.pi); cr.fill()
+        text(cr, x + dx, y + dy, f'{r[2]:.2f} {lab}', 28, ORANGE, True, anc, a)
+    a = alpha_in(t, 28.0); y = yk(0.95)
+    cr.set_source_rgba(*rgb(BLUE, a)); cr.set_line_width(5); cr.set_dash([18, 10]); cr.move_to(X0, y); cr.line_to(X1, y); cr.stroke(); cr.set_dash([])
+    boxed(cr, 420, 150, 1080, 100, 'UC constant Kc: about 0.95 for the whole season', 40, '#ffffff', BLUE, a)
+
+# ------------------------------------------------------------------ processing tomato: the planting date moves the curve
+PHASE2 = 26.0
+UC_CURVES = [   # planting date, (day of year: start, middle of the rise, end), steepness – read from Hanson and May (2006), fig. 5
+    ('March 1', 70, 127, 200, 9.0, '#d9534f'), ('April 2', 100, 146, 228, 7.0, '#26a269'),
+    ('May 1', 125, 168, 250, 6.5, '#1f77d0'), ('May 25', 145, 184, 275, 6.0, '#f0a500')]
+def uc_kc(d, mid, k): return 0.13 + 0.96 / (1 + math.exp(-(d - mid) / k))
+
+def veg_planting(t):
+    s, cr = canvas(); title(cr, 'Kc depends on the planting date')
+    tt = t - PHASE2
+    X0, X1, Y0, Y1 = 220, 1700, 950, 470
+    d0, d1 = 32, 305                      # Feb 1 .. Nov 1 (day of year)
+    xd = lambda d: X0 + (X1 - X0) * (d - d0) / (d1 - d0)
+    yk = lambda k: Y0 - (Y0 - Y1) * k / 1.3
+    cr.set_source_rgba(*rgb(INK)); cr.set_line_width(3)
+    cr.move_to(X0, Y1 - 20); cr.line_to(X0, Y0); cr.line_to(X1, Y0); cr.stroke()
+    for k in (0.5, 1.0):
+        cr.set_source_rgba(*rgb(GREY, 0.4)); cr.set_line_width(1.5); cr.set_dash([6, 8]); cr.move_to(X0, yk(k)); cr.line_to(X1, yk(k)); cr.stroke(); cr.set_dash([])
+        text(cr, X0 - 16, yk(k) + 12, f'{k:.1f}', 32, GREY, False, 'end')
+    text(cr, X0 - 16, Y0 + 12, '0', 32, GREY, False, 'end'); text(cr, X0 - 40, Y1 + 10, 'Kc', 38, INK, True, 'end')
+    for m in range(2, 11):
+        d = dt.date(2021, m, 1).timetuple().tm_yday
+        text(cr, xd(d), Y0 + 42, dt.date(2021, m, 1).strftime('%b'), 30, GREY, False, 'middle')
+    # planting and harvest windows
+    a = alpha_in(tt, 0.3)
+    for (da, db, lab, col, y) in ((25, 155, 'Planting: late January to early June', LEAF, 170),
+                                  (175, 290, 'Harvest: late June into October', '#e53935', 250)):
+        cr.set_source_rgba(*rgb(col, 0.25 * a)); rrect(cr, max(X0, xd(da)), y, xd(db) - max(X0, xd(da)), 60, 14); cr.fill()
+        text(cr, (max(X0, xd(da)) + xd(db)) / 2, y + 42, lab, 32, INK, True, 'middle', a)
+    # the four curves, one after another
+    for n, (lab, ds, mid, de, k, col) in enumerate(UC_CURVES):
+        f = ramp(tt, 3.0 + 3.2 * n, 5.8 + 3.2 * n)
+        if f <= 0: continue
+        dend = ds + (de - ds) * f
+        cr.set_source_rgba(*rgb(col)); cr.set_line_width(6); cr.set_line_join(cairo.LINE_JOIN_ROUND)
+        d = ds; cr.move_to(xd(d), yk(uc_kc(d, mid, k)))
+        while d < dend: d = min(dend, d + 1); cr.line_to(xd(d), yk(uc_kc(d, mid, k)))
+        cr.stroke()
+        a = alpha_in(tt, 3.0 + 3.2 * n)
+        cr.set_source_rgba(*rgb(col, a)); cr.arc(xd(ds), yk(uc_kc(ds, mid, k)), 10, 0, 2 * math.pi); cr.fill()
+        lx, ly = 1260, 730 + 52 * n
+        cr.set_source_rgba(*rgb(col, a)); cr.rectangle(lx, ly - 22, 46, 10); cr.fill()
+        text(cr, lx + 62, ly - 8, f'Planted {lab}', 32, INK, True, 'start', a)
+    text(cr, X1, 1045, 'Kc curves after Hanson and May (2006), UC Davis, California Agriculture 60(2), fig. 5', 24, GREY, False, 'end', alpha_in(tt, 3.0))
     return s
 
 # ------------------------------------------------------------------ scene 04: two days
@@ -253,8 +326,10 @@ def scene05(g, t):
 SCENES = {'02': ('eto_to_etc', scene02, 30.0), '03': ('kc_curve', scene03, 30.0),
           '04': ('two_days', scene04, 38.0), '05': ('in_the_checkbook', scene05, 34.0)}
 
+LENGTH = {('veg', '03'): 52.0, ('tree', '03'): 40.0, ('alfalfa', '03'): 50.0}   # scene 3 holds longer for the extra text
+
 def render(g, key):
-    name, fn, length = SCENES[key]
+    name, fn, length = SCENES[key]; length = LENGTH.get((g, key), length)
     out = OUT / f'x3_kc_{g}_{key}_{name}.mp4'; tmp = out.with_name(out.stem + '.part.mp4'); OUT.mkdir(exist_ok=True)
     n = int(round(length * FPS))
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}',

@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `alfalfa_x3_kc_v1` · **Voice:** Lomi · **Scenes:** 6 · **Length:** about 1 min 55 s
+**Vid name:** `alfalfa_x3_kc_v1` · **Voice:** Lomi · **Scenes:** 6 · **Length:** about 2 min 25 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -26,13 +26,13 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > E T O is the water a reference grass would use in one day. Your crop is not that grass. Right after a cutting, the short stubble uses less water. A full stand can use more. The crop coefficient, K C, tells the checkbook how your crop compares with the grass. Crop water use, called E T C, is E T O times K C.
 
-### [ ] Scene 03 – Kc through the season  (about 20 s)
+### [ ] Scene 03 – Kc through the season  (about 50 s)
 
 - **Show:** the animation (video, no sound) `scene_03_kc_through_the_season.mp4`
 - **On screen:** Animation `animations/x3_kc_alfalfa_03_kc_curve.mp4`: the season's Kc curve drawn day by day, the crop growing with it.
 - **Voice:** `scene_03_kc_through_the_season.txt`
 
-  > For established alfalfa, K C follows the cuttings. It reaches 1.2 at full cover in early March. Right after each cutting, K C drops to 0.5, because most of the leaves are gone. As the crop grows back, K C climbs again, and reaches 1.2 about two weeks later. It stays there until the next cutting.
+  > For established alfalfa, K C follows the cuttings. It reaches 1.2 at full cover in early March. Right after each cutting, K C drops to 0.5, because most of the leaves are gone. As the crop grows back, K C climbs again, and reaches its peak of 1.2 about two weeks later. Just before the next cutting, K C is about 1.15. Then the cycle starts again, about every four weeks. U C farm advisors often use a simpler number: one constant K C of about 0.95 for the whole growing season. It averages the low days after each cutting and the high days before it. It is good for planning the season's water. The checkbook follows each cutting, so it can tell you when to irrigate.
 
 ### [ ] Scene 04 – Two days, two Kc values  (about 30 s)
 

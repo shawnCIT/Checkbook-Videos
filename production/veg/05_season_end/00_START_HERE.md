@@ -55,7 +55,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_04_irrigation_log_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_irrigation_log_totals.txt`
 
-  > The Irrigation Log lists every irrigation of the season: 29 for Processing tomato. The Check column should say okay on every row.
+  > The Irrigation Log lists every irrigation of the season: 17 for Processing tomato. The Check column should say okay on every row.
 
 ### [ ] Scene 05 – Water Balance: season totals  (about 35 s)
 
@@ -68,7 +68,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_05_water_balance_season_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_05_water_balance_season_totals.txt`
 
-  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from planting on April 1 to the harvest on August 15. Processing tomato got 29 irrigations, with 28.9 inches gross. On our 40 acres, that is 96 acre feet. Effective rain added 0 inches. The crop used 30.1 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 33.2 inches.
+  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from planting on April 1 to the harvest on August 15. Processing tomato got 17 irrigations, with 24.6 inches gross. On our 40 acres, that is 82 acre feet. Effective rain added 0 inches. The crop used 26.0 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 28.4 inches.
 
 ### [ ] Scene 06 – Was the crop short of water?  (about 40 s)
 
@@ -81,7 +81,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_06_was_the_crop_short_of_water_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_was_the_crop_short_of_water.txt`
 
-  > The crop used about 3 inches less than it would have with plenty of water. Most of that gap is the planned dry-down. In the last weeks before harvest, the checkbook says harvest soon, and stops irrigation. The crop then draws down the soil. If the gap opened in mid-season instead, the irrigations came too late, or were too small. Now compare what you applied with what the crop used. You applied 28.9 inches. Take away the 10 percent the drip system loses, and you get about 26 inches. The rest came from the soil, which was full at planting.
+  > The crop used about 2 inches less than it would have with plenty of water. Most of that gap is the planned dry-down. In the last weeks before harvest, the checkbook says harvest soon, and stops irrigation. The crop then draws down the soil. If the gap opened in mid-season instead, the irrigations came too late, or were too small. Now compare what you applied with what the crop used. You applied 24.6 inches. Take away the 10 percent the drip system loses, and you get about 22 inches. The rest came from the soil, which was full at planting.
 
 ### [ ] Scene 07 – The day-by-day table  (about 25 s)
 

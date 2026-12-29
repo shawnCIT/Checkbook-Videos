@@ -15,7 +15,7 @@ ETo is the water a reference grass would use in one day. Your crop is not that g
 ### Scene 03 – Kc through the season
 *On screen:* Animation `animations/x3_kc_alfalfa_03_kc_curve.mp4`: the season's Kc curve drawn day by day, the crop growing with it.
 
-For established alfalfa, Kc follows the cuttings. It reaches 1.2 at full cover in early March. Right after each cutting, Kc drops to 0.5, because most of the leaves are gone. As the crop grows back, Kc climbs again, and reaches 1.2 about two weeks later. It stays there until the next cutting.
+For established alfalfa, Kc follows the cuttings. It reaches 1.2 at full cover in early March. Right after each cutting, Kc drops to 0.5, because most of the leaves are gone. As the crop grows back, Kc climbs again, and reaches its peak of 1.2 about two weeks later. Just before the next cutting, Kc is about 1.15. Then the cycle starts again, about every four weeks. UC farm advisors often use a simpler number: one constant Kc of about 0.95 for the whole growing season. It averages the low days after each cutting and the high days before it. It is good for planning the season's water. The checkbook follows each cutting, so it can tell you when to irrigate.
 
 ### Scene 04 – Two days, two Kc values
 *On screen:* Animation `animations/x3_kc_alfalfa_04_two_days.mp4`: two days of the season, ETo × Kc, the water used that day, and over a week.

@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `tree_x3_kc_v1` · **Voice:** Lomi · **Scenes:** 6 · **Length:** about 1 min 45 s
+**Vid name:** `tree_x3_kc_v1` · **Voice:** Lomi · **Scenes:** 6 · **Length:** about 2 min 05 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -26,13 +26,13 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > E T O is the water a reference grass would use in one day. Your crop is not that grass. In spring, before the canopy fills, the trees use less water. A full summer canopy can use more. The crop coefficient, K C, tells the checkbook how your crop compares with the grass. Crop water use, called E T C, is E T O times K C.
 
-### [ ] Scene 03 – Kc through the season  (about 15 s)
+### [ ] Scene 03 – Kc through the season  (about 35 s)
 
 - **Show:** the animation (video, no sound) `scene_03_kc_through_the_season.mp4`
 - **On screen:** Animation `animations/x3_kc_tree_03_kc_curve.mp4`: the season's Kc curve drawn day by day, the crop growing with it.
 - **Voice:** `scene_03_kc_through_the_season.txt`
 
-  > For almonds, K C starts at 0.4 at leafout in early March. It rises as the canopy fills, and reaches 1.1 by early June. It stays there until mid August, and then falls to 0.45 by leaf drop at the end of November.
+  > For almonds, K C starts at 0.4 at leafout in early March. It rises as the canopy fills, and reaches 1.1 by early June. It stays there until mid August, and then falls to 0.45 by leaf drop at the end of November. These are typical K C values and dates. Your orchard's K C may be different, so ask your farm advisor for the right K C values for your orchard. The weather in each season can also make the growth stages come earlier or later.
 
 ### [ ] Scene 04 – Two days, two Kc values  (about 25 s)
 
