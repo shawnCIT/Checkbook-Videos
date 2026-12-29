@@ -25,12 +25,12 @@ You cannot measure the depth of irrigation water directly. Once the water soaks 
 ### Scene 05 – Two ways to find the volume
 *On screen:* Animation `animations/x1_one_inch_05_finding_the_volume.mp4`: the water meter before and after; the pump flow rate times the run time; then gallons to acre-inches to inches; then the Irrigation Log.
 
-You can find the volume in two ways. One: read your water meter before and after the irrigation, and subtract. Two: multiply your pump flow rate by the run time. Eighteen hundred gallons per minute for ten hours is about one point one million gallons. Divide by twenty seven thousand gallons per acre inch, and you get forty acre inches. Spread over forty acres, that is one inch. You do not have to do this math. In the Irrigation Log, type the gallons or the hours run, and the checkbook works out the inches for you, as long as the acres and the flow rate are on your Questions tab.
+You can find the volume in two ways. One: read your water meter before and after the irrigation, and subtract. Two: multiply your pump flow rate by the run time. One thousand gallons per minute for eighteen hours is about one point one million gallons. Divide by twenty seven thousand gallons per acre inch, and you get forty acre inches. Spread over forty acres, that is one inch. You do not have to do this math. In the Irrigation Log, type the gallons or the hours run, and the checkbook works out the inches for you, as long as the acres and the flow rate are on your Questions tab.
 
 ### Scene 06 – How fast it goes on
-*On screen:* Animation `animations/x1_one_inch_06_how_fast_it_goes_on.mp4`: the application rate, the rule of thumb, then the pump, the rising water and the clock.
+*On screen:* Animation `animations/x1_one_inch_06_how_fast_it_goes_on.mp4`: the application rate, the rule of thumb, then the pump, the rising water and the clock; then the formula for your own rate.
 
-The application rate is how fast your system puts the water on, in inches per hour. A handy rule: about four hundred fifty gallons per minute puts one inch per hour on one acre. For example, a pump giving eighteen hundred gallons per minute on forty acres puts on about one tenth of an inch per hour. So one inch takes about ten hours.
+The application rate is how fast your system puts the water on, in inches per hour. A handy rule: about four hundred fifty gallons per minute puts one inch per hour on one acre. For example, a pump giving one thousand gallons per minute on forty acres puts on about six hundredths of an inch per hour. So one inch takes about eighteen hours. To find your own rate, multiply your acres by four hundred fifty, and divide your gallons per minute by that number. For forty acres, four hundred fifty times forty is eighteen thousand. One thousand divided by eighteen thousand is about six hundredths of an inch per hour.
 
 ### Scene 07 – In the checkbook
 *On screen:* Animation `animations/x1_one_inch_07_in_the_checkbook.mp4`: the Summary row, with Gross to apply, Acre-inches and Run time lighting up in turn.

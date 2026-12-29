@@ -6,11 +6,14 @@ can be trimmed to its voiceover.
   03 how much water            1 acre = 1 acre-inch = 27,154 gallons (tanker trucks); 40 acres
   04 depth is calculated       depth cannot be measured: depth = volume / acres
   05 finding the volume        meter (after - before) or flow rate x run time; then to acre-inches and inches
-  06 how fast                  application rate: 1,800 gpm on 40 acres = 0.1 in/hr, 1 inch in 10 hours
+  06 how fast                  application rate: 1,000 gpm on 40 acres = about 0.06 in/hr, 1 inch in about 18 hours;
+                               then the formula: inches per hour = gpm / (450 x acres)
   07 in the checkbook          Gross to apply, Acre-inches, Run time on the Summary row
 
 Numbers: 1 acre-inch = 43,560 ft2 x 1/12 ft x 7.4805 gal/ft3 = 27,154 gal; 1 inch/hour on 1 acre =
-27,154 / 60 = 452.6 gpm; 1,800 gpm / (452.6 x 40) = 0.0994 in/hr; 1 inch takes 10.1 hours.
+27,154 / 60 = 452.6 gpm; 1,000 gpm / (452.6 x 40) = 0.0552 in/hr; 1 inch takes 18.1 hours
+(with the rounded 450: 1,000 / 18,000 = 0.0556 in/hr, 18.0 hours; both about 0.06 in/hr).
+1,000 gpm x 60 x 18 hours = 1,080,000 gallons.
 
 Usage: python3 tools/video/animate_one_inch.py [scene ...] [--frames 02:3.5,04:10]
 Output: animations/x1_one_inch_<scene>.mp4
@@ -203,17 +206,21 @@ def scene06(t):
     s, cr = canvas(); title(cr, 'How fast the water goes on')
     # definition, then rule of thumb, then the example
     text(cr, W / 2, 190, 'Application rate = how many inches per hour your system puts on', 44, INK, True, 'middle', alpha_in(t, 0.5))
+    swap = alpha_in(t, 26.0)              # the rule of thumb turns into the formula
     boxed(cr, 210, 240, 1500, 80, 'Rule of thumb: about 450 gallons per minute = 1 inch per hour on 1 acre',
-          38, '#ffffff', GREEN, alpha_in(t, 4.0))
+          38, '#ffffff', GREEN, alpha_in(t, 4.0) * (1 - swap))
+    boxed(cr, 260, 240, 1400, 80, 'Your rate:   inches per hour  =  gpm  ÷  (450 × acres)', 44, '#ffffff', GREEN, swap)
     a = alpha_in(t, 9.5)
-    text(cr, W / 2, 400, 'Example: 1,800 gallons per minute on 40 acres', 44, INK, True, 'middle', a)
+    text(cr, W / 2, 400, 'Example: 1,000 gallons per minute on 40 acres', 44, INK, True, 'middle', a * (1 - swap))
+    text(cr, W / 2, 400, '1,000 ÷ (450 × 40)  =  1,000 ÷ 18,000  =  about 0.06 inch per hour', 44, '#0d47a1', True, 'middle',
+         alpha_in(t, 29.0))
     # pump and pipe
-    run = ramp(t, 12.5, 21.0); hours = 10.1 * run; depth = 0.0994 * hours
+    run = ramp(t, 12.5, 22.0); hours = 18.1 * run; depth = 0.0552 * hours
     px, py = 150, 600
     cr.set_source_rgba(*rgb('#546e7a', a)); rrect(cr, px, py, 150, 110, 16); cr.fill()
     text(cr, px + 75, py + 68, 'Pump', 32, '#ffffff', True, 'middle', a)
     cr.set_source_rgba(*rgb('#78909c', a)); cr.rectangle(px + 150, py + 40, 110, 30); cr.fill()
-    text(cr, px + 75, py + 160, '1,800 gpm', 34, INK, True, 'middle', a)
+    text(cr, px + 75, py + 160, '1,000 gpm', 34, INK, True, 'middle', a)
     if 0 < run < 1:
         for k in range(4):
             q = (t * 1.5 + k / 4) % 1
@@ -229,17 +236,17 @@ def scene06(t):
     clock(cr, 1690, 600, 110, hours)
     text(cr, 1690, 770, f'{hours:4.1f} hours', 44, INK, True, 'middle', a)
     text(cr, 1690, 830, f'{depth:4.2f} inch', 44, BLUE, True, 'middle', a)
-    boxed(cr, 310, 970, 1300, 80, 'About 0.1 inch per hour, so 1 inch takes about 10 hours', 40, '#ffffff', BLUE, alpha_in(t, 21.5))
+    boxed(cr, 310, 970, 1300, 80, 'About 0.06 inch per hour, so 1 inch takes about 18 hours', 40, '#ffffff', BLUE, alpha_in(t, 22.5))
     return s
-LEN['06'] = 30.0
+LEN['06'] = 48.0
 
 # ---------------------------------------------------------------- scene 07: in the checkbook
 def scene07(t):
     s, cr = canvas(); title(cr, 'The checkbook does this math for you')
-    text(cr, W / 2, 200, 'Summary tab, the row for a field (example: 40 acres, 1,800 gallons per minute)', 34, GREY, False, 'middle', alpha_in(t, 0.3))
+    text(cr, W / 2, 200, 'Summary tab, the row for a field (example: 40 acres, 1,000 gallons per minute)', 34, GREY, False, 'middle', alpha_in(t, 0.3))
     cols = [('Field', 260), ('Gross to apply (in)', 400), ('Acre-inches', 340), ('Run time (hr)', 340)]
-    vals = ['Field 1', '1.00', '40.0', '10.1']
-    notes = [[], ['the depth', 'to put on'], ['1.00 inch', '× 40 acres'], ['40 acre-inches', 'at 1,800 gpm']]
+    vals = ['Field 1', '1.00', '40.0', '18.1']
+    notes = [[], ['the depth', 'to put on'], ['1.00 inch', '× 40 acres'], ['40 acre-inches', 'at 1,000 gpm']]
     x0, y0 = (W - sum(w for _, w in cols)) / 2, 300
     hl = [None, (2.0, 8.5), (8.5, 14.0), (14.0, 99)]
     x = x0
@@ -320,13 +327,13 @@ def scene05(t):
     text(cr, 1020, 225, '2.  Flow rate × run time', 44, INK, True, 'start', a2)
     cr.set_source_rgba(*rgb('#546e7a', a2)); rrect(cr, 1030, 270, 170, 110, 16); cr.fill()
     text(cr, 1115, 337, 'Pump', 34, '#ffffff', True, 'middle', a2)
-    text(cr, 1115, 425, '1,800 gallons', 32, INK, True, 'middle', a2)
+    text(cr, 1115, 425, '1,000 gallons', 32, INK, True, 'middle', a2)
     text(cr, 1115, 462, 'per minute', 32, INK, True, 'middle', a2)
     text(cr, 1285, 375, '×', 70, INK, True, 'middle', a2)
     if a2 > 0:
-        cr.push_group(); clock(cr, 1450, 350, 85, 10 * ramp(t, 9.0, 13.0)); cr.pop_group_to_source(); cr.paint_with_alpha(a2)
-    text(cr, 1450, 475, f'{10 * ramp(t, 9.0, 13.0):.0f} hours', 38, INK, True, 'middle', a2)
-    boxed(cr, 1020, 500, 800, 80, '1,800 × 60 minutes × 10 hours = 1,080,000 gallons', 32, '#ffffff', BLUE, alpha_in(t, 13.5))
+        cr.push_group(); clock(cr, 1450, 350, 85, 18 * ramp(t, 9.0, 13.0)); cr.pop_group_to_source(); cr.paint_with_alpha(a2)
+    text(cr, 1450, 475, f'{18 * ramp(t, 9.0, 13.0):.0f} hours', 38, INK, True, 'middle', a2)
+    boxed(cr, 1020, 500, 800, 80, '1,000 × 60 minutes × 18 hours = 1,080,000 gallons', 32, '#ffffff', BLUE, alpha_in(t, 13.5))
     # from volume to depth
     c = alpha_in(t, 17.0)
     text(cr, W / 2, 680, 'Either way: about 1.1 million gallons', 42, INK, True, 'middle', c)
