@@ -18,3 +18,13 @@ Do not keep the GitHub folder inside a Drive-synced folder.
 | veg | 3 Daily routine | | | | |
 | forage | 3 Daily routine | | | | |
 | alfalfa | 3 Daily routine | | | | |
+
+## Videos on the terms (the same for all four series)
+
+Farmers are told about these in episode 2, scene 12 ("watch them any time"). They are not called
+extra videos anywhere farmers see them; the end cards list them as "Videos on the terms".
+
+| Video | Made how | Final video (Drive) | Captions | Published link | Date |
+|---|---|---|---|---|---|
+| What does 1 inch of water mean? (`x1_one_inch`) | built in Vids from `production/<group>/x1_one_inch/` (one per series) | `3 Final videos/<group>/<group>_x1_one_inch_v1.mp4` | | | |
+| Choosing your irrigation efficiency (`x2_efficiency`) | finished video (9:50, with narration), one for all series | `3 Final videos/` (not in GitHub: 78 MB with sound) | `captions/x2_efficiency_choosing_your_irrigation_efficiency.srt` | | |

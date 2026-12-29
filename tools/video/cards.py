@@ -13,7 +13,8 @@ GROUPS = {   # group: (name on the card, main color, darker color)
     'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
-EXTRAS = [('x1', 'What does 1 inch of water mean?')]   # extra videos: cards/<group>_x1_title.png
+EXTRAS = [('x1', 'What does 1 inch of water mean?')]   # companion videos built here: cards/<group>_x1_title.png
+COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency']   # listed on the end cards
 EPISODES = ['Introduction', 'Setting up', 'The daily routine', 'During the season', 'End of season and results']
 FONT = "Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif"
 OUT = pathlib.Path(__file__).resolve().parents[2] / 'cards'
@@ -59,7 +60,8 @@ for g, (name, c1, c2) in GROUPS.items():
     inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
              t(960, 330, name, 84, 'bold') +
              t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
-             ''.join(t(700, 540 + (len(EPISODES) + k) * 74 + 10, f'Extra:  {e}', 42, anchor='start', opacity=0.9) for k, (_, e) in enumerate(EXTRAS)) +
-             t(960, 1010, 'Narration: AI voice (Google)', 34, opacity=0.8))
+             t(960, 912, 'Videos on the terms:', 34, opacity=0.8) +
+             t(960, 962, '   ·   '.join(COMPANIONS), 38) +
+             t(960, 1036, 'Narration: AI voice (Google)', 30, opacity=0.7))
     save(f'{g}_end', frame(c1, c2, inner))
 print('wrote', len(list(OUT.glob('*.png'))), 'cards in', OUT)

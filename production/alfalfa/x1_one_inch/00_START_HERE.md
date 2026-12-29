@@ -1,4 +1,4 @@
-# Alfalfa – Extra video: What does 1 inch of water mean?
+# Alfalfa – Companion video: What does 1 inch of water mean?
 
 Everything for this video is in this folder, in scene order. Generated from `masters/x1_one_inch.md`;
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`

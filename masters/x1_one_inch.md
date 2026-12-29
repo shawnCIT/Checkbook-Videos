@@ -1,6 +1,8 @@
-# Extra video – What does 1 inch of water mean? (master script)
+# Companion video – What does 1 inch of water mean? (master script)
 
-One short extra video, the same for all four crop groups (only the series name differs). No Excel
+A companion video, the same for all four crop groups (only the series name differs). Farmers are
+pointed to it in episode 2, scene 12, together with "Choosing your irrigation efficiency"; it is not
+called an extra video anywhere farmers see it. No Excel
 recording: every scene is an animation from `animations/` (made by `tools/video/animate_one_inch.py`).
 Example numbers used throughout: 40 acres, 1,800 gallons per minute.
 Checked: 1 acre-inch = 27,154 gallons; 452.6 gpm = 1 inch per hour on 1 acre; 1,800 gpm on 40 acres
@@ -8,7 +10,7 @@ Checked: 1 acre-inch = 27,154 gallons; 452.6 gpm = 1 inch per hour on 1 acre; 1,
 
 Target length: about 2 minutes 45 seconds.
 
-## Cue 1 – [Title card] Title card: "{series_title} – Irrigation Checkbook. Extra: What does 1 inch of water mean?".
+## Cue 1 – [Title card] Title card: "{series_title} – Irrigation Checkbook. What does 1 inch of water mean?".
 This short video explains what one inch of water means, how much water that is, and how long your system takes to put it on.
 
 ## Cue 2 – [One inch is a depth] Animation `animations/x1_one_inch_02_one_inch_is_a_depth.mp4`: the field as a flat pan, water rising to 1 inch; then a small and a large field, both 1 inch deep.

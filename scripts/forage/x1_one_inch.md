@@ -1,9 +1,9 @@
-# Extra video – What does 1 inch of water mean? – Annual forage crops
+# Companion video – What does 1 inch of water mean? – Annual forage crops
 
 Generated from masters/x1_one_inch.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Annual forage crops – Irrigation Checkbook. Extra: What does 1 inch of water mean?".
+*On screen:* Title card: "Annual forage crops – Irrigation Checkbook. What does 1 inch of water mean?".
 
 This short video explains what one inch of water means, how much water that is, and how long your system takes to put it on.
 

@@ -19,7 +19,7 @@ SAY = sorted(PRON.get('say', {}).items(), key=lambda kv: -len(kv[0]))
 EPISODE = {'01_introduction': (1, 'Introduction'), '02_setup': (2, 'Setting up'),
            '03_daily_routine': (3, 'The daily routine'), '04_season': (4, 'During the season'),
            '05_season_end': (5, 'End of season and results'),
-           'x1_one_inch': ('Extra', 'What does 1 inch of water mean?')}
+           'x1_one_inch': ('Companion', 'What does 1 inch of water mean?')}
 WORKBOOKS = {   # what the student opens for the Excel scenes ({p} = file prefix: alf for alfalfa)
     'x1_one_inch': ['none: every scene is an animation, nothing to record in Excel'],
     '01_introduction': ['`workbooks/{g}/base/{g}_one_field_demo.xlsx`',

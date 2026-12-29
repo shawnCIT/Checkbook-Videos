@@ -43,7 +43,7 @@ Now pick how you irrigate this {unit}. The system sets the typical application e
 Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is {root_rec} inches. {root_text} Next is MAD, the management allowed depletion. Here it is {mad_rec} percent. That is the share of the soil's available water the crop uses before you irrigate. A lower MAD keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is {eff_rec} percent.
 
 ## Cue 12 – [How much water each time] "How much water to put on each time?" – open the list, then leave it blank.
-{amount_text}
+{amount_text} If inches of water or application efficiency are new to you, two other videos explain them: What does one inch of water mean, and Choosing your irrigation efficiency. Watch them any time. You do not need them to set up your checkbook.
 
 ## Cue 13 – [Irrigating around cuttings] {cuttings_screen}
 {cuttings_text}

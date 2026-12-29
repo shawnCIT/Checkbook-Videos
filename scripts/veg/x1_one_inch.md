@@ -1,9 +1,9 @@
-# Extra video – What does 1 inch of water mean? – Field and vegetable crops
+# Companion video – What does 1 inch of water mean? – Field and vegetable crops
 
 Generated from masters/x1_one_inch.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. Extra: What does 1 inch of water mean?".
+*On screen:* Title card: "Field and vegetable crops – Irrigation Checkbook. What does 1 inch of water mean?".
 
 This short video explains what one inch of water means, how much water that is, and how long your system takes to put it on.
 

@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `tree_02_setup_v1` · **Voice:** Lomi · **Scenes:** 17 · **Length:** about 6 min 00 s
+**Vid name:** `tree_02_setup_v1` · **Voice:** Lomi · **Scenes:** 17 · **Length:** about 6 min 15 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -148,7 +148,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is 48 inches. Use less for a shallow soil, a hard layer, or a block where you know most roots are shallower. Next is M A D, the management allowed depletion. Here it is 40 percent. That is the share of the soil's available water the crop uses before you irrigate. A lower M A D keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is 90 percent.
 
-### [ ] Scene 12 – How much water each time  (about 30 s)
+### [ ] Scene 12 – How much water each time  (about 45 s)
 
 - **Record in Excel** (one clip, name it `tree_02_scene_12.mp4`)
   - **Open:** `tree_2_setup_start.xlsx`
@@ -159,7 +159,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_12_how_much_water_each_time_SCREEN.png` (reference only, not for the video) (drawn from `tree_2_setup_done.xlsx`, the result of this step)
 - **Voice:** `scene_12_how_much_water_each_time.txt`
 
-  > The next question is how much water to put on each time. Blank means a fixed amount: the same net amount at every irrigation. That suits a set run time. The other choice is refill to field capacity. Then the amount changes each time, to bring the soil back to full. That is useful for drip, after a late irrigation, or when you check the soil with moisture sensors.
+  > The next question is how much water to put on each time. Blank means a fixed amount: the same net amount at every irrigation. That suits a set run time. The other choice is refill to field capacity. Then the amount changes each time, to bring the soil back to full. That is useful for drip, after a late irrigation, or when you check the soil with moisture sensors. If inches of water or application efficiency are new to you, two other videos explain them: What does one inch of water mean, and Choosing your irrigation efficiency. Watch them any time. You do not need them to set up your checkbook.
 
 ### [ ] Scene 13 – The result  (about 30 s)
 

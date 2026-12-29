@@ -60,7 +60,7 @@ Section 3 is your irrigation target. If you leave a row blank, the checkbook use
 ### Scene 12 – How much water each time
 *On screen:* "How much water to put on each time?" – open the list, then leave it blank.
 
-The next question is how much water to put on each time. For alfalfa, blank means refill to field capacity. Each irrigation brings the soil back to full, so the amount changes from one irrigation to the next. The Summary shows the amount each day. The other choice is a fixed amount, the same every time.
+The next question is how much water to put on each time. For alfalfa, blank means refill to field capacity. Each irrigation brings the soil back to full, so the amount changes from one irrigation to the next. The Summary shows the amount each day. The other choice is a fixed amount, the same every time. If inches of water or application efficiency are new to you, two other videos explain them: What does one inch of water mean, and Choosing your irrigation efficiency. Watch them any time. You do not need them to set up your checkbook.
 
 ### Scene 13 – Irrigating around cuttings
 *On screen:* Section 4, Irrigating around cuttings. Open the list on the first row, then leave all rows blank.

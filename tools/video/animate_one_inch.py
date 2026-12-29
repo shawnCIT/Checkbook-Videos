@@ -1,4 +1,4 @@
-"""Animations for the extra video "What does 1 inch of water mean?" (all four crop groups).
+"""Animations for the companion video "What does 1 inch of water mean?" (all four crop groups).
 
 Six scenes, one MP4 each, silent (the voice is added in Vids). Each ends on a still hold, so a scene
 can be trimmed to its voiceover.

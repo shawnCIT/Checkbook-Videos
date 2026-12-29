@@ -1,9 +1,9 @@
-# Extra video – What does 1 inch of water mean? – Alfalfa
+# Companion video – What does 1 inch of water mean? – Alfalfa
 
 Generated from masters/x1_one_inch.md. Edit the master or the values file, not this file.
 
 ### Scene 01 – Title card
-*On screen:* Title card: "Alfalfa – Irrigation Checkbook. Extra: What does 1 inch of water mean?".
+*On screen:* Title card: "Alfalfa – Irrigation Checkbook. What does 1 inch of water mean?".
 
 This short video explains what one inch of water means, how much water that is, and how long your system takes to put it on.
 

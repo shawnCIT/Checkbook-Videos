@@ -60,7 +60,7 @@ Section 3 is your irrigation target. If you leave a row blank, the checkbook use
 ### Scene 12 – How much water each time
 *On screen:* "How much water to put on each time?" – open the list, then leave it blank.
 
-The next question is how much water to put on each time. Blank means a fixed amount: the same net amount at every irrigation. That suits a set run time. The other choice is refill to field capacity. Then the amount changes each time, to bring the soil back to full. That is useful for drip, after a late irrigation, or when you check the soil with moisture sensors.
+The next question is how much water to put on each time. Blank means a fixed amount: the same net amount at every irrigation. That suits a set run time. The other choice is refill to field capacity. Then the amount changes each time, to bring the soil back to full. That is useful for drip, after a late irrigation, or when you check the soil with moisture sensors. If inches of water or application efficiency are new to you, two other videos explain them: What does one inch of water mean, and Choosing your irrigation efficiency. Watch them any time. You do not need them to set up your checkbook.
 
 ### Scene 13 – The result
 *On screen:* Section "Result". Point at Check = OK, then the three result rows.

@@ -1,4 +1,4 @@
-# Field and vegetable crops – Extra video: What does 1 inch of water mean?
+# Field and vegetable crops – Companion video: What does 1 inch of water mean?
 
 Everything for this video is in this folder, in scene order. Generated from `masters/x1_one_inch.md`;
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
