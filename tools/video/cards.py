@@ -60,7 +60,7 @@ for g, (name, c1, c2) in GROUPS.items():
     inner = (t(960, 220, 'IRRIGATION CHECKBOOK', 54, 'bold', opacity=0.85) +
              t(960, 330, name, 84, 'bold') +
              t(700, 460, 'The videos in this series:', 40, anchor='start', opacity=0.8) + items +
-             t(960, 912, 'Videos on the terms:', 34, opacity=0.8) +
+             t(960, 912, 'Other related videos:', 34, opacity=0.8) +
              t(960, 962, '   ·   '.join(COMPANIONS), 38) +
              t(960, 1036, 'Narration: AI voice (Google)', 30, opacity=0.7))
     save(f'{g}_end', frame(c1, c2, inner))

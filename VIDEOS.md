@@ -19,10 +19,10 @@ Do not keep the GitHub folder inside a Drive-synced folder.
 | forage | 3 Daily routine | | | | |
 | alfalfa | 3 Daily routine | | | | |
 
-## Videos on the terms (the same for all four series)
+## Other related videos (the same for all four series)
 
 Farmers are told about these in episode 2, scene 12 ("watch them any time"). They are not called
-extra videos anywhere farmers see them; the end cards list them as "Videos on the terms".
+extra videos anywhere farmers see them; the end cards list them as "Other related videos".
 
 | Video | Made how | Final video (Drive) | Captions | Published link | Date |
 |---|---|---|---|---|---|
