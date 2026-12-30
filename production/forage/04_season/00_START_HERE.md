@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `forage_04_season_v1` · **Voice:** Lomi · **Scenes:** 11 · **Length:** about 3 min 40 s
+**Vid name:** `forage_04_season_v1` · **Voice:** Lomi · **Scenes:** 11 · **Length:** about 3 min 45 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -36,13 +36,13 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 - **Record in Excel** (one clip, name it `forage_04_scene_03.mp4`)
   - **Open:** `forage_4a_stage_before.xlsx`
   - **Start on:** Summary tab, cell A1
-  - **Do:** Open `_4a_stage_before`. Summary, soil water table: Growth stage = Development, Kc 1.07, 93 percent available water, status OK.
+  - **Do:** Open `_4a_stage_before`. Summary, soil water table: Growth stage = Development, Kc 1.07, 78 percent available water, status OK.
   - **End on:** Growth stage and Kc pointed at
   - **Tabs you will show:** Summary
   - **Looks like:** `reference_screens/scene_03_crop_stage_the_plan_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_03_crop_stage_the_plan.txt`
 
-  > Let's start with a crop stage. For spring-planted corn silage, the typical date of effective full cover is June 15. That is the day the crop reaches its peak water use. This year, it came early. Today is June 11. The Summary still shows the development stage, with a K C of 1.07, and 93 percent of the available water left.
+  > Let's start with a crop stage. For spring-planted corn silage, the typical date of effective full cover is June 15. That is the day the crop reaches its peak water use. This year, it came early. Today is June 11. The Summary still shows the development stage, with a K C of 1.07, and 78 percent of the available water left.
 
 ### [ ] Scene 04 – Crop stage: record the date  (about 25 s)
 
@@ -57,44 +57,44 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > On the Observations tab, type the date you saw full cover: June 8. Pick the field, and pick Effective full cover date. A stage needs no value. In the same way, you record the real planting date, ten percent ground cover, the start of the late season, and the harvest date. After the harvest date, the balance for that field stops.
 
-### [ ] Scene 05 – Crop stage: the result  (about 20 s)
+### [ ] Scene 05 – Crop stage: the result  (about 25 s)
 
 - **Record in Excel** (one clip, name it `forage_04_scene_05.mp4`)
   - **Open:** `forage_4b_stage_recorded.xlsx`
   - **Start on:** Summary tab
-  - **Do:** Summary (`_4b_stage_recorded`): Growth stage = Mid-season, Kc 1.18, 78 percent available water.
+  - **Do:** Summary (`_4b_stage_recorded`): Growth stage = Mid-season, Kc 1.18, 60 percent available water, status Irrigate soon.
   - **End on:** Growth stage = Mid-season pointed at
   - **Tabs you will show:** Summary
   - **Looks like:** `reference_screens/scene_05_crop_stage_the_result_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_05_crop_stage_the_result.txt`
 
-  > Back on the Summary, the field is now in mid-season, with a K C of 1.18. The roots also reached full depth sooner. So the crop used more water than planned: 78 percent of the available water is left, instead of 93. The next irrigation will come sooner than planned.
+  > Back on the Summary, the field is now in mid-season, with a K C of 1.18. The roots also reached full depth sooner. So the crop used more water than planned: 60 percent of the available water is left, instead of 78. The status changed from okay to Irrigate soon. The next irrigation will come sooner than planned.
 
 ### [ ] Scene 06 – Soil moisture reading: before  (about 20 s)
 
 - **Record in Excel** (one clip, name it `forage_04_scene_06.mp4`)
   - **Open:** `forage_4c_sensor_before.xlsx`
   - **Start on:** Summary tab, cell A1
-  - **Do:** Open `_4c_sensor_before`. Summary: Field 3 corn silage shows IRRIGATE NOW, 55 percent available water.
+  - **Do:** Open `_4c_sensor_before`. Summary: Field 3 corn silage shows IRRIGATE NOW, 53 percent available water.
   - **End on:** Status and available water pointed at
   - **Tabs you will show:** Summary
   - **Looks like:** `reference_screens/scene_06_soil_moisture_reading_before_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_soil_moisture_reading_before.txt`
 
-  > The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says irrigate now, with 55 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
+  > The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says irrigate now, with 53 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
 
 ### [ ] Scene 07 – Enter the sensor reading  (about 25 s)
 
 - **Record in Excel** (one clip, name it `forage_04_scene_07.mp4`)
   - **Open:** `forage_4c_sensor_before.xlsx`
   - **Start on:** Observations tab, first empty row
-  - **Do:** Observations: type 06/26/2021, pick the field, pick "Soil water measurement – sensor (vol %)", type 19. Point at Check = OK.
+  - **Do:** Observations: type 06/27/2021, pick the field, pick "Soil water measurement – sensor (vol %)", type 19. Point at Check = OK.
   - **End on:** The new row with Check = OK
   - **Tabs you will show:** Observations
   - **Looks like:** `reference_screens/scene_07_enter_the_sensor_reading_SCREEN.png` (reference only, not for the video) (drawn from `forage_4d_sensor_recorded.xlsx`, the result of this step)
 - **Voice:** `scene_07_enter_the_sensor_reading.txt`
 
-  > On the Observations tab, add a row. For the date, use yesterday: June 26. A reading taken early in the morning describes the soil at the end of the day before. Pick the field. Pick Soil water measurement, sensor. Then type the reading in volume percent: 19. Use the average of several depths and spots across the root zone.
+  > On the Observations tab, add a row. For the date, use yesterday: June 27. A reading taken early in the morning describes the soil at the end of the day before. Pick the field. Pick Soil water measurement, sensor. Then type the reading in volume percent: 19. Use the average of several depths and spots across the root zone.
 
 ### [ ] Scene 08 – Sensor reading: the result  (about 15 s)
 

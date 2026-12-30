@@ -55,7 +55,7 @@ Now pick how you irrigate this field. The system sets the typical application ef
 ### Scene 11 – Irrigation target
 *On screen:* Section 3. Point at each grey "recommended" row. Leave the rows blank.
 
-Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is 36 inches. Use less for a shallow soil or a hard layer. The roots start shallow at planting, and reach this depth by full cover. Next is MAD, the management allowed depletion. Here it is 40 percent. That is the share of the soil's available water the crop uses before you irrigate. A lower MAD keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is 90 percent.
+Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is 30 inches. Use less for a shallow soil or a hard layer. The roots start shallow at planting, and reach this depth by full cover. Next is MAD, the management allowed depletion. Here it is 40 percent. That is the share of the soil's available water the crop uses before you irrigate. A lower MAD keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is 90 percent.
 
 ### Scene 12 – How much water each time
 *On screen:* "How much water to put on each time?" – open the list, then leave it blank.
@@ -65,7 +65,7 @@ The next question is how much water to put on each time. Blank means a fixed amo
 ### Scene 13 – The result
 *On screen:* Section "Result". Point at Check = OK, then the three result rows.
 
-The Result section checks your answers. Check must say OK. If not, it tells you what to fix. Then it shows what to expect. You irrigate when about 1.73 inches of water has been used. Each time, you put on about 1.92 inches. That is the gross amount, including the losses. With your flow rate, that takes about 27 hours. These numbers are for the full root depth. Early in the season, while the roots are shallow, the amounts are smaller.
+The Result section checks your answers. Check must say OK. If not, it tells you what to fix. Then it shows what to expect. You irrigate when about 1.44 inches of water has been used. Each time, you put on about 1.6 inches. That is the gross amount, including the losses. With your flow rate, that takes about 22 hours. These numbers are for the full root depth. Early in the season, while the roots are shallow, the amounts are smaller.
 
 ### Scene 14 – Section for growers and advisors
 *On screen:* Scroll to section 5 "For growers & advisors". Do not type.

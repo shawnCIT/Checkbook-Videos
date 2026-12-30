@@ -4,7 +4,7 @@ Everything for this video is in this folder, in scene order. Generated from `mas
 do not edit files here: ask for changes in the master. Step by step: `HOW_TO_MAKE_A_VIDEO.md`
 at the top of the repository.
 
-**Vid name:** `alfalfa_04_season_v1` · **Voice:** Lomi · **Scenes:** 11 · **Length:** about 4 min 00 s
+**Vid name:** `alfalfa_04_season_v1` · **Voice:** Lomi · **Scenes:** 11 · **Length:** about 3 min 55 s
 
 **For every scene:** add one scene in Vids → put in the picture or your Excel clip → paste the text of
 the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box when the scene is done.
@@ -57,7 +57,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
 
   > Cutting 3 was planned for June 8, and today is June 8. Until you type the day it was really cut, the status says due. The Summary holds the field: hold, confirm cutting. The checkbook does not guess whether the field was cut.
 
-### [ ] Scene 05 – Cut-on date entered  (about 35 s)
+### [ ] Scene 05 – Cut-on date entered  (about 30 s)
 
 - **Record in Excel** (one clip, name it `alfalfa_04_scene_05.mp4`)
   - **Open:** `alf_4a_cut_planned.xlsx`
@@ -68,20 +68,20 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_05_cut_on_date_entered_SCREEN.png` (reference only, not for the video) (drawn from `alf_4b_cut_confirmed.xlsx`, the result of this step)
 - **Voice:** `scene_05_cut_on_date_entered.txt`
 
-  > Type the cut-on date: June 8. The status changes to Cut, and the regrowth starts again. The Summary now says hold, hay on field. There is no irrigation until the bales are off, about June 14. The next cutting is July 7, and the last day to irrigate before it is June 29. The Data note says the soil is already past the irrigation point, so irrigate as soon as the bales are off. Other stages, such as green-up, or the stages of a new stand, go on the Observations tab.
+  > Type the cut-on date: June 8. The status changes to Cut, and the regrowth starts again. The Summary now says hold, hay on field. There is no irrigation until the bales are off, about June 14. The next cutting is July 7, and the last day to irrigate before it is June 29. The Data note says to irrigate once the bales are off. Other stages, such as green-up, or the stages of a new stand, go on the Observations tab.
 
 ### [ ] Scene 06 – Soil moisture reading: before  (about 20 s)
 
 - **Record in Excel** (one clip, name it `alfalfa_04_scene_06.mp4`)
   - **Open:** `alf_4c_sensor_before.xlsx`
   - **Start on:** Summary tab, cell A1
-  - **Do:** Open `_4c_sensor_before`. Summary: Alfalfa shows IRRIGATE NOW, 35 percent available water.
+  - **Do:** Open `_4c_sensor_before`. Summary: Alfalfa shows IRRIGATE NOW, 44 percent available water.
   - **End on:** Status and available water pointed at
   - **Tabs you will show:** Summary
   - **Looks like:** `reference_screens/scene_06_soil_moisture_reading_before_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_soil_moisture_reading_before.txt`
 
-  > The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says irrigate now, with 35 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
+  > The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says irrigate now, with 44 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
 
 ### [ ] Scene 07 – Enter the sensor reading  (about 25 s)
 

@@ -55,7 +55,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_04_irrigation_log_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_irrigation_log_totals.txt`
 
-  > The Irrigation Log lists every irrigation of the season: 14 for Alfalfa. The Check column should say okay on every row.
+  > The Irrigation Log lists every irrigation of the season: 17 for Alfalfa. The Check column should say okay on every row.
 
 ### [ ] Scene 05 – Cuttings: the season's record  (about 10 s)
 
@@ -81,7 +81,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_06_water_balance_season_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_water_balance_season_totals.txt`
 
-  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from January 1 to November 30. Alfalfa got 14 irrigations, with 71.0 inches gross. On our 40 acres, that is 237 acre feet. Effective rain added 4.9 inches. The crop used 58.3 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 58.5 inches.
+  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from January 1 to November 30. Alfalfa got 17 irrigations, with 69.8 inches gross. On our 40 acres, that is 233 acre feet. Effective rain added 4.9 inches. The crop used 58.2 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 58.5 inches.
 
 ### [ ] Scene 07 – Was the crop short of water?  (about 35 s)
 
@@ -94,7 +94,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_07_was_the_crop_short_of_water_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_07_was_the_crop_short_of_water.txt`
 
-  > The two numbers are nearly the same. The alfalfa was short of water on 17 days, mostly around the cuttings, when irrigation has to wait for the field to dry and the hay to come off. And the water balance adds up. You applied 71 inches. Take away the 25 percent a border system loses, and add the rain. That is about what the crop used. If you applied much more than the crop used, look for losses. If much less, look for stress.
+  > The two numbers are nearly the same. The alfalfa was short of water on 12 days, mostly around the cuttings, when irrigation has to wait for the field to dry and the hay to come off. And the water balance adds up. You applied 70 inches. Take away the 25 percent a border system loses, and add the rain. That is about what the crop used. If you applied much more than the crop used, look for losses. If much less, look for stress.
 
 ### [ ] Scene 08 – The day-by-day table  (about 25 s)
 

@@ -13,9 +13,9 @@ The checkbook starts the season with typical dates, and a calculated soil water 
 Everything you see in the field goes on the Observations tab. Each observation gets one row: the date, the field, and what you observed, picked from the list. The list has the crop stages, a change of your irrigation target, and a soil moisture reading. The notes on the right explain each choice. The Check column must say OK.
 
 ### Scene 03 – Crop stage: the plan
-*On screen:* Open `_4a_stage_before`. Summary, soil water table: Growth stage = Development, Kc 1.07, 93 percent available water, status OK.
+*On screen:* Open `_4a_stage_before`. Summary, soil water table: Growth stage = Development, Kc 1.07, 78 percent available water, status OK.
 
-Let's start with a crop stage. For spring-planted corn silage, the typical date of effective full cover is June 15. That is the day the crop reaches its peak water use. This year, it came early. Today is June 11. The Summary still shows the development stage, with a Kc of 1.07, and 93 percent of the available water left.
+Let's start with a crop stage. For spring-planted corn silage, the typical date of effective full cover is June 15. That is the day the crop reaches its peak water use. This year, it came early. Today is June 11. The Summary still shows the development stage, with a Kc of 1.07, and 78 percent of the available water left.
 
 ### Scene 04 – Crop stage: record the date
 *On screen:* Observations: type 06/08/2021, pick "F01 – Field 3 corn silage", pick "Effective full cover date (start of mid-season)". Point at Check = OK.
@@ -23,19 +23,19 @@ Let's start with a crop stage. For spring-planted corn silage, the typical date 
 On the Observations tab, type the date you saw full cover: June 8. Pick the field, and pick Effective full cover date. A stage needs no value. In the same way, you record the real planting date, ten percent ground cover, the start of the late season, and the harvest date. After the harvest date, the balance for that field stops.
 
 ### Scene 05 – Crop stage: the result
-*On screen:* Summary (`_4b_stage_recorded`): Growth stage = Mid-season, Kc 1.18, 78 percent available water.
+*On screen:* Summary (`_4b_stage_recorded`): Growth stage = Mid-season, Kc 1.18, 60 percent available water, status Irrigate soon.
 
-Back on the Summary, the field is now in mid-season, with a Kc of 1.18. The roots also reached full depth sooner. So the crop used more water than planned: 78 percent of the available water is left, instead of 93. The next irrigation will come sooner than planned.
+Back on the Summary, the field is now in mid-season, with a Kc of 1.18. The roots also reached full depth sooner. So the crop used more water than planned: 60 percent of the available water is left, instead of 78. The status changed from OK to Irrigate soon. The next irrigation will come sooner than planned.
 
 ### Scene 06 – Soil moisture reading: before
-*On screen:* Open `_4c_sensor_before`. Summary: Field 3 corn silage shows IRRIGATE NOW, 55 percent available water.
+*On screen:* Open `_4c_sensor_before`. Summary: Field 3 corn silage shows IRRIGATE NOW, 53 percent available water.
 
-The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says IRRIGATE NOW, with 55 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
+The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says IRRIGATE NOW, with 53 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
 
 ### Scene 07 – Enter the sensor reading
-*On screen:* Observations: type 06/26/2021, pick the field, pick "Soil water measurement – sensor (vol %)", type 19. Point at Check = OK.
+*On screen:* Observations: type 06/27/2021, pick the field, pick "Soil water measurement – sensor (vol %)", type 19. Point at Check = OK.
 
-On the Observations tab, add a row. For the date, use yesterday: June 26. A reading taken early in the morning describes the soil at the end of the day before. Pick the field. Pick Soil water measurement, sensor. Then type the reading in volume percent: 19. Use the average of several depths and spots across the root zone.
+On the Observations tab, add a row. For the date, use yesterday: June 27. A reading taken early in the morning describes the soil at the end of the day before. Pick the field. Pick Soil water measurement, sensor. Then type the reading in volume percent: 19. Use the average of several depths and spots across the root zone.
 
 ### Scene 08 – Sensor reading: the result
 *On screen:* Summary (`_4d_sensor_recorded`): Field 3 corn silage now shows OK, 75 percent.

@@ -25,12 +25,12 @@ Cutting 3 was planned for June 8, and today is June 8. Until you type the day it
 ### Scene 05 – Cut-on date entered
 *On screen:* Cuttings: type 06/08/2021 in Cut on for cutting 3 (`_4b_cut_confirmed`). Status = Cut. Summary: HOLD – HAY ON FIELD; Next cutting 07/07, Last day to irrigate 06/29; read the Data note.
 
-Type the cut-on date: June 8. The status changes to Cut, and the regrowth starts again. The Summary now says HOLD, HAY ON FIELD. There is no irrigation until the bales are off, about June 14. The next cutting is July 7, and the last day to irrigate before it is June 29. The Data note says the soil is already past the irrigation point, so irrigate as soon as the bales are off. Other stages, such as green-up, or the stages of a new stand, go on the Observations tab.
+Type the cut-on date: June 8. The status changes to Cut, and the regrowth starts again. The Summary now says HOLD, HAY ON FIELD. There is no irrigation until the bales are off, about June 14. The next cutting is July 7, and the last day to irrigate before it is June 29. The Data note says to irrigate once the bales are off. Other stages, such as green-up, or the stages of a new stand, go on the Observations tab.
 
 ### Scene 06 – Soil moisture reading: before
-*On screen:* Open `_4c_sensor_before`. Summary: Alfalfa shows IRRIGATE NOW, 35 percent available water.
+*On screen:* Open `_4c_sensor_before`. Summary: Alfalfa shows IRRIGATE NOW, 44 percent available water.
 
-The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says IRRIGATE NOW, with 35 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
+The checkbook calculates the soil water. A soil moisture sensor, or a probe, measures it. When you have a reading, use it. Here the Summary says IRRIGATE NOW, with 44 percent of the available water left. But this morning, the sensor shows the soil is wetter than that.
 
 ### Scene 07 – Enter the sensor reading
 *On screen:* Observations: type 06/13/2021, pick the field, pick "Soil water measurement – sensor (vol %)", type 18. Point at Check = OK.

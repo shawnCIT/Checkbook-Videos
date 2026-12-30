@@ -20,7 +20,7 @@ The Weather Log keeps the season's weather totals: 60.9 inches of ETo, and 9.0 i
 ### Scene 04 – Irrigation Log totals
 *On screen:* Irrigation Log: scroll to the last rows; point at "Irrigations recorded".
 
-The Irrigation Log lists every irrigation of the season: 14 for Alfalfa. The Check column should say OK on every row.
+The Irrigation Log lists every irrigation of the season: 17 for Alfalfa. The Check column should say OK on every row.
 
 ### Scene 05 – Cuttings: the season's record
 *On screen:* Cuttings tab: the season's cuttings 1–8 with Status = Cut, and cutting 9 = skip.
@@ -30,12 +30,12 @@ The Cuttings tab has the season's eight cuttings, each with its cut-on date. The
 ### Scene 06 – Water Balance: season totals
 *On screen:* Water Balance tab: pick "F01 – Alfalfa" at the top. Point at the season box: Irrigations, Gross applied, acre-feet, Effective rainfall, ETc act, ETc well-watered.
 
-The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from January 1 to November 30. Alfalfa got 14 irrigations, with 71.0 inches gross. On our 40 acres, that is 237 acre-feet. Effective rain added 4.9 inches. The crop used 58.3 inches. That is the actual crop water use, labeled ETc act. With plenty of water all season, the crop would have used 58.5 inches.
+The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from January 1 to November 30. Alfalfa got 17 irrigations, with 69.8 inches gross. On our 40 acres, that is 233 acre-feet. Effective rain added 4.9 inches. The crop used 58.2 inches. That is the actual crop water use, labeled ETc act. With plenty of water all season, the crop would have used 58.5 inches.
 
 ### Scene 07 – Was the crop short of water?
 *On screen:* Same box: compare ETc act with ETc; then gross applied with the crop use.
 
-The two numbers are nearly the same. The alfalfa was short of water on 17 days, mostly around the cuttings, when irrigation has to wait for the field to dry and the hay to come off. And the water balance adds up. You applied 71 inches. Take away the 25 percent a border system loses, and add the rain. That is about what the crop used. If you applied much more than the crop used, look for losses. If much less, look for stress.
+The two numbers are nearly the same. The alfalfa was short of water on 12 days, mostly around the cuttings, when irrigation has to wait for the field to dry and the hay to come off. And the water balance adds up. You applied 70 inches. Take away the 25 percent a border system loses, and add the rain. That is about what the crop used. If you applied much more than the crop used, look for losses. If much less, look for stress.
 
 ### Scene 08 – The day-by-day table
 *On screen:* Scroll down the day-by-day table (newest day at the top). Point at Growth stage, Kc, Ks, Net irrigation, Depletion, and the advice column.

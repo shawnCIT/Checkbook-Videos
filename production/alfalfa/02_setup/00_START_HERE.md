@@ -146,7 +146,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_11_irrigation_target_SCREEN.png` (reference only, not for the video) (drawn from `alf_2_setup_done.xlsx`, the result of this step)
 - **Voice:** `scene_11_irrigation_target.txt`
 
-  > Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is 60 inches. Use less for a shallow soil or a hard layer. Next is M A D, the management allowed depletion. Here it is 50 percent. That is the share of the soil's available water the crop uses before you irrigate. A lower M A D keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is 75 percent.
+  > Section 3 is your irrigation target. If you leave a row blank, the checkbook uses the recommended value in grey. For this crop, the root depth to manage is 48 inches. Use less for a shallow soil or a hard layer. Next is M A D, the management allowed depletion. Here it is 50 percent. That is the share of the soil's available water the crop uses before you irrigate. A lower M A D keeps the soil wetter, with more frequent irrigations. The application efficiency for this system is 75 percent.
 
 ### [ ] Scene 12 – How much water each time  (about 40 s)
 
@@ -185,7 +185,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_14_the_result_SCREEN.png` (reference only, not for the video) (drawn from `alf_2_setup_done.xlsx`, the result of this step)
 - **Voice:** `scene_14_the_result.txt`
 
-  > The Result section checks your answers. Check must say okay. If not, it tells you what to fix. Then it shows what to expect. You irrigate when about 3.6 inches of water has been used. Each time, you put on about 4.8 inches. That is the gross amount, including the losses. With your flow rate, that takes about 19 hours. With refill, each irrigation puts back what the soil needs that day. So the real amount can be larger or smaller.
+  > The Result section checks your answers. Check must say okay. If not, it tells you what to fix. Then it shows what to expect. You irrigate when about 2.88 inches of water has been used. Each time, you put on about 3.84 inches. That is the gross amount, including the losses. With your flow rate, that takes about 15 hours. With refill, each irrigation puts back what the soil needs that day. So the real amount can be larger or smaller.
 
 ### [ ] Scene 15 – Section for growers and advisors  (about 25 s)
 

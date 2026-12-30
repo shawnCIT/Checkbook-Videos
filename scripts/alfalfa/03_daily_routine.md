@@ -35,12 +35,12 @@ Back on the Summary, Latest weather date now shows June 13. Look at Today, what 
 ### Scene 07 – Summary: how much to apply
 *On screen:* move the pointer across the row of Alfalfa: Net, Gross, Acre-inches, Run time, Available water left, then Next cutting, Last day to irrigate before it and the Data note.
 
-Alfalfa shows IRRIGATE NOW. Net to apply is 4.83 inches. That is the water the root zone needs. Gross to apply is 6.44 inches. It adds your system's losses, so that is what you put on. Acre-inches and run time use the acres and the flow rate from your Questions tab. Here, the run time is about 26 hours. Available water left shows how full the soil is: 35 percent. Next cutting shows the expected date of the next cutting. Last day to irrigate before it is the latest day you can irrigate, and still have the field dry in time. The Data note says this soil needs 4.8 inches, more than your standard set of 3.6 inches. So apply more if you can.
+Alfalfa shows IRRIGATE NOW. Net to apply is 3.38 inches. That is the water the root zone needs. Gross to apply is 4.5 inches. It adds your system's losses, so that is what you put on. Acre-inches and run time use the acres and the flow rate from your Questions tab. Here, the run time is about 18 hours. Available water left shows how full the soil is: 44 percent. Next cutting shows the expected date of the next cutting. Last day to irrigate before it is the latest day you can irrigate, and still have the field dry in time. The Data note says this soil needs 3.4 inches, more than your standard set of 2.9 inches. So apply more if you can.
 
 ### Scene 08 – Log the irrigation
-*On screen:* click line 2. In the Irrigation Log type 06/14/2021, pick Alfalfa, type 6.44, leave Unit blank. Point at Check = OK.
+*On screen:* click line 2. In the Irrigation Log type 06/14/2021, pick Alfalfa, type 4.5, leave Unit blank. Point at Check = OK.
 
-You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type today's date, June 14. Pick the field from the list. Type the amount: 6.44. Leave Unit blank for gross inches. Or pick another unit, such as hours run, gallons, or acre-inches, and the log converts it for you. When the Check column says OK, the irrigation is recorded.
+You irrigate today. When the set is done, open the Irrigation Log with line 2. In the next empty row, type today's date, June 14. Pick the field from the list. Type the amount: 4.5. Leave Unit blank for gross inches. Or pick another unit, such as hours run, gallons, or acre-inches, and the log converts it for you. When the Check column says OK, the irrigation is recorded.
 
 ### Scene 09 – Status after logging
 *On screen:* click the Summary tab. Point at the Status, still IRRIGATE NOW.

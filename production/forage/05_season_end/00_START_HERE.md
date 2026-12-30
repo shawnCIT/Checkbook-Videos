@@ -55,7 +55,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_04_irrigation_log_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_04_irrigation_log_totals.txt`
 
-  > The Irrigation Log lists every irrigation of the season: 13 for Field 3 corn silage. The Check column should say okay on every row.
+  > The Irrigation Log lists every irrigation of the season: 17 for Field 3 corn silage. The Check column should say okay on every row.
 
 ### [ ] Scene 05 – Water Balance: season totals  (about 35 s)
 
@@ -68,7 +68,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_05_water_balance_season_totals_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_05_water_balance_season_totals.txt`
 
-  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from planting on April 1 to the harvest on August 25. Field 3 corn silage got 13 irrigations, with 35.5 inches gross. On our 40 acres, that is 118 acre feet. Effective rain added 0 inches. The crop used 30.7 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 31.0 inches.
+  > The Water Balance tab shows one field at a time. Pick it at the top. The box on the right covers the season so far, from planting on April 1 to the harvest on August 25. Field 3 corn silage got 17 irrigations, with 36.7 inches gross. On our 40 acres, that is 122 acre feet. Effective rain added 0 inches. The crop used 30.7 inches. That is the actual crop water use, labeled E T C actual. With plenty of water all season, the crop would have used 31.0 inches.
 
 ### [ ] Scene 06 – Was the crop short of water?  (about 35 s)
 
@@ -81,7 +81,7 @@ the scene's `.txt` file into the voiceover → Lomi → generate. Tick the box w
   - **Looks like:** `reference_screens/scene_06_was_the_crop_short_of_water_SCREEN.png` (reference only, not for the video)
 - **Voice:** `scene_06_was_the_crop_short_of_water.txt`
 
-  > The two numbers are close. So the corn was short of water only on a few days, mostly in the dry-down before harvest. Now compare what you applied with what the crop used. You applied 35.5 inches. Take away the 25 percent a furrow system loses, and you get about 27 inches. The other 4 inches came from the soil, which was full at planting and drawn down by harvest. If you applied much more than the crop used, look for losses. If much less, look for stress.
+  > The two numbers are close. So the corn was short of water only on a few days, mostly in the dry-down before harvest. Now compare what you applied with what the crop used. You applied 36.7 inches. Take away the 25 percent a furrow system loses, and you get about 27.5 inches. The other 3 inches came from the soil, which was full at planting and drawn down by harvest. If you applied much more than the crop used, look for losses. If much less, look for stress.
 
 ### [ ] Scene 07 – The day-by-day table  (about 25 s)
 
