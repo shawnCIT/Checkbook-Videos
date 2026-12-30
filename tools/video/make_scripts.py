@@ -20,10 +20,10 @@ EPISODE = {'01_introduction': (1, 'Introduction'), '02_setup': (2, 'Setting up')
            '03_daily_routine': (3, 'The daily routine'), '04_season': (4, 'During the season'),
            '05_season_end': (5, 'End of season and results'),
            'x1_one_inch': ('Companion', 'What does 1 inch of water mean?'),
-           'x3_kc': ('Companion', 'Kc and crop water use')}
+           'x4_kc': ('Companion', 'Kc and crop water use')}
 WORKBOOKS = {   # what the student opens for the Excel scenes ({p} = file prefix: alf for alfalfa)
     'x1_one_inch': ['none: every scene is an animation, nothing to record in Excel'],
-    'x3_kc': ['none: every scene is an animation, nothing to record in Excel'],
+    'x4_kc': ['none: every scene is an animation, nothing to record in Excel'],
     '01_introduction': ['`workbooks/{g}/base/{g}_one_field_demo.xlsx`',
                         'for the Summary scene `workbooks/{g}/03_daily_routine/{p}_2_weather_entered.xlsx` (a morning in mid-season)'],
     '02_setup': ['`workbooks/{g}/02_setup/{p}_2_setup_start.xlsx` (record from this one)',

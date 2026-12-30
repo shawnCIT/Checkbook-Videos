@@ -57,7 +57,7 @@ so the series look and sound like one family.
 edits and the tools turn into the production folders.
 
 - `production/<group>/<episode>/` – **one folder per video, with everything for it in scene
-  order**. folders whose name starts with `x` (`x1_one_inch`, `x3_kc`, …) are **related videos, which the
+  order**. folders whose name starts with `x` (`x1_one_inch`, `x4_kc`, …) are **related videos, which the
   project lead builds: skip them**. Never call them extra videos on screen (section 5): `00_START_HERE.md` (the checklist), the workbooks to record from, and for
   each scene its voice text and its picture or reference screenshot. Generated – do not edit.
 - `masters/` – the source: `<episode>.md` (one script for all four groups; `{slots}` filled from

@@ -1,7 +1,7 @@
 # Other related video: How much water your soil holds (`x5_soil`) – content plan
 
 Status: content agreed (12/30/2026); narration not drafted yet. Built by the project lead (Lomi voice), one video for all four crop groups,
-shared dark-blue title and end cards like `x1_one_inch`. (`x4` is kept for the ETo video, which waits for MAGSA.)
+shared dark-blue title and end cards like `x1_one_inch`. (`x3` is kept for the ETo video, which waits for MAGSA; `x4` is Kc.)
 
 ## Decisions
 

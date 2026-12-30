@@ -13,7 +13,7 @@ GROUPS = {   # group: (name on the card, main color, darker color)
     'forage':  ('Annual Forage Crops',       '#a77b0a', '#6e5106'),
     'alfalfa': ('Alfalfa',                   '#00695c', '#003d36'),
 }
-EXTRAS = [('x1', 'What does 1 inch of water mean?'), ('x3', 'Kc and crop water use')]   # companion videos built here: cards/<group>_x1_title.png
+EXTRAS = [('x1', 'What does 1 inch of water mean?'), ('x4', 'Kc and crop water use')]   # companion videos built here: cards/<group>_x1_title.png
 COMPANIONS = ['What does 1 inch of water mean?', 'Choosing your irrigation efficiency', 'What ETo is, and where to get it',
               'Kc and crop water use', 'How much water your soil holds', 'MAD and crop stress', 'Effective rain',
               'Checking the checkbook with soil moisture sensors']   # listed on the end cards, made or planned

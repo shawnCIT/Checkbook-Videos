@@ -16,7 +16,7 @@ Scenes (one silent MP4 each, ending on a still hold so a scene can be trimmed to
   05 in_the_checkbook  the Crops tab row (Kc values, stage dates), where real dates are recorded, ETo x Kc daily
 
 Usage: python3 tools/video/animate_kc.py [group ...] [--scenes 02,03] [--frames veg:03:12,...] [--numbers]
-Output: animations/x3_kc_<group>_<scene>_<name>.mp4
+Output: animations/x4_kc_<group>_<scene>_<name>.mp4
 """
 import math, subprocess, sys, pathlib, datetime as dt
 _ARGS = sys.argv[:]; sys.argv = [sys.argv[0]]
@@ -330,7 +330,7 @@ LENGTH = {('veg', '03'): 52.0, ('tree', '03'): 40.0, ('alfalfa', '03'): 50.0}   
 
 def render(g, key):
     name, fn, length = SCENES[key]; length = LENGTH.get((g, key), length)
-    out = OUT / f'x3_kc_{g}_{key}_{name}.mp4'; tmp = out.with_name(out.stem + '.part.mp4'); OUT.mkdir(exist_ok=True)
+    out = OUT / f'x4_kc_{g}_{key}_{name}.mp4'; tmp = out.with_name(out.stem + '.part.mp4'); OUT.mkdir(exist_ok=True)
     n = int(round(length * FPS))
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}',
                           '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
